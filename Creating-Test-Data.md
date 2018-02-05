@@ -1,6 +1,6 @@
 ### Creating test data for Innovation-Pipeline v0.0.0
 
-We would like to subset a Bam for test purposes, but we cannot simply select random reads from the original fastqs, as there might not be enough coverage to produce any meaningful results. Here are the steps for reverse-engineering a pair of UMI-tagged fastqs, after having mapped the _R1_ and _R2_ fastqs to a Bam, and subsetting to a specific region from the Bedfile for which we know there is adequate coverage:
+We would like to subset a Bam for test purposes, but we cannot simply select random reads from the original fastqs, as there might not be enough coverage to prevent errors. Here are the steps for reverse-engineering a pair of UMI-tagged fastqs, after having mapped the _R1_ and _R2_ fastqs to a Bam, and subsetting to a specific region from the Bedfile for which we know there is adequate coverage:
 
 Copy our chosen fastq test data
 ```
