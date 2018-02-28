@@ -1,3 +1,5 @@
+```
+## Trimgalore
 /opt/common/CentOS_6/perl/perl-5.20.2/bin/perl
 /opt/common/CentOS_6/trim_galore/Trim_Galore_v0.2.5/trim_galore
 --paired
@@ -15,7 +17,7 @@
 
 
 
-
+## BWA
 /opt/common/CentOS_6/bwa/bwa-0.7.5a/bwa mem 
 -t 4 
 -PM 
@@ -29,7 +31,7 @@
 
 
 
-
+## AddOrReplaceReadGroups
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx4g
 -jar
@@ -50,7 +52,7 @@ VALIDATION_STRINGENCY=LENIENT
 
 
 
-
+## MarkDuplicates
 /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java
 -Xmx4g
 -jar
@@ -69,7 +71,7 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 
 
 
-
+## FindCoveredIntervals
 /opt/common/CentOS_6/python/python-2.7.8/bin/python
 /home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/support-scripts//Run_FindCoveredIntervals.py
 -i MSK-L-035_IndelRealignerInput.list
@@ -85,7 +87,7 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 
 
 
-
+## FixMateInformation
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx24g
 -jar
@@ -101,7 +103,7 @@ VALIDATION_STRINGENCY=LENIENT
 
 
 
-
+## BQSR
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx30g
 -Djava.io.tmpdir=/ifs/work/scratch/
@@ -118,7 +120,7 @@ VALIDATION_STRINGENCY=LENIENT
 
 
 
-
+## PrintReads
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx4g
 -Djava.io.tmpdir=/ifs/work/scratch/
@@ -135,7 +137,7 @@ VALIDATION_STRINGENCY=LENIENT
 
 
 
-
+## HsMetrics
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx4g
 -jar /opt/common/CentOS_6/picard/picard-tools-1.96//CalculateHsMetrics.jar
@@ -151,7 +153,7 @@ VALIDATION_STRINGENCY=LENIENT
 
 
 
-
+## Genotype
 /opt/common/CentOS_6/perl/perl-5.20.2/bin/perl
 /home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/bin/dmp_genotype_allele.pl
 -fmv /ifs/depot/resources/dmp/data/mskdata/ref-vcfs/VERSIONS/cv1/cosmic.final.vcf
@@ -171,7 +173,7 @@ VALIDATION_STRINGENCY=LENIENT
 
 
 
-
+## Pileup
 /opt/common/CentOS_6/samtools/samtools-0.1.19/samtools mpileup
 -f /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta
 -l PR-pt12-BCN01-IGO-05500-DY-11_bc214_5500-DY-2_L000_mrg_cl_aln_srt_MD_IR_FX_BR_intervals_sorted_merged.bed
@@ -188,7 +190,7 @@ VALIDATION_STRINGENCY=LENIENT
 
 
 
-
+## QC
 /opt/common/CentOS_6/perl/perl-5.20.2/bin/perl
 /home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/bin/dmp_compile_qc_metrics.pl
 -i /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2/RecalibrationInputBams.list
@@ -209,3 +211,4 @@ VALIDATION_STRINGENCY=LENIENT
 -rh /opt/common/CentOS_6/R/R-3.1.2/bin
 -rl /opt/common/CentOS_6/R/R-3.1.2/lib64/R/library/
 -ms /home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/support-scripts//dmp_generate_metrics_report.pl
+```
