@@ -1,8 +1,7 @@
 [Workflow Viewer](https://view.commonwl.org/workflows/github.com/mskcc/Innovation-Pipeline/blob/master/workflows/innovation_pipeline.cwl) (can be generated for any workflow in GitHub)
 
-Common Workflow Language Documentation:
-http://www.commonwl.org/
-http://www.commonwl.org/user_guide/
+[Common Workflow Language Documentation](http://www.commonwl.org/)
+[CWL User Guide](http://www.commonwl.org/user_guide/)
 
 [CWL Reference Implementation](https://github.com/common-workflow-language/common-workflow-language)
 
