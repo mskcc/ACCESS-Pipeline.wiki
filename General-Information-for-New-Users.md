@@ -6,7 +6,7 @@ This page will become more organized over time, but for now here are some notes 
   - Bam == Binary (compressed) Sam
   - [Pileup](https://en.wikipedia.org/wiki/Pileup_format#Format)
 
-- Here is an example of two paired reads from a mapped Bam (you might want to copy and paste them into somewhere with a wider view:
+- Here is an example of two paired reads from a mapped Bam (you might want to copy and paste them into somewhere with a wider view):
 ```
 K00217:149:HT3N3BBXX:7:1101:10084:15416:ATT+GGT	1185	2	47982455	51	16M13D13I67M	=	47982526	167	CAACTCCTGGGCTCAACGCTTCCACCTGCCTTGGCCTCCTAATGTGCTGGGATTACAGACATGCGCCACCATTCCTGGCCAGGCTAATGTTTTAAA	JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJFJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ	YA:Z:2:47982264:207M13D13I354M	PG:Z:MarkDuplicates	RG:Z:DH-ntrk-012-pl-T18	NM:i:28	YM:i:0	YO:Z:2:47982484:+:29S67M	MQ:i:60	AS:i:67	XS:i:45	YX:i:10
 ```
