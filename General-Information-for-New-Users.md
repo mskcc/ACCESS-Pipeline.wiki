@@ -15,6 +15,8 @@ K00217:149:HT3N3BBXX:7:1101:10084:15416:ATT+GGT	1105	2	47982526	60	96M	=	4798245
 ```
 Copy the base sequence from the first read, then copy the bases from the second read onto the next line. Try to find out where the two sequences match up by putting spacing before the second read. 
 
+Also, notice that the `47982526` from the first read matches the `47982526` from the second read. And the `47982455` from the first read matches the `47982455` from the second read. These are the start positions of each read and the start position of each mate. The `167` refers to the read length, and is positive for the first read, and negative for the second. 
+
 - The [GATK best practices](https://software.broadinstitute.org/gatk/best-practices/) are a set of comprehensive standards that describe the basic steps that should be performed to generate variant calls from initial fastq data. We have been using most tools from version 3 of the [GATK](https://github.com/broadgsa/gatk), but may like to upgrade to version 4.
 
 - This repository builds on the steps implemented in the standard GATK pipeline, using two new libraries [Fulcrum](https://github.com/fulcrumgenomics/fgbio) and [Marianas](https://github.com/juberpatel/Marianas). These tools leverage the [UMIs](https://www.illumina.com/science/sequencing-method-explorer/kits-and-arrays/umi.html) on the ends of our reads in order to deduplicate reads that came from the same original DNA molecule in the sample, and thus give us more accurate results for our final "consensus reads".
