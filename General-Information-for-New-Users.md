@@ -6,6 +6,15 @@ This page will become more organized over time, but for now here are some notes 
   - Bam == Binary (compressed) Sam
   - [Pileup](https://en.wikipedia.org/wiki/Pileup_format#Format)
 
+- Here is an example of two paired reads from a mapped Bam (you might want to copy and paste them into somewhere with a wider view:
+```
+K00217:149:HT3N3BBXX:7:1101:10084:15416:ATT+GGT	1185	2	47982455	51	16M13D13I67M	=	47982526	167	CAACTCCTGGGCTCAACGCTTCCACCTGCCTTGGCCTCCTAATGTGCTGGGATTACAGACATGCGCCACCATTCCTGGCCAGGCTAATGTTTTAAA	JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJFJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ	YA:Z:2:47982264:207M13D13I354M	PG:Z:MarkDuplicates	RG:Z:DH-ntrk-012-pl-T18	NM:i:28	YM:i:0	YO:Z:2:47982484:+:29S67M	MQ:i:60	AS:i:67	XS:i:45	YX:i:10
+```
+```
+K00217:149:HT3N3BBXX:7:1101:10084:15416:ATT+GGT	1105	2	47982526	60	96M	=	47982455	-167	TTCCTGGCCAGGCTAATGTTTTAAATGTAAAATAAGAGTATTGATAATCCAGACGTTGTGTTGCATTTTATTCTTCTGTGCCCATGGTCATTTCAG	JJJJJJJJ<JFJJJJJJJJJJJAJJJJJJJJJJJJJFJJJJJJJJJFJJJJJJFJJJJJJJJJJJJJJJFJJJJJJJJJJJJJJJJJJJJJJJJAF	YA:Z:2:47982264:574M	PG:Z:MarkDuplicates	RG:Z:DH-ntrk-012-pl-T18	NM:i:1	MQ:i:51	AS:i:91	XS:i:21
+```
+Copy the base sequence from the first read, then copy the bases from the second read onto the next line. Try to find out where the two sequences match up by putting spacing before the second read. 
+
 - The [GATK best practices](https://software.broadinstitute.org/gatk/best-practices/) are a set of comprehensive standards that describe the basic steps that should be performed to generate variant calls from initial fastq data. We have been using most tools from version 3 of the [GATK](https://github.com/broadgsa/gatk), but may like to upgrade to version 4.
 
 - This repository builds on the steps implemented in the standard GATK pipeline, using two new libraries [Fulcrum](https://github.com/fulcrumgenomics/fgbio) and [Marianas](https://github.com/juberpatel/Marianas). These tools leverage the [UMIs](https://www.illumina.com/science/sequencing-method-explorer/kits-and-arrays/umi.html) on the ends of our reads in order to deduplicate reads that came from the same original DNA molecule in the sample, and thus give us more accurate results for our final "consensus reads".
