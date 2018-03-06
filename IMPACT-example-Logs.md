@@ -88,6 +88,7 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 
 
 ## FixMateInformation
+## Todo: this step is supposed 
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx24g
 -jar
