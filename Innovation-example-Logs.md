@@ -8,6 +8,7 @@
 /home/johnsoni/Innovation-Pipeline/vendor_tools/Marianas-standard.jar \
 org.mskcc.marianas.umi.duplex.fastqprocessing.ProcessLoopUMIFastq \
 /ifs/work/bergerm1/Innovation/sandbox/ian/pipeline_test_02-27/out_tmpdirmkJSCx/3 \
+# Todo: re copy this step's logs
 .
 
 
