@@ -85,10 +85,28 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 -o /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2
 
 
+## Abra
+/opt/common/CentOS_6/python/python-2.7.8/bin/python
+/home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/bin/Run_ABRArealignment.py 
+-i MSK-L-039_IndelRealignerInput.list 
+-p MSK-L-039 
+-t 12 
+-k 43 53 63 83 93 
+-r /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta 
+-tr /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1/MSK-L-039_targetsToRealign_covered_srt.bed 
+-j /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java 
+-b /opt/common/CentOS_6/bwa/bwa-0.7.5a 
+-a /opt/common/CentOS_6/abra/abra-0.92/abra-0.92-SNAPSHOT-jar-with-dependencies.jar 
+-q sol 
+-bsub /common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub 
+-o /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1 
+-temp /ifs/work/scratch/
+
+
 
 
 ## FixMateInformation
-## Todo: this step is supposed 
+## Todo: this step is supposed to be after FindCoveredIntervals & Abra!
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx24g
 -jar
