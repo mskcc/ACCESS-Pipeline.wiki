@@ -88,18 +88,7 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 
 
 ## (Actual FindCoveredIntervals)
-Cluster_CMD==> 
-/common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub 
--q sol 
--J FindCoveredIntervals_18747 
--o FindCoveredIntervals_18747.stdout 
--e FindCoveredIntervals_18747.stderr 
--We 24:00 
--R "rusage[mem=20]" 
--M 25 
--n 4 
--cwd /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1 
--K /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java 
+/opt/common/CentOS_6/java/jdk1.7.0_75/bin/java 
 -Xmx20g 
 -jar /opt/common/CentOS_6/gatk/GenomeAnalysisTK-3.3-0/GenomeAnalysisTK.jar 
 -T FindCoveredIntervals 
@@ -113,8 +102,6 @@ Cluster_CMD==>
 -rf BadMate 
 -rf UnmappedRead 
 -rf BadCigar
-
-
 
 
 ## Abra
