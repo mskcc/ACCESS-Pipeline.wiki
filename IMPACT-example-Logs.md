@@ -84,6 +84,9 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 -bsub /common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub
 -o /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2
 
+
+
+
 ## (Actual FindCoveredIntervals)
 Cluster_CMD==> 
 /common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub 
@@ -111,6 +114,9 @@ Cluster_CMD==>
 -rf UnmappedRead 
 -rf BadCigar
 
+
+
+
 ## Abra
 /opt/common/CentOS_6/python/python-2.7.8/bin/python
 /home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/bin/Run_ABRArealignment.py 
@@ -127,6 +133,8 @@ Cluster_CMD==>
 -bsub /common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub 
 -o /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1 
 -temp /ifs/work/scratch/
+
+
 
 
 ## (Actual Abra)
