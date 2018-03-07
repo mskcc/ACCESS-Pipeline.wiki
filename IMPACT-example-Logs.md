@@ -84,6 +84,32 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 -bsub /common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub
 -o /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2
 
+## (Actual FindCoveredIntervals)
+Cluster_CMD==> 
+/common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub 
+-q sol 
+-J FindCoveredIntervals_18747 
+-o FindCoveredIntervals_18747.stdout 
+-e FindCoveredIntervals_18747.stderr 
+-We 24:00 
+-R "rusage[mem=20]" 
+-M 25 
+-n 4 
+-cwd /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1 
+-K /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java 
+-Xmx20g 
+-jar /opt/common/CentOS_6/gatk/GenomeAnalysisTK-3.3-0/GenomeAnalysisTK.jar 
+-T FindCoveredIntervals 
+-R /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta 
+-I MSK-L-009_IndelRealignerInput.list 
+-minBQ 20 
+-minMQ 20 
+-cov 20 
+-o /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1/MSK-L-009_targetsToRealign_covered.list 
+-rf FailsVendorQualityCheck 
+-rf BadMate 
+-rf UnmappedRead 
+-rf BadCigar
 
 ## Abra
 /opt/common/CentOS_6/python/python-2.7.8/bin/python
@@ -102,6 +128,19 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 -o /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1 
 -temp /ifs/work/scratch/
 
+
+## (Actual Abra)
+/opt/common/CentOS_6/java/jdk1.7.0_75/bin/java 
+-Xmx60g 
+-jar /opt/common/CentOS_6/abra/abra-0.92/abra-0.92-SNAPSHOT-jar-with-dependencies.jar 
+--in /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1/MSK-L-007-bc-IGO-05500-DY-5_bc217_5500-DY-1_L000_mrg_cl_aln_srt_MD.bam 
+--out /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1/MSK-L-007-bc-IGO-05500-DY-5_bc217_5500-DY-1_L000_mrg_cl_aln_srt_MD_IR.bam 
+--ref /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta 
+--targets /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1/MSK-L-007_targetsToRealign_covered_srt.bed 
+--threads 12 
+--mad 1000 
+--kmer 43,53,63,83,93 
+--working /ifs/work/scratch/abra_temp_15438_MSK-L-007
 
 
 
