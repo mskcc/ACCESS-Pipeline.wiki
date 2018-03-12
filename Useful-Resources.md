@@ -19,6 +19,8 @@
 
 ### And some unorganized ones:
 
+https://support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/bcl2fastq/bcl2fastq_letterbooklet_15038058brpmi.pdf
+
 https://ezvpn.mskcc.org/namlogin/mfa.jsp
 
 http://hpc.mskcc.org/
