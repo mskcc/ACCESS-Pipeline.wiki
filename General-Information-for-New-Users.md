@@ -24,3 +24,10 @@ Also, notice that the `47982526` from the first read matches the `47982526` from
 - It may be a bit confusing at first to differentiate between several versions of similar pipelines. In addition to the GATK pipeline from the Broad Institute, this pipeline which you are currently viewing draws heavily from two other existing pipelines. The first is the [IMPACT-Pipeline](https://github.com/mskcc/Innovation-IMPACT-Pipeline), which is associated with a number of configuration and run scripts in this repository [Innovation-Meta-Pipeline](https://github.com/mskcc/InnovationMetaPipeline).
 
 - The second inspiration is our main MSKCC pipeline [Roslin](https://github.com/mskcc/roslin-targeted-variants). Roslin has five modules, which are grouped together into the full pipeline that is found in `setup/cwl/project-workflow.cwl`. Roslin also depends on another set of setup and run scripts for the configuration and actually running of the pipeline. These scrips can be found in [Roslin Core](https://github.com/mskcc/roslin-core). They have also been adapted and used in this repository, e.g. `pipeline-runner.sh` and `pipeline_submit.py`. 
+
+- Abbreviations to know. Bam filenames will often have a host of suffixes added to indicate the processing that has been done:
+  - MD = Picard's Mark Duplicates step
+  - IR = Abra's Indel Realignment step
+  - FX = Picard's FixMateInformation step
+  - CL = Usually refers to fastqs that have been CLipped (adapter sequence remove from end)
+  - BR = GATK's Base Quality Score Recalibration step
