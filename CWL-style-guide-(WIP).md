@@ -1,4 +1,4 @@
-### Include comments for steps:
+### Include comments to describe what happens in steps:
 ```
 steps:
 
