@@ -1,3 +1,6 @@
+Building off of the [CWL Recommended Best Practices](http://www.commonwl.org/user_guide/rec-practices/)
+
+
 ### Include comments to describe what happens in steps:
 ```
 steps:
