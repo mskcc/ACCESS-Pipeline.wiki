@@ -21,6 +21,7 @@
 /opt/common/CentOS_6/bwa/bwa-0.7.5a/bwa mem 
 -t 4 
 -PM 
+# Todo: do we want the full filename for RGID?
 -R '@RG	ID:MSK-L-035-bc-IGO-05500-DY-7_bc210_5500-DY-2_L000	LB:0	SM:MSK-L-035-bc-IGO-05500-DY-7	PL:Illumina	PU:bc210	CN:BergerLab_MSKCC'
 /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta
 /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2/MSK-L-035-bc-IGO-05500-DY-7_bc210_5500-DY-2_L000_R1_mrg_cl.fastq.gz
