@@ -1,5 +1,5 @@
-```
 ## Trimgalore
+```
 /opt/common/CentOS_6/perl/perl-5.20.2/bin/perl
 /opt/common/CentOS_6/trim_galore/Trim_Galore_v0.2.5/trim_galore
 --paired
@@ -13,11 +13,12 @@
 -a2 AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT
 /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2/MSK-L-035-bc-IGO-05500-DY-7_bc210_5500-DY-2_L000_R1_mrg.fastq.gz
 /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2/MSK-L-035-bc-IGO-05500-DY-7_bc210_5500-DY-2_L000_R2_mrg.fastq.gz
-
+```
 
 
 
 ## BWA
+```
 /opt/common/CentOS_6/bwa/bwa-0.7.5a/bwa mem 
 -t 4 
 -PM 
@@ -28,11 +29,12 @@
 /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2/MSK-L-035-bc-IGO-05500-DY-7_bc210_5500-DY-2_L000_R2_mrg_cl.fastq.gz
 >
 /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2/MSK-L-035-bc-IGO-05500-DY-7_bc210_5500-DY-2_L000_mrg_cl_aln.sam
-
+```
 
 
 
 ## AddOrReplaceReadGroups
+```
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx4g
 -jar
@@ -49,11 +51,12 @@ TMP_DIR=/ifs/work/scratch/
 COMPRESSION_LEVEL=0
 CREATE_INDEX=true
 VALIDATION_STRINGENCY=LENIENT
-
+```
 
 
 
 ## MarkDuplicates
+```
 /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java
 -Xmx4g
 -jar
@@ -68,11 +71,12 @@ COMPRESSION_LEVEL=0
 CREATE_INDEX=true
 VALIDATION_STRINGENCY=LENIENT
 DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
-
+```
 
 
 
 ## FindCoveredIntervals
+```
 /opt/common/CentOS_6/python/python-2.7.8/bin/python
 /home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/support-scripts//Run_FindCoveredIntervals.py
 -i MSK-L-035_IndelRealignerInput.list
@@ -84,11 +88,12 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 -q sol
 -bsub /common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub
 -o /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2
-
+```
 
 
 
 ## (Actual FindCoveredIntervals)
+```
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java 
 -Xmx20g 
 -jar /opt/common/CentOS_6/gatk/GenomeAnalysisTK-3.3-0/GenomeAnalysisTK.jar 
@@ -103,9 +108,11 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 -rf BadMate 
 -rf UnmappedRead 
 -rf BadCigar
+```
 
 
 ## Abra
+```
 /opt/common/CentOS_6/python/python-2.7.8/bin/python
 /home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/bin/Run_ABRArealignment.py 
 -i MSK-L-039_IndelRealignerInput.list 
@@ -121,11 +128,12 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 -bsub /common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub 
 -o /home/patelju1/projects/Juber/HiSeq/run-5500-DY-1 
 -temp /ifs/work/scratch/
-
+```
 
 
 
 ## (Actual Abra)
+```
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java 
 -Xmx60g 
 -jar /opt/common/CentOS_6/abra/abra-0.92/abra-0.92-SNAPSHOT-jar-with-dependencies.jar 
@@ -137,11 +145,12 @@ DUPLICATE_SCORING_STRATEGY=SUM_OF_BASE_QUALITIES
 --mad 1000 
 --kmer 43,53,63,83,93 
 --working /ifs/work/scratch/abra_temp_15438_MSK-L-007
-
+```
 
 
 ## FixMateInformation
 ## Todo: this step is supposed to be after FindCoveredIntervals & Abra!
+```
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx24g
 -jar
@@ -153,11 +162,12 @@ TMP_DIR=/ifs/work/scratch/
 COMPRESSION_LEVEL=0
 CREATE_INDEX=true
 VALIDATION_STRINGENCY=LENIENT
-
+```
 
 
 
 ## BQSR
+```
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx30g
 -Djava.io.tmpdir=/ifs/work/scratch/
@@ -170,11 +180,12 @@ VALIDATION_STRINGENCY=LENIENT
 -rf BadCigar
 -o MSK-L-035-bc-IGO-05500-DY-7_bc210_5500-DY-2_L000_mrg_cl_aln_srt_MD_IR_FX_recalReport.grp
 -nct 3
-
+```
 
 
 
 ## PrintReads
+```
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx4g
 -Djava.io.tmpdir=/ifs/work/scratch/
@@ -187,11 +198,12 @@ VALIDATION_STRINGENCY=LENIENT
 -nct 8
 -EOQ
 -o MSK-L-035-bc-IGO-05500-DY-7_bc210_5500-DY-2_L000_mrg_cl_aln_srt_MD_IR_FX_BR.bam
-
+```
 
 
 
 ## HsMetrics
+```
 /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java
 -Xmx4g
 -jar /opt/common/CentOS_6/picard/picard-tools-1.96//CalculateHsMetrics.jar
@@ -203,11 +215,12 @@ REFERENCE_SEQUENCE=/ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/
 PER_TARGET_COVERAGE=MSK-L-035-bc-IGO-05500-DY-7_bc210_5500-DY-2_L000_mrg_cl_aln_srt_MD_IR_FX_BR.target.covg
 TMP_DIR=/ifs/work/scratch/
 VALIDATION_STRINGENCY=LENIENT
-
+```
 
 
 
 ## Genotype
+```
 /opt/common/CentOS_6/perl/perl-5.20.2/bin/perl
 /home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/bin/dmp_genotype_allele.pl
 -fmv /ifs/depot/resources/dmp/data/mskdata/ref-vcfs/VERSIONS/cv1/cosmic.final.vcf
@@ -223,11 +236,12 @@ VALIDATION_STRINGENCY=LENIENT
 -q sol
 -b /opt/common/CentOS_6/bedtools/bedtools-2.17.0/
 -bsub /common/lsf/9.1/linux2.6-glibc2.3-x86_64/bin/bsub
-
+```
 
 
 
 ## Pileup
+```
 /opt/common/CentOS_6/samtools/samtools-0.1.19/samtools mpileup
 -f /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta
 -l PR-pt12-BCN01-IGO-05500-DY-11_bc214_5500-DY-2_L000_mrg_cl_aln_srt_MD_IR_FX_BR_intervals_sorted_merged.bed
@@ -240,11 +254,12 @@ VALIDATION_STRINGENCY=LENIENT
 /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2/PR-pt12-BCN01-IGO-05500-DY-11_bc214_5500-DY-2_L000_mrg_cl_aln_srt_MD_IR_FX_BR.bam
 >
 /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2/PR-pt12-BCN01-IGO-05500-DY-11_bc214_5500-DY-2_L000_mrg_cl_aln_srt_MD_IR_FX_BR.mpileup
-
+```
 
 
 
 ## QC
+```
 /opt/common/CentOS_6/perl/perl-5.20.2/bin/perl
 /home/patelju1/software/IMPACT-Pipeline-2016-05-06-MD-bq/bin/dmp_compile_qc_metrics.pl
 -i /home/patelju1/projects/Juber/HiSeq/run-5500-DY-2/RecalibrationInputBams.list
