@@ -1,7 +1,7 @@
 Building off of the [CWL Recommended Best Practices](http://www.commonwl.org/user_guide/rec-practices/)
 
 
-### Include comments to describe what happens in steps:
+### 1. Include comments to describe what happens in steps:
 ```
 steps:
 
@@ -12,13 +12,13 @@ steps:
   module_1_innovation:
 ```
 
-### Name inputs with `program__parameter_name`
+### 2. Name inputs with `program__parameter_name`
 e.g.
 ```
 md__assume_sorted: true
 ```
 
-### Create reusable sub workflows to prevent overly-long `.cwl` files:
+### 3. Create reusable sub workflows to prevent overly-long `.cwl` files:
 ```
   compute_bam_metrics_1:
     run: ./waltz/waltz-workflow.cwl <-- Using the same workflow 2x
@@ -33,9 +33,9 @@ md__assume_sorted: true
     out: [pileup, waltz_output_files]
 ```
 
-### Use `File` types if you're dealing with a file, not `string` types
+### 4. Use `File` types if you're dealing with a file, not `string` types
 
-### Use consistent spacing. Organize inputs logically
+### 5. Use consistent spacing. Organize inputs logically
 ```
 <single newline between workflow properties (inputs, outputs, steps)>
 inputs:
@@ -56,7 +56,7 @@ inputs:
   adapter: string[]
 ```
 
-### Use more concise syntax if available:
+### 6. Use more concise syntax if available:
 ##### Prefer `type: File[]` as opposed to:
 ```
 type:
