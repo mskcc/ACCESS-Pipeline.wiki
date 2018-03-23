@@ -15,7 +15,7 @@ steps:
 ### Name inputs with `program__parameter_name`
 e.g.
 ```
-md__assume_sorted: md__assume_sorted
+md__assume_sorted: true
 ```
 
 ### Create reusable sub workflows to prevent overly-long `.cwl` files:
@@ -32,6 +32,8 @@ md__assume_sorted: md__assume_sorted
       input_bam: previous_step_2/bam
     out: [pileup, waltz_output_files]
 ```
+
+### Use `File` types if you're dealing with a file, not `string` types
 
 ### Use consistent spacing. Organize inputs logically
 ```
