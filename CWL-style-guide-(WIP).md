@@ -55,10 +55,16 @@ inputs:
 ```
 
 ### Use more concise syntax if available:
-e.g. Prefer `type: File[]` as opposed to:
+##### Prefer `type: File[]` as opposed to:
 ```
 type:
   type: array
   items:
     type: File
+```
+##### Prefer `type: string?` as opposed to:
+```
+type:
+- 'null'
+- string
 ```
