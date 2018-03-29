@@ -1,7 +1,7 @@
 This page will become more organized over time, but for now here are some notes that should be helpful for new developers getting started with genomics analysis:
 
 - File formats to familiarize yourself with:
-  - [Fastq](https://en.wikipedia.org/wiki/FASTQ_format#Format) (1 ~120 base-pair sequence from this file corresponds to a "read")
+  - [Fastq](https://en.wikipedia.org/wiki/FASTQ_format#Format) (~120 base-pair sequence from this file corresponds to a "read")
   - [Sam](https://en.wikipedia.org/wiki/SAM_(file_format)#Format)
   - Bam == Binary (compressed) Sam
   - [Pileup](https://en.wikipedia.org/wiki/Pileup_format#Format)
