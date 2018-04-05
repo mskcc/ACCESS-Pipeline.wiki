@@ -40,6 +40,8 @@
 
 [What are Read Groups?](https://gatkforums.broadinstitute.org/gatk/discussion/6472/read-groups)
 
+[Quality Scores, ASCII](https://www.drive5.com/usearch/manual/quality_score.html)
+
 ### And some unorganized ones:
 
 https://support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/bcl2fastq/bcl2fastq_letterbooklet_15038058brpmi.pdf
