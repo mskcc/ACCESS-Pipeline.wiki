@@ -81,7 +81,26 @@ INFO:cwltool:[job MarkDuplicates.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/
 ```
 INFO:cwltool:[job FindCoveredIntervals.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/DY_03-21_32/out_tmpdir1WkUd8$ /bin/sh \
     -c \
-    '/opt/common/CentOS_6/java/jdk1.8.0_25/bin/java' '-Xmx20g' '-Djava.io.tmpdir=/scratch' '-jar' '/opt/common/CentOS_6/gatk/GenomeAnalysisTK-3.3-0/GenomeAnalysisTK.jar' '-T' 'FindCoveredIntervals' '--input_file' '/ifs/work/bergerm1/Innovation/sandbox/ian/DY_03-21_32/tmpX3o6lx/stgd5fde21d-6762-42fd-b1cf-a25accd9885b/Pan_Cancer_F10_IGO_05500_DY_38_S41_standard_RG_MD.bam' '--reference_sequence' '/ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta' '--coverage_threshold' '20' '--minBaseQuality' '20' '--minMappingQuality' '20' '--out' 'Pan_Cancer_F10.fci.list' --read_filter FailsVendorQualityCheck -rf BadMate -rf UnmappedRead -rf BadCigar
+    '/opt/common/CentOS_6/java/jdk1.8.0_25/bin/java' 
+'-Xmx20g' 
+'-Djava.io.tmpdir=/scratch' 
+'-jar' 
+'/opt/common/CentOS_6/gatk/GenomeAnalysisTK-3.3-0/GenomeAnalysisTK.jar' 
+'-T' 
+'FindCoveredIntervals' 
+'--input_file' 
+'/ifs/work/bergerm1/Innovation/sandbox/ian/DY_03-21_32/tmpX3o6lx/stgd5fde21d-6762-42fd-b1cf-a25accd9885b/Pan_Cancer_F10_IGO_05500_DY_38_S41_standard_RG_MD.bam' 
+'--reference_sequence' 
+'/ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta' 
+'--coverage_threshold' 
+'20' 
+'--minBaseQuality' 
+'20' 
+'--minMappingQuality' 
+'20' 
+'--out' 
+'Pan_Cancer_F10.fci.list' 
+--read_filter FailsVendorQualityCheck -rf BadMate -rf UnmappedRead -rf BadCigar
 ```
 
 ```
