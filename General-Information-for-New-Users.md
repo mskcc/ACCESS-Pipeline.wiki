@@ -4,6 +4,7 @@ This page will become more organized over time, but for now here are some notes 
   - [Fastq](https://en.wikipedia.org/wiki/FASTQ_format#Format) (~120 base-pair sequence from this file corresponds to a "read")
   - [Sam](https://en.wikipedia.org/wiki/SAM_(file_format)#Format)
   - Bam == Binary (compressed) Sam
+  - [Cigar](https://davetang.org/wiki/tiki-index.php?page=SAM)
   - [Pileup](https://en.wikipedia.org/wiki/Pileup_format#Format)
   - [Vcf](http://www.internationalgenome.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-40/)
   - [Bed](https://genome.ucsc.edu/FAQ/FAQformat.html#format1)
