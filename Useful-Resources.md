@@ -40,7 +40,7 @@
 
 [What are Read Groups?](https://gatkforums.broadinstitute.org/gatk/discussion/6472/read-groups)
 
-[Sam Flag Meanings](https://www.slideshare.net/lindenb/ngsformats?ref=http://plindenbaum.blogspot.com/2013/09/presentation-file-formats-for-next.html?m=1)
+[Sam Flag Meanings (slide 32)](https://www.slideshare.net/lindenb/ngsformats?ref=http://plindenbaum.blogspot.com/2013/09/presentation-file-formats-for-next.html?m=1)
 
 [Quality Scores, ASCII](https://www.drive5.com/usearch/manual/quality_score.html)
 
