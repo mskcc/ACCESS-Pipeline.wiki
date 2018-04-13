@@ -1,4 +1,4 @@
-[Workflow Viewer](https://view.commonwl.org/workflows/github.com/mskcc/Innovation-Pipeline/blob/master/workflows/innovation_pipeline.cwl) (can be generated for any workflow in GitHub)
+[Workflow Viewer](https://view.commonwl.org/workflows) (can be generated for any workflow in GitHub)
 
 [Bcl2Fastq Docs, e.g. Illumina data description (including UMI & SampleSheet.csv details)](https://support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/bcl2fastq/bcl2fastq2_guide_15051736_v2.pdf)
 
