@@ -573,6 +573,7 @@ $BSUB
 -f $outFilename $Reference $file"`;
 ```
 
+# BWA mem
 ```
 "$BSUB 
 -q $queue 
