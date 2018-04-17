@@ -1211,9 +1211,9 @@ VALIDATION_STRINGENCY=LENIENT"
 `$BSUB -q $queue -cwd $outdir -J RunSV.$$ -o RunSV.$$.%J.stdout -e RunSV.$$.%J.stderr -We 24:00 -R "rusage[mem=2]" -R "rusage[iounits=0]" -M 4 -n 1 "$PERL $SVpipeline -c $sv_config_file -d $datadir -o $outdir"`;
 ```
 
-```
-# FindCoveredIntervals Python Script
 
+# FindCoveredIntervals Python Script
+```
 "$BSUB 
 -q $queue 
 -cwd $outdir 
@@ -1236,9 +1236,9 @@ $FindCoveredIntervals
 -bsub $BSUB 
 -o $outdir\"";
 ```
-```
-# FindCoveredIntervals Python Script
 
+# FindCoveredIntervals Python Script
+```
 `$BSUB
 -q $queue
 -cwd $outdir
