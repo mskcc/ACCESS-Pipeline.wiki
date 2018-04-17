@@ -7,4 +7,3 @@ Our repository consists of the following directories:
 - `/vendor_tools` .jar files or prebuilt binaries that can be called from the .cwl files
 - `/python_tools` .py files that can be called from the .cwl files
 - `/workflows` .cwl files that chain together the .cwl files from `/cwl_tools` into full workflows
-- `/runs` saved versions of past runs on various pools
