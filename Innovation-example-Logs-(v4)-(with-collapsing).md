@@ -1142,3 +1142,68 @@ Runtime.totalMemory()=2058354688
 [step separate_bams] completed success
 [workflow innovation_pipeline.cwl] completed success
 ```
+```
+{
+    "standard_bams": [
+        {
+            "checksum": "sha1$f51d687de04f72ca73b7a89fd00e8e2abd420f39",
+            "basename": "super_small_001_cl_aln_srt_MD_IR_FX_BR.bam",
+            "location": "file:///home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR.bam",
+            "path": "/home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR.bam",
+            "secondaryFiles": [
+                {
+                    "checksum": "sha1$1613df4e5006c211f004312cc2cebb7bea2a92f3",
+                    "basename": "super_small_001_cl_aln_srt_MD_IR_FX_BR.bai",
+                    "location": "file:///home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR.bai",
+                    "path": "/home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR.bai",
+                    "class": "File",
+                    "size": 59488
+                }
+            ],
+            "class": "File",
+            "size": 3035
+        }
+    ],
+    "simplex_duplex_bams": [
+        {
+            "checksum": "sha1$524cc7ceec580cc40f748f59d4deb4da2ed5fca2",
+            "basename": "super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-simplex-duplex.bam",
+            "location": "file:///home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-simplex-duplex.bam",
+            "path": "/home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-simplex-duplex.bam",
+            "class": "File",
+            "size": 1639
+        }
+    ],
+    "unfiltered_bams": [
+        {
+            "checksum": "sha1$10df5f7e703c7f6fc15cb21e2cc7735dbbd9d6c7",
+            "basename": "super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX.bam",
+            "location": "file:///home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX.bam",
+            "path": "/home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX.bam",
+            "secondaryFiles": [
+                {
+                    "checksum": "sha1$a574acd61872a7eb32c9da35bc1dd73e48cf7aaf",
+                    "basename": "super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX.bai",
+                    "location": "file:///home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX.bai",
+                    "path": "/home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX.bai",
+                    "class": "File",
+                    "size": 59488
+                }
+            ],
+            "class": "File",
+            "size": 5538
+        }
+    ],
+    "duplex_bams": [
+        {
+            "checksum": "sha1$524cc7ceec580cc40f748f59d4deb4da2ed5fca2",
+            "basename": "super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam",
+            "location": "file:///home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam",
+            "path": "/home/johnsoni/super_small_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam",
+            "class": "File",
+            "size": 1639
+        }
+    ]
+}
+Final process status is success
+```
