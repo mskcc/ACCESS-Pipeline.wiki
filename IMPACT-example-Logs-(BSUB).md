@@ -1262,3 +1262,51 @@ $FindCoveredIntervals
 -bsub $BSUB
 -o $outdir"`;
 ```
+
+# Abra
+```
+"$BSUB
+-q $queue
+-cwd $outdir
+-J RunFindCoveredInterval_IR.$i.$$
+-o RunFindCoveredInterval_IR.$i.$$.%J.stdout
+-e RunFindCoveredInterval.$i.$$.%J.stderr
+-R \"rusage[mem=8]\"
+-R \"rusage[iounits=0]\"
+-M 12
+-n 1
+\"$PYTHON $FindCoveredIntervals
+-i $inputFiles
+-of $targetFilePrefix
+-t 4
+-r $Reference
+-g $GATK
+-j $JAVA_1_7
+-q $queue
+-bsub $BSUB
+-o $outdir\"";
+```
+
+```
+`$BSUB
+-q $queue
+-cwd $outdir
+-J RunFindCoveredInterval_IR.$i.$$
+-o RunFindCoveredInterval_IR.$i.$$.%J.stdout
+-e RunFindCoveredInterval.$i.$$.%J.stderr
+-We 24:00
+-R "rusage[mem=8]"
+-R "rusage[iounits=0]"
+-M 12
+-n 1
+"$PYTHON $FindCoveredIntervals
+-i $inputFiles
+-of $targetFilePrefix
+-t 4
+-r $Reference
+-g $GATK
+-j $JAVA_1_7
+-q $queue
+-bsub $BSUB
+-o $outdir"`;
+```
