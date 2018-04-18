@@ -34,3 +34,5 @@ Also, notice that the `47982526` from the first read matches the `47982526` from
   - FX = Picard's FixMateInformation step
   - CL = Usually refers to fastqs that have been CLipped (adapter sequence remove from end)
   - BR = GATK's Base Quality Score Recalibration step
+
+- "Therefore if you look at a SAM/BAM file (for Illumina data at least), it should be the case that in any pair of reads with the 0×02 bit set (i.e. considered a proper pair), exactly one of the two reads will have the 0×10 bit set as well (i.e. it is reverse-complemented; again, see the SAM file spec).  For the read with its 0×10 bit set, the “SEQ” listed in the SAM file will be the reverse complement of the original read as seen in the FASTQ.  That means that in the SAM file, the SEQs for a pair of reads are now both being presented in forward orientation even though the “FR” orientation information is stored in the FLAG." http://www.cureffi.org/2012/12/19/forward-and-reverse-reads-in-paired-end-sequencing/
