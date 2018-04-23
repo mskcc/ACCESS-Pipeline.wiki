@@ -1,1 +1,0 @@
-This section is for resources mainly for Ian's reference
