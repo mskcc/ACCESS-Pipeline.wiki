@@ -1,6 +1,6 @@
 When writing a genomics pipeline it is very useful to have test data that is downsampled so that changes to the pipeline can be made and tested quickly. 
 
-See [generating test data]() for how to get the initial fastqs.
+See [generating test data](https://github.com/mskcc/Innovation-Pipeline/wiki/Creating-Test-Data) for how to get the initial fastqs.
 
 Next follow these steps to create the necessary supplementary files required by GATK, Picard, etc...
 
