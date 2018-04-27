@@ -4,7 +4,6 @@ This project is focused on incorporating methods of "collapsing" a bam file acro
 
 Our repository consists of the following directories:
 - `/cwl_tools`: .cwl files that specify the parameters to be supplied to the underlying tools
-- `/vendor_tools` .jar files or prebuilt binaries that can be called from the .cwl files
 - `/python_tools` .py files that can be called from the .cwl files
 - `/workflows` .cwl files that chain together the .cwl files from `/cwl_tools` into full workflows
-- `/test` test scripts and data 
+- `/test` test `inputs.yaml` files and data 
