@@ -25,7 +25,7 @@ df.groupby(['method', 'sample']).mean()
 ```
 Code is good, but in general, less code, and less indentation is probably preferable
 
-### 4. There's a better way
+### 4. There might be a library method 
 Pandas and numpy have solved like every possible imaginable change you could want from the data. For example, let's say you want to get the average coverage for each sample, for each collapsing method, and group into bins.
 
 Instead of:
