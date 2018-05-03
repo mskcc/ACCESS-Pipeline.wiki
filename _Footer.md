@@ -1,1 +1,1 @@
-Footers are cool
+Footer is such a weird word
