@@ -23,4 +23,4 @@ Try:
 ```
 df.groupby(['method', 'sample']).mean()
 ```
-In general, less indentation is probably preferable
+Code is good, but in general, less code, and less indentation is probably preferable
