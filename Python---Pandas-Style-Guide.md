@@ -1,4 +1,4 @@
-Generally the [PEP 8 Style Guide](https://www.python.org/dev/peps/pep-0008/) is a good reference; look into a PEP linting program for your editor. Here are some additional hints specific to Pandas:
+Generally the [PEP 8 Style Guide](https://www.python.org/dev/peps/pep-0008/) is a good reference; look into a PEP linting program for your editor. Here are some additional hints specific to Pandas.
 
 ### 1. Give names to your columns
 
