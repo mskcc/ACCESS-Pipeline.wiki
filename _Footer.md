@@ -1,1 +1,1 @@
-Footer is such a weird word
+Footer is such a weird word. Footer.
