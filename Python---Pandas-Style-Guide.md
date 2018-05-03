@@ -28,40 +28,30 @@ Code is good, but in general, less code, and less indentation is probably prefer
 ### 4. There's a better way
 Pandas and numpy have solved like every possible imaginable change you could want from the data. For example, let's say you want to get the average coverage for each sample, for each collapsing method, and group into bins.
 
-Instead of this:
+Instead of:
 ```
 all_bins = np.arange(round(min_gc - np.mod(min_gc, 0.05), 2), round(max_gc + 0.1 - np.mod(max_gc, 0.05), 2), 0.05)
 
 for method in all_methods:
     curr_table = tbl[tbl['method'] == method].copy()
-
     for sample in all_samples:
         curr_loc = curr_table[SAMPLE_ID_COLUMN] == sample
-
         curr_avg = np.mean(curr_table.loc[curr_loc, 'coverage'])
-
         if (curr_avg == 0):
-                curr_table.loc[curr_loc, 'coverage_norm'] = [0] * len(curr_table.loc[curr_loc, 'coverage'].values)
-            else:
-                curr_table.loc[curr_loc, 'coverage_norm'] = curr_table.loc[curr_loc, 'coverage'].values / curr_avg
-
-        for bin_idx in range(0, len(all_bins) - 1):
-
-            gt_boolv = (curr_table['gc'] >= all_bins[bin_idx])
-            lt_boolv = (curr_table['gc'] < all_bins[bin_idx + 1])
-
-            cur_coverages = curr_table[gt_boolv & lt_boolv]['coverage_norm']
-            avg_cov = np.mean(cur_coverages)
-
-            newDf = pd.DataFrame({
-                'method': [method],
-                'gc_bin': [all_bins[bin_idx]],
-                'coverage': [avg_cov]
-            })
-
-            final_bins_table = pd.concat([final_bins_table, newDf])
-
-    return final_bins_table
+            curr_table.loc[curr_loc, 'coverage_norm'] = [0] * len(curr_table.loc[curr_loc, 'coverage'].values)
+        else:
+            curr_table.loc[curr_loc, 'coverage_norm'] = curr_table.loc[curr_loc, 'coverage'].values / curr_avg
+    for bin_idx in range(0, len(all_bins) - 1):
+        gt_boolv = (curr_table['gc'] >= all_bins[bin_idx])
+        lt_boolv = (curr_table['gc'] < all_bins[bin_idx + 1])
+        cur_coverages = curr_table[gt_boolv & lt_boolv]['coverage_norm']
+        avg_cov = np.mean(cur_coverages)
+        newDf = pd.DataFrame({
+            'method': [method],
+            'gc_bin': [all_bins[bin_idx]],
+            'coverage': [avg_cov]
+        })
+        final_bins_table = pd.concat([final_bins_table, newDf])
 ```
 Try:
 ```
