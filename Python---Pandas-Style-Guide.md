@@ -10,4 +10,16 @@ This also brings up the point of defining column header strings in CONSTANT_VARI
 
 I'm not 100% sure on this one, but it feels like there's rarely a case when you need to create a new data frame in the code. Data will almost always come from other existing sources, and can usually be turned into whatever format you want through a combination of reshaping, grouping, merging, or subsetting. 
 
-### 3. ...
+### 3. For loops are so 00s
+Instead of:
+```
+for method in all_methods:
+    curr_table = tbl[tbl['method'] == method]
+    for sample in all_samples:
+        curr_loc = curr_table['sample'] == sample
+        curr_avg = np.mean(curr_table.loc[curr_loc, 'coverage'])
+```
+Try:
+```
+df.groupby(['method', 'sample']).mean()
+```
