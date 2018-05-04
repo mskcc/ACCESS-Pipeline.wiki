@@ -1,0 +1,563 @@
+Various errors I've encountered with CWL. Try a quick search through this page if you see an error. 
+
+
+### Java OutOfMemory error 
+Did you provide large enough limits for `ResourceRequirement` and java args? (`--server` will limit usage to 30GB by default):
+```
+P/W/jobdOa6G4    ('Resource file: ', '/home/johnsoni/cmo/cmo/data/cmo_resources.json')
+P/W/jobdOa6G4    Calling command:
+P/W/jobdOa6G4    /opt/common/CentOS_6/java/jdk1.8.0_25/bin/java -server -jar /home/johnsoni/software/fulcrum/fgbio-0.3.0.jar --tmp-dir=/scratch AnnotateBamWithUmis -i /ifs/work/bergerm1/Innovation/sandbox/ian/temp-results-EM_2_5/tmpG0H4uO/stg40a75601-b74e-4ceb-ad9c-1a4847b6591f/TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD.bam -f /ifs/work/bergerm1/Innovation/sandbox/ian/temp-results-EM_2_5/tmpG0H4uO/stg4b3e628c-4e1d-4178-8f50-78def5fe3743/TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD_Duplex_UMI_for_readNames.fastq -o TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD_fulcrumAnnotated.bam
+P/W/jobdOa6G4    2018-02-06 01:20:10,015 call_cmd INFO EXECUTING: /opt/common/CentOS_6/java/jdk1.8.0_25/bin/java -server -jar /home/johnsoni/software/fulcrum/fgbio-0.3.0.jar --tmp-dir=/scratch AnnotateBamWithUmis -i /ifs/work/bergerm1/Innovation/sandbox/ian/temp-results-EM_2_5/tmpG0H4uO/stg40a75601-b74e-4ceb-ad9c-1a4847b6591f/TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD.bam -f /ifs/work/bergerm1/Innovation/sandbox/ian/temp-results-EM_2_5/tmpG0H4uO/stg4b3e628c-4e1d-4178-8f50-78def5fe3743/TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD_Duplex_UMI_for_readNames.fastq -o TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD_fulcrumAnnotated.bam
+P/W/jobdOa6G4    [2018/02/06 01:20:23 | FgBioMain | Info] Executing AnnotateBamWithUmis from fgbio version 0.3.0 as johnsoni@u10.cbio.private on JRE 1.8.0_25-b17 with snappy
+P/W/jobdOa6G4    [2018/02/06 01:20:23 | AnnotateBamWithUmis | Info] Reading in UMIs from FASTQ.
+P/W/jobdOa6G4    [2018/02/07 02:05:17 | FgBioMain | Info] AnnotateBamWithUmis failed. Elapsed time: 1,485.11 minutes.
+P/W/jobdOa6G4    Exception in thread "main" java.lang.OutOfMemoryError: GC overhead limit exceeded
+P/W/jobdOa6G4     at scala.collection.immutable.HashMap$HashTrieMap.updated0(HashMap.scala:358)
+P/W/jobdOa6G4     at scala.collection.immutable.HashMap.$plus(HashMap.scala:62)
+P/W/jobdOa6G4     at scala.collection.immutable.HashMap.$plus(HashMap.scala:36)
+P/W/jobdOa6G4     at scala.collection.mutable.MapBuilder.$plus$eq(MapBuilder.scala:29)
+P/W/jobdOa6G4     at scala.collection.mutable.MapBuilder.$plus$eq(MapBuilder.scala:25)
+P/W/jobdOa6G4     at scala.collection.TraversableOnce.$anonfun$toMap$1(TraversableOnce.scala:317)
+P/W/jobdOa6G4     at scala.collection.TraversableOnce$$Lambda$228/1241938981.apply(Unknown Source)
+P/W/jobdOa6G4     at scala.collection.Iterator.foreach(Iterator.scala:929)
+P/W/jobdOa6G4     at scala.collection.Iterator.foreach$(Iterator.scala:929)
+P/W/jobdOa6G4     at scala.collection.AbstractIterator.foreach(Iterator.scala:1417)
+P/W/jobdOa6G4     at scala.collection.TraversableOnce.toMap(TraversableOnce.scala:316)
+P/W/jobdOa6G4     at scala.collection.TraversableOnce.toMap$(TraversableOnce.scala:314)
+P/W/jobdOa6G4     at scala.collection.AbstractIterator.toMap(Iterator.scala:1417)
+P/W/jobdOa6G4     at com.fulcrumgenomics.umi.AnnotateBamWithUmis.execute(AnnotateBamWithUmis.scala:81)
+P/W/jobdOa6G4     at com.fulcrumgenomics.cmdline.FgBioMain.makeItSo(FgBioMain.scala:99)
+P/W/jobdOa6G4     at com.fulcrumgenomics.cmdline.FgBioMain.makeItSoAndExit(FgBioMain.scala:80)
+P/W/jobdOa6G4     at com.fulcrumgenomics.cmdline.FgBioMain$.main(FgBioMain.scala:48)
+P/W/jobdOa6G4     at com.fulcrumgenomics.cmdline.FgBioMain.main(FgBioMain.scala)
+P/W/jobdOa6G4    2018-02-07 02:05:17,614 call_cmd CRITICAL Non Zero Exit Code 1 from /opt/common/CentOS_6/java/jdk1.8.0_25/bin/java -server -jar /home/johnsoni/software/fulcrum/fgbio-0.3.0.jar --tmp-dir=/scratch AnnotateBamWithUmis -i /ifs/work/bergerm1/Innovation/sandbox/ian/temp-results-EM_2_5/tmpG0H4uO/stg40a75601-b74e-4ceb-ad9c-1a4847b6591f/TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD.bam -f /ifs/work/bergerm1/Innovation/sandbox/ian/temp-results-EM_2_5/tmpG0H4uO/stg4b3e628c-4e1d-4178-8f50-78def5fe3743/TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD_Duplex_UMI_for_readNames.fastq -o TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD_fulcrumAnnotated.bam
+P/W/jobdOa6G4    2018-02-07 02:05:17,618 call_cmd CRITICAL Bailing out!
+P/W/jobdOa6G4    [job AnnotateBamWithUmis.cwl] Job error:
+P/W/jobdOa6G4    ../tools/fulcrum/AnnotateBamWithUmis.cwl:79:3: Error collecting output for parameter 'output_bam':
+P/W/jobdOa6G4    :1:1:   Did not find output file with glob pattern: '[u'TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD_fulcrumAnnotated.bam']'
+P/W/jobdOa6G4    ERROR:cwltool:[job AnnotateBamWithUmis.cwl] Job error:
+P/W/jobdOa6G4    ../tools/fulcrum/AnnotateBamWithUmis.cwl:79:3: Error collecting output for parameter 'output_bam':
+P/W/jobdOa6G4    :1:1:   Did not find output file with glob pattern: '[u'TD-grail-162-30ng_IGO_05500_EM_1_S1_standard_RG_MD_fulcrumAnnotated.bam']'
+P/W/jobdOa6G4    [job AnnotateBamWithUmis.cwl] completed permanentFail
+P/W/jobdOa6G4    WARNING:cwltool:[job AnnotateBamWithUmis.cwl] completed permanentFail
+P/W/jobdOa6G4    WARNING:toil.fileStore:LOG-TO-MASTER: Job used more disk than requested. Consider modifying the user script to avoid the chance of failure due to incorrectly requested resources. Job 7/c/jobsKPEis/g/tmpE4_uAY.tmp used 2725.64% (54.5 GB [58532675584B] used, 2.0 GB [2147483648B] requested) at the end of its run.
+P/W/jobdOa6G4    Traceback (most recent call last):
+P/W/jobdOa6G4      File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/worker.py", line 340, in main
+P/W/jobdOa6G4        job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+P/W/jobdOa6G4      File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/job.py", line 1289, in _runner
+P/W/jobdOa6G4        returnValues = self._run(jobGraph, fileStore)
+P/W/jobdOa6G4      File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/job.py", line 1234, in _run
+P/W/jobdOa6G4        return self.run(fileStore)
+P/W/jobdOa6G4      File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/cwl/cwltoil.py", line 310, in run
+P/W/jobdOa6G4        raise cwltool.errors.WorkflowException(status)
+P/W/jobdOa6G4    WorkflowException: permanentFail
+P/W/jobdOa6G4    ERROR:toil.worker:Exiting the worker because of a failed job on host u10.cbio.private
+P/W/jobdOa6G4    WARNING:toil.jobGraph:Due to failure we are reducing the remaining retry count of job 'cmo_fulcrum_annotate_bam_with_umis' cmo_fulcrum_annotate_bam_with_umis P/W/jobdOa6G4 with ID P/W/jobdOa6G4 to 0
+P/W/jobdOa6G4    WARNING:toil.jobGraph:We have increased the default memory of the failed job 'cmo_fulcrum_annotate_bam_with_umis' cmo_fulcrum_annotate_bam_with_umis P/W/jobdOa6G4 to 53687091200 bytes
+Job 'cmo_fulcrum_annotate_bam_with_umis' cmo_fulcrum_annotate_bam_with_umis P/W/jobdOa6G4 with ID P/W/jobdOa6G4 is completely failed
+No jobs left to run so exiting.
+Finished the main loop
+Waiting for service manager thread to finish ...
+... finished shutting down the service manager. Took 0.0064218044281 seconds
+Waiting for stats and logging collator thread to finish ...
+... finished collating stats and logs. Took 2.55398797989 seconds
+Finished toil run with 10 failed jobs
+Failed jobs at end of the run: 'cmo_fulcrum_annotate_bam_with_umis'...
+```
+
+
+### Expression Tool error
+The expression tools use javascript (Node must be installed) to organize intermediate files between steps. This results in some errors of the following form when the javascript is incorrect. For example, in this error, `self.dirname` was undefined. There are only very specific fields that can be referenced from any particular scope in the expressions in an ExpressionTool (as well as in `inputs` and `outputs` `valueFrom` fields, which are also parsed by the javascript interpreter. More info can be found here: [CWL Javascript expressions](http://www.commonwl.org/user_guide/13-expressions/), [CWL Javascript expressions](https://www.commonwl.org/v1.0/CommandLineTool.html#Expressions), [CWL ExpressionTools](https://www.commonwl.org/v1.0/Workflow.html#ExpressionTool).
+```
+:toil.worker:Next available file descriptor: 8
+INFO:toil:Running Toil version 3.8.0a1-00e1d79d29564886f5e43a9cd00e2ddec31e35c5-dirty.
+DEBUG:toil:Configuration: {'rescueJobsFrequency': 3600, 'logLevel': 'DEBUG', 'maxMemory': 9223372036854775807, 'jobStore': 'file:/ifs/work/bergerm1/Innovation/sandbox/ian/test_marianas_processumibam/tmp/jobstore-2a5ba1c0-0dd5-11e8-8645-8cdcd4013cd4', 'defaultPreemptable': False, 'disableHotDeployment': False, 'maxPreemptableServiceJobs': 9223372036854775807, 'servicePollingInterval': 60, 'workDir': '/ifs/work/bergerm1/Innovation/sandbox/ian/test_marianas_processumibam/tmp', 'stats': False, 'disableCaching': True, 'sseKey': None, 'nodeOptions': None, 'environment': {}, 'minNodes': 0, 'cleanWorkDir': 'never', 'maxCores': 9223372036854775807, 'minPreemptableNodes': 0, 'maxPreemptableNodes': 0, 'maxDisk': 9223372036854775807, 'scaleInterval': 30, 'deadlockWait': 60, 'preemptableNodeType': None, 'nodeType': None, 'clusterStats': None, 'defaultCores': 1, 'parasolMaxBatches': 10000, 'cseKey': None, 'betaInertia': 1.2, 'maxNodes': 10, 'scale': 1, 'writeLogs': '/ifs/work/bergerm1/Innovation/sandbox/ian/test_marianas_processumibam/log', 'badWorker': 0.0, 'defaultDisk': 10737418240, 'mesosMasterAddress': 'localhost:5050', 'restart': False, 'useAsync': True, 'preemptableCompensation': 0.0, 'parasolCommand': 'parasol', 'workflowID': 'fdc4ed05-ba30-40e2-8f10-0bc061f7b0d2', 'alphaPacking': 0.8, 'maxServiceJobs': 9223372036854775807, 'readGlobalFileMutableByDefault': False, 'badWorkerFailInterval': 0.01, 'maxLogFileSize': 64000, 'defaultMemory': 53687091200, 'preemptableNodeOptions': None, 'workflowAttemptNumber': 0, 'maxJobDuration': 9223372036854775807, 'clean': 'onSuccess', 'provisioner': None, 'batchSystem': 'singleMachine', 'retryCount': 0, 'writeLogsGzip': None}
+DEBUG:toil.worker:Parsed jobGraph
+DEBUG:toil.worker:Got a command to run: _toil 3/Y/jobiv0jgl/g/tmpRl0x6O.tmp /opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg toil.cwl.cwltoil False
+DEBUG:toil.job:Loading user module ModuleDescriptor(dirPath='/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg', name='toil.cwl.cwltoil', fromVirtualEnv=False).
+DEBUG:rdflib:RDFLib Version: 4.2.2
+DEBUG:toil.job:Getting CWLJob from module toil.cwl.cwltoil.
+DEBUG:toil.job:Getting IndirectDict from module toil.cwl.cwltoil.
+DEBUG:toil.job:Getting CommentedMap from module ruamel.yaml.comments.
+DEBUG:toil.job:Getting FileID from module toil.fileStore.
+DEBUG:toil.job:Getting Promise from module toil.job.
+DEBUG:toil.jobStores.fileJobStore:Path to job store directory is '/ifs/work/bergerm1/Innovation/sandbox/ian/test_marianas_processumibam/tmp/jobstore-2a5ba1c0-0dd5-11e8-8645-8cdcd4013cd4'.
+DEBUG:toil.job:Getting StepValueFrom from module toil.cwl.cwltoil.
+DEBUG:toil.job:Getting Config from module toil.common.
+DEBUG:toil.job:Getting defaultdict from module collections.
+DEBUG:toil.job:Getting list from module __builtin__.
+DEBUG:toil.job:Getting CommandLineTool from module cwltool.draft2tool.
+DEBUG:toil.job:Getting Names from module avro.schema.
+DEBUG:toil.job:Getting RecordSchema from module avro.schema.
+DEBUG:toil.job:Getting Field from module avro.schema.
+DEBUG:toil.job:Getting PrimitiveSchema from module avro.schema.
+DEBUG:toil.job:Getting PreservedScalarString from module ruamel.yaml.scalarstring.
+DEBUG:toil.job:Getting UnionSchema from module avro.schema.
+DEBUG:toil.job:Getting EnumSchema from module avro.schema.
+DEBUG:toil.job:Getting ArraySchema from module avro.schema.
+DEBUG:toil.job:Getting CommentedSeq from module ruamel.yaml.comments.
+DEBUG:toil.job:Getting LineCol from module ruamel.yaml.comments.
+DEBUG:toil.job:Getting Comment from module ruamel.yaml.comments.
+DEBUG:toil.job:Getting CommentToken from module ruamel.yaml.tokens.
+DEBUG:toil.job:Getting Mark from module ruamel.yaml.error.
+DEBUG:toil.job:Getting Format from module ruamel.yaml.comments.
+DEBUG:toil.job:Getting Builder from module cwltool.builder.
+DEBUG:toil.job:Getting StdFsAccess from module cwltool.stdfsaccess.
+DEBUG:toil.job:Getting ModuleDescriptor from module toil.resource.
+DEBUG:toil.job:Getting set from module __builtin__.
+DEBUG:toil.fileStore:LOG-TO-MASTER: Job 3/Y/jobiv0jgl/g/tmpRl0x6O.tmp used 0.00% (2.0 KB [2048B] used, 2.0 GB [2147483648B] requested) at the end of its run.
+Traceback (most recent call last):
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/worker.py", line 340, in main
+    job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/job.py", line 1289, in _runner
+    returnValues = self._run(jobGraph, fileStore)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/job.py", line 1234, in _run
+    return self.run(fileStore)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/cwl/cwltoil.py", line 280, in run
+    cwljob = resolve_indirect(self.cwljob)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/cwl/cwltoil.py", line 124, in resolve_indirect
+    ev[k] = v.do_eval(res, res[k])
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/toil-3.8.0a1-py2.7.egg/toil/cwl/cwltoil.py", line 96, in do_eval
+    None, None, {}, context=ctx)
+  File "build/bdist.linux-x86_64/egg/cwltool/expression.py", line 217, in do_eval
+    raise WorkflowException("Expression evaluation error:\n%s" % e)
+WorkflowException: Expression evaluation error:
+No JSON object could be decoded
+script was:
+01 "use strict";
+02 var inputs = {
+03     "mismatches": "1",
+04     "min_consensus_percent": "90",
+05     "first_pass_file": {
+06         "checksum": "sha1$908f110486d12381d3660caafb949b1e9141c7e6",
+07         "basename": "first-pass.mate-position-sorted.txt",
+08         "location": "file:///ifs/work/bergerm1/Innovation/sandbox/ian/test_marianas_processumibam/tmpXfoi1g/first-pass.mate-position-sorted.txt",
+09         "path": [
+10             "E/y/tmp2POKb8.tmp",
+11             "first-pass.mate-position-sorted.txt"
+12         ],
+13         "class": "File",
+14         "size": 377542
+15     },
+16     "wobble": "2",
+17     "reference_fasta_fai": "/ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta.fai",
+18     "reference_fasta": "/ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta",
+19     "pileup": {
+20         "class": "File",
+21         "path": [
+22             "Q/M/tmpekTckJ.tmp",
+23             "sample-pileup.txt"
+24         ],
+25         "location": "file:///home/johnsoni/Innovation-Pipeline/test/test-data/waltz/PileupMetrics-standard/sample-pileup.txt",
+26         "basename": "sample-pileup.txt",
+27         "dirname": "file:///home/johnsoni/Innovation-Pipeline/test/test-data/waltz/PileupMetrics-standard",
+28         "nameroot": "sample-pileup",
+29         "nameext": ".txt"
+30     },
+31     "first_pass_output_dir": {
+32         "checksum": "sha1$908f110486d12381d3660caafb949b1e9141c7e6",
+33         "basename": "first-pass.mate-position-sorted.txt",
+34         "location": "file:///ifs/work/bergerm1/Innovation/sandbox/ian/test_marianas_processumibam/tmpXfoi1g/first-pass.mate-position-sorted.txt",
+35         "path": [
+36             "E/y/tmp2POKb8.tmp",
+37             "first-pass.mate-position-sorted.txt"
+38         ],
+39         "class": "File",
+40         "size": 377542
+41     },
+42     "input_bam": {
+43         "class": "File",
+44         "path": [
+45             "t/N/tmppuFeKI.tmp",
+46             "from_MD.bam"
+47         ],
+48         "location": "file:///home/johnsoni/Innovation-Pipeline/test/test-data/picard/from_MD.bam",
+49         "basename": "from_MD.bam",
+50         "dirname": "file:///home/johnsoni/Innovation-Pipeline/test/test-data/picard",
+51         "nameroot": "from_MD",
+52         "nameext": ".bam"
+53     }
+54 };
+55 var self = {
+56     "checksum": "sha1$908f110486d12381d3660caafb949b1e9141c7e6",
+57     "basename": "first-pass.mate-position-sorted.txt",
+58     "location": "file:///ifs/work/bergerm1/Innovation/sandbox/ian/test_marianas_processumibam/tmpXfoi1g/first-pass.mate-position-sorted.txt",
+59     "path": [
+60         "E/y/tmp2POKb8.tmp",
+61         "first-pass.mate-position-sorted.txt"
+62     ],
+63     "class": "File",
+64     "size": 377542
+65 };
+66 var runtime = {
+67     "tmpdir": null,
+68     "outdir": null
+69 };
+70 (function(){return (( self.dirname ));})()
+stdout was: 'undefined
+'
+stderr was: ''
+```
+
+### schema_salad.validate.ValidationException
+[Schema Salad](https://github.com/common-workflow-language/schema_salad) is the specification for how cwl documents should be formatted, and what fields are allowed in which places. These errors come from times when you don't obey such rules. 
+```
+schema_salad.validate.ValidationException: ("mapSubject '%s' value '%s' is not a dictand does not have a mapPredicate", 'standard_pipeline.cwl', None)
+
+# This is caused by:
+
+cwltool:overrides:
+  standard_pipeline.cwl:
+
+# Which is missing a value for the standard_pipeline.cwl key 
+```
+
+### Duplicate Keys in a yaml file
+This somewhat uninformative error arises from (among other reasons) the case when you've included two of the same key in a cwl or yaml file, for example you included the `inputs:` section twice, or one of the inputs twice. 
+```
+Traceback (most recent call last):
+  File "../python_tools/pipeline_kickoff/create_inputs_from_title_file.py", line 579, in <module>
+    main()
+  File "../python_tools/pipeline_kickoff/create_inputs_from_title_file.py", line 575, in main
+    write_inputs_file(args, title_file)
+  File "../python_tools/pipeline_kickoff/create_inputs_from_title_file.py", line 479, in write_inputs_file
+    include_tool_resources(fh, tool_resources_file_path)
+  File "../python_tools/pipeline_kickoff/create_inputs_from_title_file.py", line 387, in include_tool_resources
+    resource_overrides = ruamel.yaml.round_trip_load(stream)
+  File "/Users/johnsoni/Desktop/virtualenv/cwltool_test/lib/python2.7/site-packages/ruamel/yaml/main.py", line 144, in round_trip_load
+    return load(stream, RoundTripLoader, version, preserve_quotes=preserve_quotes)
+  File "/Users/johnsoni/Desktop/virtualenv/cwltool_test/lib/python2.7/site-packages/ruamel/yaml/main.py", line 95, in load
+    return loader._constructor.get_single_data()
+  File "/Users/johnsoni/Desktop/virtualenv/cwltool_test/lib/python2.7/site-packages/ruamel/yaml/constructor.py", line 88, in get_single_data
+    return self.construct_document(node)
+  File "/Users/johnsoni/Desktop/virtualenv/cwltool_test/lib/python2.7/site-packages/ruamel/yaml/constructor.py", line 98, in construct_document
+    for dummy in generator:
+  File "/Users/johnsoni/Desktop/virtualenv/cwltool_test/lib/python2.7/site-packages/ruamel/yaml/constructor.py", line 1226, in construct_yaml_map
+    self.construct_mapping(node, data)
+  File "/Users/johnsoni/Desktop/virtualenv/cwltool_test/lib/python2.7/site-packages/ruamel/yaml/constructor.py", line 1149, in construct_mapping
+    maptyp._yaml_add_comment(key_node.comment, key=key)
+  File "/Users/johnsoni/Desktop/virtualenv/cwltool_test/lib/python2.7/site-packages/ruamel/yaml/comments.py", line 580, in _yaml_add_comment
+    self.yaml_key_comment_extend(key, comment)
+  File "/Users/johnsoni/Desktop/virtualenv/cwltool_test/lib/python2.7/site-packages/ruamel/yaml/comments.py", line 203, in yaml_key_comment_extend
+    l[1].extend(comment[0])
+TypeError: 'NoneType' object is not iterable
+```
+
+### Scatter different lengths lists error
+Are you sure that your scatter params are all lists of the same length?
+```
+DEBUG:toil.fileStore:LOG-TO-MASTER: Job 9/s/job7mvBRS/g/tmpcFYQs3.tmp used 0.00% (4.5 KB [4608B] used, 10.0 GB [10737418240B] requested) at the end of its run.
+Traceback (most recent call last):
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/worker.py", line 313, in workerScript
+    job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/job.py", line 1327, in _runner
+    returnValues = self._run(jobGraph, fileStore)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/job.py", line 1272, in _run
+    return self.run(fileStore)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 583, in run
+    copyjob[sc] = cwljob[sc][i]
+IndexError: list index out of range
+```
+
+### Toil bsub job error
+Toil tries to parse the job id from the results of bsub after it submits a job. In some cases when the job can't be submitted this error represents Toil failing to parse the job id. 
+```
+w01.cbio.private 2018-04-21 19:51:49,080 Thread-401 DEBUG toil.batchSystems.lsf: bjobs detected job pending for job: 18985694
+w01.cbio.private 2018-04-21 19:51:49,370 Thread-401 DEBUG toil.batchSystems.abstractGridEngineBatchSystem: Running ['bsub', '-cwd', '.', '-o', '/dev/null', '-e', '/dev/null', '-J', 'toil_job_50', '-R', 'select[type==X86_64 && mem > 29] rusage[mem=29]', '-M', '29', '-n', '1', '-S', '1', u'/home/johnsoni/test10/bin/_toil_worker file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/ProcessLoopUMIFastq.cwl file:/ifs/work/bergerm1/Innovation/sandbox/ian/EF_4_20-collapsing/tmp/jobstore-3b7bd450-45bd-11e8-973f-645106ef9e4c 3/Q/jobLs4uB2']
+Failed in an LSF library call: Failed in sending/receiving a message: Operation not permitted. Job not submitted.
+w01.cbio.private 2018-04-21 19:51:49,497 Thread-401 DEBUG toil.batchSystems.lsf: BSUB:
+Exception in thread Thread-401:
+Traceback (most recent call last):
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/threading.py", line 810, in __bootstrap_inner
+    self.run()
+  File "/home/johnsoni/test10/lib/python2.7/site-packages/toil-3.15.0-py2.7.egg/toil/batchSystems/abstractGridEngineBatchSystem.py", line 219, in run
+    activity |= self.createJobs(newJob)
+  File "/home/johnsoni/test10/lib/python2.7/site-packages/toil-3.15.0-py2.7.egg/toil/batchSystems/abstractGridEngineBatchSystem.py", line 121, in createJobs
+    batchJobID = self.submitJob(subLine)
+  File "/home/johnsoni/test10/lib/python2.7/site-packages/toil-3.15.0-py2.7.egg/toil/batchSystems/lsf.py", line 80, in submitJob
+    result = int(line.strip().split()[1].strip('<>'))
+IndexError: list index out of range
+```
+
+### Trying to call python script directly
+You are trying to run a python script without specifying python.
+either use:
+#!/opt/common/CentOS_6-dev/python/python-2.7.10/bin/python
+or:
+python <script.py>
+```
+DEBUG:toil.jobStores.fileJobStore:Path to job store directory is '/ifs/work/bergerm1/Innovation/sandbox/ian/tdg_04-04_22-36/tmp/jobstore-16cb345c-387a-11e8-a966-645106ef9e4c'.
+[job reverse_clip.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/tdg_04-04_22-36/out_tmpdirIocuOV$ /home/johnsoni/Innovation-Pipeline/python_tools/reverse_clip.py \
+    /ifs/work/bergerm1/Innovation/sandbox/ian/tdg_04-04_22-36/tmp902KrO/stg20ee6552-e53e-49b6-84c1-f7a528398aa4/indexed14-105258897-105259017_mapped_paired_samtSRT_R1.fastq \
+    /ifs/work/bergerm1/Innovation/sandbox/ian/tdg_04-04_22-36/tmp902KrO/stge326a059-4aa5-4669-aa89-e46d3e1d8fcc/indexed14-105258897-105259017_mapped_paired_samtSRT_R2.fastq
+INFO:cwltool:[job reverse_clip.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/tdg_04-04_22-36/out_tmpdirIocuOV$ /home/johnsoni/Innovation-Pipeline/python_tools/reverse_clip.py \
+    /ifs/work/bergerm1/Innovation/sandbox/ian/tdg_04-04_22-36/tmp902KrO/stg20ee6552-e53e-49b6-84c1-f7a528398aa4/indexed14-105258897-105259017_mapped_paired_samtSRT_R1.fastq \
+    /ifs/work/bergerm1/Innovation/sandbox/ian/tdg_04-04_22-36/tmp902KrO/stge326a059-4aa5-4669-aa89-e46d3e1d8fcc/indexed14-105258897-105259017_mapped_paired_samtSRT_R2.fastq
+Exception while running job
+Traceback (most recent call last):
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/job.py", line 233, in _execute
+    job_script_contents=job_script_contents,
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/job.py", line 445, in _job_popen
+    cwd=cwd)
+  File "/home/johnsoni/python/lib/python2.7/subprocess.py", line 710, in __init__
+    errread, errwrite)
+  File "/home/johnsoni/python/lib/python2.7/subprocess.py", line 1335, in _execute_child
+    raise child_exception
+OSError: [Errno 8] Exec format error
+```
+
+### Expression Tool error:
+```
+# One possible cause for this error might be the following:
+
+#expression: |
+#  "${
+#    var found;
+
+
+# Should be:
+
+
+#expression: |
+#  ${
+#    var found;
+```
+```
+luna.cbio.private 2018-03-12 17:58:32,889 MainThread WARNING toil.leader: j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/worker.py", line 309, in workerScript
+2018-03-12 17:58:32,889 - toil.leader - WARNING - j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/worker.py", line 309, in workerScript
+luna.cbio.private 2018-03-12 17:58:32,889 MainThread WARNING toil.leader: j/2/jobAtfhKH        job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+2018-03-12 17:58:32,889 - toil.leader - WARNING - j/2/jobAtfhKH        job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+luna.cbio.private 2018-03-12 17:58:32,889 MainThread WARNING toil.leader: j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/job.py", line 1328, in _runner
+2018-03-12 17:58:32,889 - toil.leader - WARNING - j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/job.py", line 1328, in _runner
+luna.cbio.private 2018-03-12 17:58:32,889 MainThread WARNING toil.leader: j/2/jobAtfhKH        returnValues = self._run(jobGraph, fileStore)
+2018-03-12 17:58:32,889 - toil.leader - WARNING - j/2/jobAtfhKH        returnValues = self._run(jobGraph, fileStore)
+luna.cbio.private 2018-03-12 17:58:32,889 MainThread WARNING toil.leader: j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/job.py", line 1273, in _run
+2018-03-12 17:58:32,889 - toil.leader - WARNING - j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/job.py", line 1273, in _run
+luna.cbio.private 2018-03-12 17:58:32,889 MainThread WARNING toil.leader: j/2/jobAtfhKH        return self.run(fileStore)
+2018-03-12 17:58:32,889 - toil.leader - WARNING - j/2/jobAtfhKH        return self.run(fileStore)
+luna.cbio.private 2018-03-12 17:58:32,890 MainThread WARNING toil.leader: j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 555, in run
+2018-03-12 17:58:32,890 - toil.leader - WARNING - j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 555, in run
+luna.cbio.private 2018-03-12 17:58:32,890 MainThread WARNING toil.leader: j/2/jobAtfhKH        cwljob = resolve_indirect(self.cwljob)
+2018-03-12 17:58:32,890 - toil.leader - WARNING - j/2/jobAtfhKH        cwljob = resolve_indirect(self.cwljob)
+luna.cbio.private 2018-03-12 17:58:32,890 MainThread WARNING toil.leader: j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 172, in resolve_indirect
+2018-03-12 17:58:32,890 - toil.leader - WARNING - j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 172, in resolve_indirect
+luna.cbio.private 2018-03-12 17:58:32,890 MainThread WARNING toil.leader: j/2/jobAtfhKH        res = _resolve_indirect_inner(inner)
+2018-03-12 17:58:32,890 - toil.leader - WARNING - j/2/jobAtfhKH        res = _resolve_indirect_inner(inner)
+luna.cbio.private 2018-03-12 17:58:32,890 MainThread WARNING toil.leader: j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 152, in _resolve_indirect_inner
+2018-03-12 17:58:32,890 - toil.leader - WARNING - j/2/jobAtfhKH      File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 152, in _resolve_indirect_inner
+luna.cbio.private 2018-03-12 17:58:32,890 MainThread WARNING toil.leader: j/2/jobAtfhKH        r[k] = v[1].get(v[0])
+2018-03-12 17:58:32,890 - toil.leader - WARNING - j/2/jobAtfhKH        r[k] = v[1].get(v[0])
+luna.cbio.private 2018-03-12 17:58:32,890 MainThread WARNING toil.leader: j/2/jobAtfhKH    AttributeError: 'unicode' object has no attribute 'get'
+2018-03-12 17:58:32,890 - toil.leader - WARNING - j/2/jobAtfhKH    AttributeError: 'unicode' object has no attribute 'get'
+```
+
+### No comments in json files
+```
+Traceback (most recent call last):
+  File "/home/johnsoni/virtualenv/bin/cmo_process_loop_umi_fastq", line 4, in <module>
+    __import__('pkg_resources').run_script('cmo==1.9.2', 'cmo_process_loop_umi_fastq')
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/pkg_resources/__init__.py", line 750, in run_script
+    self.require(requires)[0].run_script(script_name, ns)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/pkg_resources/__init__.py", line 1527, in run_script
+    exec(code, namespace, namespace)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cmo-1.9.2-py2.7.egg/EGG-INFO/scripts/cmo_process_loop_umi_fastq", line 5, in <module>
+    import cmo
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cmo-1.9.2-py2.7.egg/cmo/__init__.py", line 1, in <module>
+    from . import bwa
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cmo-1.9.2-py2.7.egg/cmo/bwa.py", line 2, in <module>
+    from . import util
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cmo-1.9.2-py2.7.egg/cmo/util.py", line 19, in <module>
+    json_config = json.load(open(resource_file))
+  File "/home/johnsoni/python/lib/python2.7/json/__init__.py", line 291, in load
+    **kw)
+  File "/home/johnsoni/python/lib/python2.7/json/__init__.py", line 339, in loads
+    return _default_decoder.decode(s)
+  File "/home/johnsoni/python/lib/python2.7/json/decoder.py", line 364, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/home/johnsoni/python/lib/python2.7/json/decoder.py", line 380, in raw_decode
+    obj, end = self.scan_once(s, idx)
+ValueError: Expecting property name: line 301 column 1 (char 14292)
+
+# Json error - did you try to put a comment in a json file? That might give this json error
+
+baseCommand: [samtools]
+
+samtools view asdf.bam | awk '{ print $1 "\t" $3 "\t" $4 "\t" $4 + length($10) - 1 }' > asdf_readNames.bed
+```
+
+### log file not found
+Did you run out of disk space? Did you accidentally delete the outputs or log folder?
+```
+# EF Failure:
+IOError: [Errno 2] No such file or directory: u'/ifs/work/bergerm1/Innovation/sandbox/ian/EF_04-05_10-11/log/file:---home-johnsoni-Innovation--Pipeline-cwl_tools-marianas-ProcessLoopUMIFastq.cwl_-opt-common-CentOS_6-java-jdk1.8.0_31-bin-java_q-n-jobGoLIED571.log'
+
+# DY Failure:
+IOError: [Errno 2] No such file or directory: u'/ifs/work/bergerm1/Innovation/sandbox/ian/DY_04-04_22-21/log/file:---home-johnsoni-Innovation--Pipeline-cwl_tools-marianas-ProcessLoopUMIFastq.cwl_-opt-common-CentOS_6-java-jdk1.8.0_31-bin-java_O-N-jobzqLre35645.log'
+RuntimeError: The directory specified by --workDir or TOIL_WORKDIR (/ifs/work/bergerm1/Innovation/sandbox/ian/DY_04-04_22-21/tmp) does not exist.
+
+# see:
+https://github.com/nodejs/node/issues/5131
+
+# see also core.3893
+
+# Theory is that these errors are related to trying to write a large log file
+# Try running large runs without --logDebug, use --logWarn or no parameter
+
+# Other theory is that sandbox is too full atm:
+# what is the limit for sandbox? is there a limit for ~?
+```
+
+### KeyError - misnamed input
+```
+luna.cbio.private 2018-03-20 16:55:02,460 MainThread DEBUG chardet.charsetprober: EUC-TW Taiwan confidence = 0.01
+Workflow checker warning:
+../../workflows/module-1.cwl:151:16: Source 'bai' of type ["null", "File"] is partially incompatible
+../../workflows/module-1.cwl:84:5:   with sink 'bai' of type "File"
+luna.cbio.private 2018-03-20 16:55:03,462 MainThread WARNING cwltool: Workflow checker warning:
+../../workflows/module-1.cwl:151:16: Source 'bai' of type ["null", "File"] is partially incompatible
+../../workflows/module-1.cwl:84:5:   with sink 'bai' of type "File"
+Traceback (most recent call last):
+  File "/home/johnsoni/virtualenv/bin/toil-cwl-runner", line 11, in <module>
+    sys.exit(main())
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 923, in main
+    strict=useStrict)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/load_tool.py", line 352, in load_tool
+    makeTool, kwargs if kwargs else {})
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/load_tool.py", line 322, in make_tool
+    tool = makeTool(processobj, **kwargs)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 247, in toilMakeTool
+    return cwltool.workflow.defaultMakeTool(toolpath_object, **kwargs)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/workflow.py", line 40, in defaultMakeTool
+    return Workflow(toolpath_object, **kwargs)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/workflow.py", line 526, in __init__
+    self.steps.append(WorkflowStep(step, n, **kwargs))
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/workflow.py", line 681, in __init__
+    self.embedded_tool = kwargs.get("makeTool")(toolpath_object["run"], **kwargs)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/toil/cwl/cwltoil.py", line 247, in toilMakeTool
+    return cwltool.workflow.defaultMakeTool(toolpath_object, **kwargs)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/workflow.py", line 40, in defaultMakeTool
+    return Workflow(toolpath_object, **kwargs)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/workflow.py", line 547, in __init__
+    static_checker(workflow_inputs, workflow_outputs, step_inputs, step_outputs)
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/workflow.py", line 585, in static_checker
+    step_inputs_val = check_all_types(src_dict, step_inputs, "source")
+  File "/home/johnsoni/virtualenv/lib/python2.7/site-packages/cwltool/workflow.py", line 655, in check_all_types
+    srcs_of_sink = [src_dict[parm_id]]
+KeyError: u'file:///home/johnsoni/Innovation-Pipeline/workflows/test-data-generator.cwl#scatter/0f92c516-e716-4124-a0ae-ba8f66532362/sort_bam/bam'
+
+######## The cause of this^ error was:
+
+#sort_bam:
+#  run: ../cwl_tools/samtools/sort-by-coordinate.cwl
+#  in:
+#    bam: module_1/bam
+#  out: [output_bam]
+#
+#index_bam:
+#  run: ../cwl_tools/samtools/index.cwl
+#  in:
+#    input_bam: sort_bam/bam        <---- Misnamed input!
+#  out: [bam, bai]
+```
+
+
+### Check you version of cwltool
+Is your virtual environment active? Are you using the correct versions of Toil & Cwltool?
+```
+ johnsoni@luna  ~/Innovation-Pipeline/test/workflows/innovation_pipeline  cwltool --outdir . ../../../workflows/innovation_pipeline.cwl inputs.yaml
+/opt/common/CentOS_6-dev/python/python-2.7.10/bin/cwltool 1.0.20170413194156
+Resolved '../../../workflows/innovation_pipeline.cwl' to 'file:///home/johnsoni/Innovation-Pipeline/workflows/innovation_pipeline.cwl'
+inputs.yaml:118:3: invalid field `waltz_path`, expected one of: 'abra_path', 'arrg_path', 'bwa_path', 'cutadapt_path', 'fastqc_path', 'fx_path', 'gatk_path', 'java_7', 'java_8', 'marianas_path', 'perl_5', 'picard_path', 'trimgalore_path'
+invalid field `run_tools`, expected one of: 'fastq1', 'fastq2', 'java_8', 'marianas_path', 'output_project_folder', 'sample_sheet', 'umi_length'
+[job umi_clipping] /scratch/tmpWFJoz6$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
+    -server \
+    -Xms8g \
+    -Xmx8g \
+    -cp \
+    /home/johnsoni/vendor_tools/Marianas-1.5.jar \
+    org.mskcc.marianas.umi.duplex.fastqprocessing.ProcessLoopUMIFastq \
+    /scratch/tmptUxHFy/stg13f40d32-8d10-4077-99a3-38911e3df58e/test_sample_bc_clipping-reversed_R1_001.fastq.gz \
+    3 \
+    .
+Exception in thread "main" java.io.FileNotFoundException: /scratch/tmptUxHFy/stg13f40d32-8d10-4077-99a3-38911e3df58e/test_sample_bc_clipping-reversed_R2_001.fastq.gz (No such file or directory)
+	at java.io.FileInputStream.open(Native Method)
+	at java.io.FileInputStream.<init>(FileInputStream.java:138)
+	at org.mskcc.marianas.umi.duplex.fastqprocessing.ProcessLoopUMIFastq.main(ProcessLoopUMIFastq.java:56)
+[job umi_clipping] Job error:
+../../../cwl_tools/marianas/ProcessLoopUMIFastq.cwl:71:3: Error collecting output for parameter 'composite_umi_frequencies':
+../../../cwl_tools/marianas/ProcessLoopUMIFastq.cwl:74:7:   Did not find output file with glob pattern: '[u'**/composite-umi-frequencies.txt']'
+[job umi_clipping] completed permanentFail
+Workflow cannot make any more progress.
+Final process status is permanentFail
+
+# Is your virt env active? are you using at least cwltool==1.0.20180306140409 ?
+```
+
+### Pip install network issue
+Sometimes network issues prevent pip from installing packages
+```
+(msk)  johnsoni@lski2427  ~  pip install toil'[cwl]'==3.15.0
+Collecting toil[cwl]==3.15.0
+  Could not find a version that satisfies the requirement toil[cwl]==3.15.0 (from versions: )
+No matching distribution found for toil[cwl]==3.15.0
+
+# This might just be a temporary network issue^
+# Try again after a few minutes
+```
+
+### Incorrect type matching
+The `inputs` sections `type` fields must match with whatever types are actually used as inputs
+```
+../../../../../../ifs/work/bergerm1/Innovation/sandbox/ian/roslin-pipelines/variant/1.3.1/bin/cwl/module-1.scatter.chunk--mod.cwl:109:3:   Source 'add_rg_ID' of type "string" is incompatible
+:1:1:     with sink 'add_rg_ID' of type {"items": "string", "type": "array"}
+../../../../../../ifs/work/bergerm1/Innovation/sandbox/ian/roslin-pipelines/variant/1.3.1/bin/cwl/module-1.scatter.chunk--mod.cwl:110:3:   Source 'add_rg_PU' of type "string" is incompatible
+:1:1:     with sink 'add_rg_PU' of type {"items": "string", "type": "array"}
+```
+
+
+### `input` in ExpressionTool
+```
+'dict' object has no attribute 'startswith'
+```
+might mean you're doing:
+```
+outputs:
+
+  bam_with_bai:
+    type: File
+    outputBinding:
+      glob: $(inputs.input) <-----
+    secondaryFiles:
+    - .bai
+```
+and you should be doing:
+```
+outputs:
+
+  bam_with_bai:
+    type: File
+    outputBinding:
+      glob: $(inputs.input.basename) <-----
+    secondaryFiles:
+    - .bai
+```
+
+### pkg_resources.DistributionNotFound
+Did you activate your virtualenvironment?
+`source ~/virtualenv/bin/activate`
+```
+Traceback (most recent call last):
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/bin/toil-cwl-runner", line 9, in <module>
+    load_entry_point('toil==3.12.0', 'console_scripts', 'toil-cwl-runner')()
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/pkg_resources/__init__.py", line 568, in load_entry_point
+    return get_distribution(dist).load_entry_point(group, name)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/pkg_resources/__init__.py", line 2720, in load_entry_point
+    return ep.load()
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/pkg_resources/__init__.py", line 2379, in load
+    self.require(*args, **kwargs)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/pkg_resources/__init__.py", line 2396, in require
+    items = working_set.resolve(reqs, env, installer)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/site-packages/pkg_resources/__init__.py", line 849, in resolve
+    raise DistributionNotFound(req, requirers)
+pkg_resources.DistributionNotFound: The 'galaxy-lib==17.9.3' distribution was not found and is required by the application
+```
