@@ -1,10 +1,5 @@
 Disclaimer: These are not the ideal ways to obtain info about Toil jobs while it is running. I'm still trying to find out how to use the `--stats` parameter for these purposes.
 
-### Grep the `cwltoil.log` file to get summary of steps completed:
-```
-cat log/cwltoil.log | grep -P "\[job .*.cwl\]"
-```
-
 ### Find Bams that have been generated for specific step while pipeline is running:
 ```
 find . | grep -P '^./out_tmpdir.*_MD\.bam$'
