@@ -561,3 +561,8 @@ Traceback (most recent call last):
     raise DistributionNotFound(req, requirers)
 pkg_resources.DistributionNotFound: The 'galaxy-lib==17.9.3' distribution was not found and is required by the application
 ```
+### expression: JS comments can't have [' " {} () ...]
+```
+Substitution error, unfinished block starting at position 0: ${
+```
+See: https://github.com/common-workflow-language/cwltool/pull/739
