@@ -1,3 +1,6 @@
+Missing 2nd BWA
+Find 2nd ARRG
+
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/ProcessLoopUMIFastq.cwl' p/P/jobl6qlfI    INFO:cwltool:[job ProcessLoopUMIFastq.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-r
 etry/out_tmpdirTQXKRm$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
@@ -322,4 +325,17 @@ d9-7417-43e3-b478-b58365a9b69c/DS-fast-144.fci.list', output_file='DS-fast-144.f
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' p/k/jobtzOOM4    [job list2bed.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' p/k/jobtzOOM4    INFO:cwltool:[job list2bed.cwl] completed success
 ```
+```
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa    INFO:cwltool:[job SeparateBams.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/out_tmpdi
+rNbLkbN$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa        -server \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa        -Xms8g \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa        -Xmx8g \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa        -cp \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa        /home/johnsoni/vendor_tools/Marianas-1.5.jar \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa        org.mskcc.marianas.umi.duplex.postprocessing.SeparateBams \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa        /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/tmpDzO2Db/stg1cce99e1-cc0a-42c1-9482-efd4
+c1c45ef6/BL-tdm1-004-bc-N01_IGO_05500_EF_62_S62_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX.bam
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa    [job SeparateBams.cwl] completed success
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa    INFO:cwltool:[job SeparateBams.cwl] completed success
 ```
