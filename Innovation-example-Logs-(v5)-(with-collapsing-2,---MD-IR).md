@@ -1,6 +1,4 @@
-Missing 2nd BWA
-Find 2nd ARRG
-
+### PLUF
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/ProcessLoopUMIFastq.cwl' p/P/jobl6qlfI    INFO:cwltool:[job ProcessLoopUMIFastq.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-r
 etry/out_tmpdirTQXKRm$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
@@ -17,6 +15,7 @@ etry/out_tmpdirTQXKRm$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/ProcessLoopUMIFastq.cwl' p/P/jobl6qlfI    [job ProcessLoopUMIFastq.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/ProcessLoopUMIFastq.cwl' p/P/jobl6qlfI    INFO:cwltool:[job ProcessLoopUMIFastq.cwl] completed success
 ```
+### Trimgalore
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi    INFO:cwltool:[job trimgalore.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-retry/out_tmpdirS
 vjdUc$ /opt/common/CentOS_6/perl/perl-5.20.2/bin/perl \
@@ -41,6 +40,7 @@ dbf04288/DH-ntrk-012-pl-T18_IGO_05500_ES_42_S42_R2_001.fastq.gz
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi    [job trimgalore.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi    INFO:cwltool:[job trimgalore.cwl] completed success
 ```
+### ARRG #1
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 6/3/jobDixfv2    INFO:cwltool:[job AddOrReplaceReadGroups.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_
 md-retry/out_tmpdir3oc845$ /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java \
@@ -84,6 +84,7 @@ nutes.
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 6/3/jobDixfv2    [job AddOrReplaceReadGroups.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 6/3/jobDixfv2    INFO:cwltool:[job AddOrReplaceReadGroups.cwl] completed success
 ```
+### MD
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/MarkDuplicates.cwl' W/d/jobNOyHVr    INFO:cwltool:[job MarkDuplicates.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-retry/out_tmp
 diraccHsC$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
@@ -102,6 +103,7 @@ diraccHsC$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/MarkDuplicates.cwl' W/d/jobNOyHVr        TMP_DIR=/scratch \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/MarkDuplicates.cwl' W/d/jobNOyHVr        VALIDATION_STRINGENCY=LENIENT
 ```
+### FCI #1
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm    INFO:cwltool:[job FindCoveredIntervals.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-ret
 ry/out_tmpdiryZbBx6$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
@@ -133,6 +135,7 @@ ed735b362024/DH-ntrk-002-pl-T18_IGO_05500_ES_37_S37_001_aln_srt_MD.bam \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm        --out \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm        DH-ntrk-002.fci.list
 ```
+### list2bed
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm    INFO:cwltool:[job list2bed.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-retry/out_tmpdi
 rKIMu_V$ list2bed \
@@ -148,6 +151,7 @@ rKIMu_V$ list2bed \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm    [job list2bed.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm    INFO:cwltool:[job list2bed.cwl] completed success
 ```
+### BQSR
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/BaseQualityScoreRecalibration.cwl' Q/8/jobhmugKm    INFO:cwltool:[job BaseQualityScoreRecalibration.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian
 /ES_5-1_yes_md-retry/out_tmpdirSzawl4$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
@@ -176,6 +180,7 @@ f41-a8d1-0bb6e8a819c1/dbsnp_137.b37.vcf \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/BaseQualityScoreRecalibration.cwl' Q/8/jobhmugKm        -rf \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/BaseQualityScoreRecalibration.cwl' Q/8/jobhmugKm        BadCigar
 ```
+### PrintReads
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/PrintReads.cwl' 7/k/jobhR8QGT    INFO:cwltool:[job PrintReads.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-retry/out_tmpdiro03Vte$
  /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
@@ -201,6 +206,7 @@ f41-a8d1-0bb6e8a819c1/dbsnp_137.b37.vcf \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/PrintReads.cwl' 7/k/jobhR8QGT        --reference_sequence \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/PrintReads.cwl' 7/k/jobhR8QGT        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta
 ```
+### Waltz CountReads
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR    INFO:cwltool:[job CountReads.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-retry/out_tmpdirzBP17c
 $ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
@@ -219,6 +225,7 @@ $ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
 e6d/pan-cancer-panel.sorted.bed
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR    Scanning DH-ntrk-012-pl-T18_IGO_05500_ES_42_S42_001_aln_srt_MD_IR_FX_BR.bam
 ```
+### Marianas FirstPass
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg    [job UMIBamToCollapsedFastqFirstPass.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5
 -3_yes-md-retry/out_tmpdirpFgV2c$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
@@ -239,6 +246,7 @@ e6d/pan-cancer-panel.sorted.bed
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        .
 ```
+### Marianas sort
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas-sort/marianas-sort.cwl' sort M/z/jobJmPZX4    INFO:cwltool:[job marianas-sort.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-ret
 ry/out_tmpdir2IuJHB$ /bin/sh \
@@ -247,6 +255,7 @@ ry/out_tmpdir2IuJHB$ /bin/sh \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas-sort/marianas-sort.cwl' sort M/z/jobJmPZX4    [job marianas-sort.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas-sort/marianas-sort.cwl' sort M/z/jobJmPZX4    INFO:cwltool:[job marianas-sort.cwl] completed success
 ```
+### Marianas SecondPass
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR    INFO:cwltool:[job UMIBamToCollapsedFastqSecondPass.cwl] /ifs/work/bergerm1/Innovation/s
 andbox/ian/EF_5-3_yes-md-retry/out_tmpdirzww4Xm$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
@@ -267,6 +276,47 @@ andbox/ian/EF_5-3_yes-md-retry/out_tmpdirzww4Xm$ /opt/common/CentOS_6/java/jdk1.
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        .
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR    Marianas Loop UMI Second Pass
 ```
+### 2nd BWA men
+```
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_    INFO:cwltool:[job bwa-mem.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/out_tmpdirwuD03T$ /o
+pt/common/CentOS_6/bwa/bwa-0.7.5a/bwa \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_        mem \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_        -t \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_        4 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_        -PM \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_        -R \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_        '@RG     ID:BL-nsclc-006-bc-N01  LB:5    SM:BL-nsclc-006-bc-N01  PL:Illumina     PU:bc411-bc411  CN:BergerLab
+_MSKCC' \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_        /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/tmp8zHil1/stg42e6a771-eebe-4632-a3bf-8506b0d7d1
+b9/BL-nsclc-006-bc-N01_IGO_05500_EF_53_S53_001_cl_aln_srt_MD_IR_FX_BR_R1_.fastq.gz \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' U/G/job4yl05_        /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/tmp8zHil1/stg39ecb8ac-a9cb-49e2-9d38-201e30ff72
+41/BL-nsclc-006-bc-N01_IGO_05500_EF_53_S53_001_cl_aln_srt_MD_IR_FX_BR_R2_.fastq.gz > /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/out_tmpdirwuD03T/BL-nsclc-006-bc-N01_IGO_05500_EF_53_S53_
+001_cl_aln_srt_MD_IR_FX_BR__aln.sam
+```
+### 2nd ARRG
+```
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O    INFO:cwltool:[job AddOrReplaceReadGroups.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-
+md-retry/out_tmpdirSdog9a$ /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        -Xmx4g \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        -jar \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        /home/johnsoni/vendor_tools/AddOrReplaceReadGroups-1.96.jar \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        RGCN=BergerLab_MSKCC \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        RGID=BL-tdm1-009-bc-N01 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        RGLB=6 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        O=BL-tdm1-009-bc-N01_IGO_05500_EF_63_S63_001_cl_aln_srt_MD_IR_FX_BR__aln_srt.bam \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        RGPL=Illumina \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        RGPU=bc424-bc424 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        RGSM=BL-tdm1-009-bc-N01 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        COMPRESSION_LEVEL=0 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        CREATE_INDEX=true \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        I=/ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/tmp14yM1s/stg799635de-0587-4324
+-8696-dfb94a8aa305/BL-tdm1-009-bc-N01_IGO_05500_EF_63_S63_001_cl_aln_srt_MD_IR_FX_BR__aln.sam \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        SO=coordinate \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        TMP_DIR=/scratch \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 1/Y/job4I2T5O        VALIDATION_STRINGENCY=LENIENT
+```
+### 2nd FCI
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' p/k/jobtzOOM4    INFO:cwltool:[job FindCoveredIntervals.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-ret
 ry/out_tmpdirpXmySx$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
