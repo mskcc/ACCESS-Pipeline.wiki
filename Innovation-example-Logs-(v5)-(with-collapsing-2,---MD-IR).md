@@ -352,6 +352,7 @@ a12acc349e46/DS-fast-147-bc-N01_IGO_05500_EF_36_S36_001_cl_aln_srt_MD_IR_FX_BR__
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' p/k/jobtzOOM4        --out \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' p/k/jobtzOOM4        DS-fast-144.fci.list
 ```
+### 2nd list2bed
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' p/k/jobtzOOM4    [job list2bed.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/out_tmpdirXITNez$ list
 2bed \
@@ -375,6 +376,7 @@ d9-7417-43e3-b478-b58365a9b69c/DS-fast-144.fci.list', output_file='DS-fast-144.f
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' p/k/jobtzOOM4    [job list2bed.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' p/k/jobtzOOM4    INFO:cwltool:[job list2bed.cwl] completed success
 ```
+### SeparateBams
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa    INFO:cwltool:[job SeparateBams.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/out_tmpdi
 rNbLkbN$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
