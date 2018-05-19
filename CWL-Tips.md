@@ -10,8 +10,8 @@ inputs:
 ```
 Results in:
 ```
---input_file file_path/DU874145_N.Group0.rg.md.bam \
---input_file file_path/DU874145_T.Group0.rg.md.bam
+--input_file file_path/AFHS_N.Group0.rg.md.bam \
+--input_file file_path/ASIF_T.Group0.rg.md.bam
 ```
 (as is used for Gatk FindCoveredIntervals)
 
@@ -28,7 +28,7 @@ inputs:
 ```
 Results in:
 ```
---input_file file_path/MSK-L-007-bc_IGO_05500_DY_5_S2_aln_RG_MD_IR_FX_BR.bam,file_path/MSK-L-007-bc_IGO_05500_DY_5_S2_aln_RG_MD_IR_FX_BR.bam
+--input_file file_path/SAID_aln_RG_MD_IR_FX_BR.bam,file_path/ADHF_aln_RG_MD_IR_FX_BR.bam
 ```
 (as is used for Abra)
 
