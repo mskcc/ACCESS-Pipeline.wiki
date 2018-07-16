@@ -592,3 +592,15 @@ Or you need to check the hard-coded paths to cutadapt and fastQC in your trimgal
 Illegal division by zero at /Users/johnsoni/Desktop/vendor_tools/Trim_Galore_v0.2.5/trim_galore line 522.
 ```
 This is because our tests are so small that no reads get trimmed. This will most likely be fixed when we upgrade Trimgalore, but for now, the best test dataset is `umi-T_N-PanCancer`, which should not throw this error.
+
+### readlink error (running locally on mac)
+```
+[job umi_qc_tables] /private/var/folders/5f/pg1s16_n7mj19gbf0d_0yyb8ntsw74/T/tmpYBOpUF$ make_umi_qc_tables.sh \
+    /private/var/folders/5f/pg1s16_n7mj19gbf0d_0yyb8ntsw74/T/tmplf07fS/stg09228222-a138-472c-a989-567e48e51a27/pan-cancer-panel-v2_2-A-on-target-positions.txt \
+    /private/var/folders/5f/pg1s16_n7mj19gbf0d_0yyb8ntsw74/T/tmplf07fS/stgdb78d3d7-fc58-450f-b35d-9e9a296abf4a/pan-cancer-panel-v2_2-B-on-target-positions.txt \
+    /private/var/folders/5f/pg1s16_n7mj19gbf0d_0yyb8ntsw74/T/tmplf07fS/stg528232fb-0a37-4420-b513-283e6f4321f1/Sample_XX-tdm1-005-pl-T02-30ng-a_
+++ readlink -e /private/var/folders/5f/pg1s16_n7mj19gbf0d_0yyb8ntsw74/T/tmplf07fS/stg09228222-a138-472c-a989-567e48e51a27/pan-cancer-panel-v2_2-A-on-target-positions.txt
+readlink: illegal option -- e
+```
+Need to install a linux-style `readlink` command, and use these binaries in place of the mac-style ones. 
+See: http://biercoff.com/readlink-f-unrecognized-option-problem-solution-on-mac/
