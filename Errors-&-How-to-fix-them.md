@@ -582,7 +582,8 @@ pip install pysam==0.14.0
 ```
 open3: exec of  -f fastq -e 0.1 -q 1 -O 3 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCACTCGACAAGATCTCGTATGCCGTCTTCTGCTTG /private/var/folders/5f/pg1s16_n7mj19gbf0d_0yyb8ntsw74/T/tmpfBWLOa/stg7bdf6611-679c-4558-ab09-3cfd7e5e9b8f/test_patient_1_test_sample_1_N_R1_001.fastq.gz failed at /Users/johnsoni/Desktop/vendor_tools/Trim_Galore_v0.2.5/trim_galore line 425.
 ```
-Cutadapt is not installed, need to run this in your pipeline's virtual environment:
+Either Cutadapt is not installed, and need to run the following command in your pipeline's virtual environment,
 ```
 pip install --upgrade cutadapt
 ```
+Or you need to check the hard-coded paths to cutadapt and fastQC in your trimgalore script, and point them to the correct locations.
