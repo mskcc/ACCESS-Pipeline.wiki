@@ -587,3 +587,8 @@ Either Cutadapt is not installed, and need to run the following command in your 
 pip install --upgrade cutadapt
 ```
 Or you need to check the hard-coded paths to cutadapt and fastQC in your trimgalore script, and point them to the correct locations.
+### Trimgalore divisionbyzero
+```
+Illegal division by zero at /Users/johnsoni/Desktop/vendor_tools/Trim_Galore_v0.2.5/trim_galore line 522.
+```
+This is because our tests are so small that no reads get trimmed. This will most likely be fixed when we upgrade Trimgalore, but for now, the best test dataset is `umi-T_N-PanCancer`, which should not throw this error.
