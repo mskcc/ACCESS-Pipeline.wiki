@@ -566,3 +566,15 @@ pkg_resources.DistributionNotFound: The 'galaxy-lib==17.9.3' distribution was no
 Substitution error, unfinished block starting at position 0: ${
 ```
 See: https://github.com/common-workflow-language/cwltool/pull/739
+
+
+### pysam install with setup.py
+```
+File "/var/folders/5f/pg1s16_n7mj19gbf0d_0yyb8ntsw74/T/easy_install-nmIiuS/pysam-0.14.1/setup.py", line 122, in get_pysam_version
+
+AttributeError: 'module' object has no attribute '__version__'
+```
+To fix, install pysam explicitly:
+```
+pip install pysam==0.14.0
+```
