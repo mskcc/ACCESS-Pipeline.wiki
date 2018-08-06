@@ -9,7 +9,7 @@ Our repository consists of the following directories:
 - `/test` test `inputs.yaml` files and data 
 
 
-### General Information for new users
+# General Information for new users
 
 Here is a brief introduction to the frameworks that we use here at MSK to write our bioinformatics pipelines. Use the linked resources and tutorials to get more familiar with the details of our software and tools.
 
