@@ -1,8 +1,8 @@
-Hi all!
+**Hi all!**
 
 This is meant to be an introduction to the frameworks that we use here at MSK to write our bioinformatics pipelines.
 
-Common Workflow Language:
+**Common Workflow Language:**
 
 [Tutorial on inputs / outputs / CWL tools and CWL workflows](https://www.commonwl.org/user_guide/)
 
@@ -10,7 +10,7 @@ Common Workflow Language:
 
 [Ask questions on Biostars (look out for questions by me @ionox0)](https://www.biostars.org/t/cwl/)
 
-Toil:
+**Toil:**
 
 [Documentation (for version 3.15.0)](https://toil.readthedocs.io/en/3.15.0/)
 
