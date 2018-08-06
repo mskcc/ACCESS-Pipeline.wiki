@@ -5,12 +5,15 @@ This is meant to be an introduction to the frameworks that we use here at MSK to
 Common Workflow Language:
 
 [Tutorial on inputs / outputs / CWL tools and CWL workflows](https://www.commonwl.org/user_guide/)
+
 [Join the Gitter community (great place to ask questions about CWL)](https://gitter.im/common-workflow-language/common-workflow-language)
+
 [Ask questions on Biostars (look out for questions by me @ionox0)](https://www.biostars.org/t/cwl/)
 
 Toil:
 
 [Documentation (for version 3.15.0)](https://toil.readthedocs.io/en/3.15.0/)
+
 [Join the Gitter community](https://gitter.im/bd2k-genomics-toil/Lobby)
 
 Toil is the "engine" that uses `bsub` under the hood to submit workflow jobs to either IBM's Load Sharing Facility (lsf), or Sun Grid Engine (SGE) job scheduler. You can see the actual place in the code where this bsub happens [here](https://github.com/DataBiosphere/toil/blob/b56318b6f4c0e53d5288e1724e42a61336838674/src/toil/batchSystems/lsf.py#L176).
