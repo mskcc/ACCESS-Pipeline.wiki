@@ -20,5 +20,5 @@ Toil is the "engine" that uses `bsub` under the hood to submit workflow jobs to 
 
 It is basically doing the same thing that you could do with a python or bash script, but in addition it gives you the ability to specify your workflow in CWL. It automatically parses the `.cwl` files and turns them into a directed, acyclic graph of jobs that get run in the order by which they are dependent on one another. 
 
-Note that Ian has been using Toil 3.15.0, as recommended by [@mr-c](https://github.com/mr-c), which has support for inputs and outputs of type `Directory` because Waltz and certain other steps of the pipeline create many files at once and this makes it easier to manage those.
+(Note that Ian has been using Toil 3.15.0, as recommended by [@mr-c](https://github.com/mr-c), which has support for inputs and outputs of type `Directory` because Waltz and certain other steps of the pipeline create many files at once and this makes it easier to manage those.)
 
