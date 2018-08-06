@@ -1,4 +1,4 @@
-### A large collection or resources
+### A large collection of resources
 
 [Bcl2Fastq Docs, e.g. Illumina data description (including UMI & SampleSheet.csv details)](https://support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/bcl2fastq/bcl2fastq2_guide_15051736_v2.pdf)
 
