@@ -19,11 +19,6 @@ or
 cat log/cwltoil.log | grep -i "issued job"
 ```
 
-### Use the `_tools` directory to see current jobs from bsub:
-```
-bjobs -l | grep _tools
-```
-
 ### See what jobs have run
 ```
 cat log/cwltoil.log | grep -oP "\[job .*.cwl\]" | sort | uniq
