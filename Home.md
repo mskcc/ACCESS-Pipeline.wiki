@@ -2,6 +2,8 @@ This project is focused on incorporating methods of "collapsing" a bam file acro
 
 We use [Toil](https://toil.readthedocs.io/en/3.15.0/) and [CWL](https://www.commonwl.org/v1.0/) to combine various tools into a pipeline for collapsing UMI-tagged DNA molecules.
 
+We draw on the work done by the Platform Informatics team at MSKCC in building [Roslin](https://github.com/mskcc/roslin-variants) and the [IMPACT pipeline](http://impact-pipeline.readthedocs.io/en/latest/subscripts.html).
+
 Our repository consists of the following directories:
 - `/cwl_tools`: .cwl files that specify the parameters to be supplied to the underlying tools
 - `/python_tools` .py files that can be called from the .cwl files
