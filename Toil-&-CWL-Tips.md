@@ -12,6 +12,10 @@ cwltool --print-dot workflows/innovation_pipeline.cwl | dot -Tpdf -o innovation_
 
 ### Get current running jobs:
 ```
+bjobs -l | grep -P "\.cwl"
+```
+or
+```
 cat log/cwltoil.log | grep -i "issued job"
 ```
 
@@ -23,4 +27,24 @@ bjobs -l | grep _tools
 ### See what jobs have run
 ```
 cat log/cwltoil.log | grep -oP "\[job .*.cwl\]" | sort | uniq
+```
+
+### Run cwltool in debug mode
+```
+cwltool --debug --tmpdir-prefix /home/johnsoni/TEST_RUNS/ --cachedir /home/johnsoni/TEST_RUNS/ ../Innovation-Pipeline/workflows/innovation_pipeline.cwl inputs.yaml
+```
+`--cachedir` and `--tmpdir-prefix` will give you the ability to restart a failed test run by specifying the same command again after it fails. You will notice a `XXXXXX.pending` folder in the cachedir, which represents a step that hadn't yet been completed, but can be restarted. 
+
+
+### Sort bams by steps
+This is useful for debugging a full pipeline run before deleting all of the intermediate outputs with the `pipeline_postprocessing` script.
+```
+find . | grep -v log | grep bam | awk '{ print length($0) " " $0; }' | sort -r -n | cut -d ' ' -f 2-
+```
+
+### Grep for full commands from toil logs
+This gives you a more concise view of the commands being run (note that this information is only available from Toil when running with `--logDebug`, or when using the `pipeline_submit` script with `--logLevel DEBUG`)
+```
+pcregrep -M "\[job .*\.cwl.*$\n(.*        .*$\n)*" val_3-7_24--backto-BWA-0.7.15-r1140_stderr.log
+          ^allows for multiline matching
 ```
