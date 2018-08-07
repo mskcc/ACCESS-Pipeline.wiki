@@ -1,3 +1,6 @@
+For comprehensive Toil explanation see:
+https://media.nature.com/original/nature-assets/nbt/journal/v35/n4/extref/nbt.3772-S1.pdf
+
 Disclaimer: These are not the ideal ways to obtain info about Toil jobs while it is running. I'm still trying to find out how to use the `--stats` parameter for these purposes.
 
 ### Find Bams that have been generated for specific step while pipeline is running:
