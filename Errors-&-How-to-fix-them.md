@@ -635,3 +635,16 @@ subprocess.CalledProcessError: Command 'toil-cwl-runner --preserve-environment P
 ```
 
 This error may have been due to "no space left on device" in /home/johnsoni (as seen when trying to sed the lsf log file)
+
+### Git tag not found
+```
+Initialized empty Git repository in /home/gedvilae/ACCESS-Pipeline/.git/
+remote: Counting objects: 5650, done.
+remote: Compressing objects: 100% (47/47), done.
+remote: Total 5650 (delta 26), reused 21 (delta 7), pack-reused 5593
+Receiving objects: 100% (5650/5650), 151.06 MiB | 6.69 MiB/s, done.
+Resolving deltas: 100% (3501/3501), done.
+warning: Remote branch 0.0.27 not found in upstream origin, using HEAD instead
+```
+
+As yet unresolved...
