@@ -651,6 +651,6 @@ Use `git fetch --tags`, and the `git checkout 0.0.35` (replace 0.0.35 with the v
 
 ### SSL error for installing package from pip
 ```
-Could not fetch URL <some pip package>: There was a problem confirming the ssl certificate: [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:590) - skipping
+Could not fetch URL <some python package>: There was a problem confirming the ssl certificate: [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:590) - skipping
 ```
-Use a later version of python (e.g. 2.7.14 instead of 2.7.10). I had this issue on MacOS, so it might be related to the python version that ships on Mac.
+Use a later version of python (e.g. 2.7.14 instead of 2.7.10, use `brew install python2`). I had this issue on MacOS, so it might be related to the python version that ships on Mac. 
