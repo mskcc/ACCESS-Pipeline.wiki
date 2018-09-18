@@ -3,6 +3,18 @@ https://media.nature.com/original/nature-assets/nbt/journal/v35/n4/extref/nbt.37
 
 Disclaimer: These are not the ideal ways to obtain info about Toil jobs while it is running. I'm still trying to find out how to use the `--stats` parameter for these purposes.
 
+### See logs for just one job (by using the full log file, requires knowing the job's toil-generated ID)
+```
+cat cwltoil.log | grep jobVM1fIs
+```
+
+### Grep for full commands from toil logs
+This gives you a more concise view of the commands being run (note that this information is only available from Toil when running with `--logDebug`, or when using the `pipeline_submit` script with `--logLevel DEBUG`)
+```
+pcregrep -M "\[job .*\.cwl.*$\n(.*        .*$\n)*" cwltoil.log
+          ^allows for multiline matching
+```
+
 ### Find Bams that have been generated for specific step while pipeline is running:
 ```
 find . | grep -P '^./out_tmpdir.*_MD\.bam$'
@@ -40,9 +52,3 @@ This is useful for debugging a full pipeline run before deleting all of the inte
 find . | grep -v log | grep bam | awk '{ print length($0) " " $0; }' | sort -r -n | cut -d ' ' -f 2-
 ```
 
-### Grep for full commands from toil logs
-This gives you a more concise view of the commands being run (note that this information is only available from Toil when running with `--logDebug`, or when using the `pipeline_submit` script with `--logLevel DEBUG`)
-```
-pcregrep -M "\[job .*\.cwl.*$\n(.*        .*$\n)*" cwltoil.log
-          ^allows for multiline matching
-```
