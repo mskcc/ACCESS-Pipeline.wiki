@@ -43,6 +43,6 @@ find . | grep -v log | grep bam | awk '{ print length($0) " " $0; }' | sort -r -
 ### Grep for full commands from toil logs
 This gives you a more concise view of the commands being run (note that this information is only available from Toil when running with `--logDebug`, or when using the `pipeline_submit` script with `--logLevel DEBUG`)
 ```
-pcregrep -M "\[job .*\.cwl.*$\n(.*        .*$\n)*" val_3-7_24--backto-BWA-0.7.15-r1140_stderr.log
+pcregrep -M "\[job .*\.cwl.*$\n(.*        .*$\n)*" cwltoil.log
           ^allows for multiline matching
 ```
