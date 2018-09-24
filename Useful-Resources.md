@@ -20,9 +20,6 @@
 
 [Quality Scores, ASCII](https://www.drive5.com/usearch/manual/quality_score.html)
 
-
-[MSK VPN](https://ezvpn.mskcc.org/namlogin/mfa.jsp)
-
 [MSK HPC](http://hpc.mskcc.org/)
 
 [IMPACT Pipeline](http://impact-pipeline.readthedocs.io/en/latest/subscripts.html)
