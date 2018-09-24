@@ -1,26 +1,8 @@
 ### A large collection of resources
 
+## Bioinformatics-related:
+
 [Bcl2Fastq Docs, e.g. Illumina data description (including UMI & SampleSheet.csv details)](https://support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/bcl2fastq/bcl2fastq2_guide_15051736_v2.pdf)
-
-[Workflow Viewer](https://view.commonwl.org/workflows) (can be generated for any workflow in GitHub)
-
-[Common Workflow Language Documentation](http://www.commonwl.org/)
-
-[CWL User Guide](http://www.commonwl.org/user_guide/)
-
-[CWL Reference Implementation](https://github.com/common-workflow-language/common-workflow-language)
-
-[Toil Documentation](https://toil.readthedocs.io/en/3.14.0/)
-
-[Toil Workflow Runner](https://github.com/BD2KGenomics/toil)
-
-[Toil Development tickets](https://waffle.io/BD2KGenomics/toil)
-
-[CWL in Vim](https://github.com/manabuishii/vim-cwl)
-
-
-[Innovation-QC module](https://github.com/mskcc/Innovation-QC)
-
 
 [Bsub cheat sheet](https://www.american.edu/cas/hpc/upload/LSF-commands.pdf)
 
@@ -71,8 +53,29 @@
 
 [GTex portal](https://www.gtexportal.org/home/)
 
-[Innovation Manifest rules](https://docs.google.com/document/d/1tu5iPi5ReSFO6blBn_54dve-D1kB0kyObQcaiZkRymk/edit?ts=57d1df5e)
-
 [Samtools tags](https://samtools.github.io/hts-specs/SAMtags.pdf)
 
+
+## Software / ACCESS-related:
+
 [Detailed Toil Documentation](https://media.readthedocs.org/pdf/toil/latest/toil.pdf)
+
+[Workflow Viewer](https://view.commonwl.org/workflows) (can be generated for any workflow in GitHub)
+
+[Common Workflow Language Documentation](http://www.commonwl.org/)
+
+[CWL User Guide](http://www.commonwl.org/user_guide/)
+
+[CWL Reference Implementation](https://github.com/common-workflow-language/common-workflow-language)
+
+[Toil Documentation](https://toil.readthedocs.io/en/3.14.0/)
+
+[Toil Workflow Runner](https://github.com/BD2KGenomics/toil)
+
+[Toil Development tickets](https://waffle.io/BD2KGenomics/toil)
+
+[CWL in Vim](https://github.com/manabuishii/vim-cwl)
+
+[Innovation Manifest rules](https://docs.google.com/document/d/1tu5iPi5ReSFO6blBn_54dve-D1kB0kyObQcaiZkRymk/edit?ts=57d1df5e)
+
+[PyUp.io dependency security checks](https://pyup.io/)
