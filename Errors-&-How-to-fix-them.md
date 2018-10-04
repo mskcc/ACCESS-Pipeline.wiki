@@ -654,3 +654,28 @@ Use `git fetch --tags`, and the `git checkout 0.0.35` (replace 0.0.35 with the v
 Could not fetch URL <some python package>: There was a problem confirming the ssl certificate: [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:590) - skipping
 ```
 Use a later version of python (e.g. 2.7.14 instead of 2.7.10, use `brew install python2`). I had this issue on MacOS, so it might be related to the python version that ships on Mac. 
+
+### no module named Azure.common
+If you tried to use the toil command:
+```
+(pipeline_0.0.38)  ✘ johnsoni@luna  ~/TEST_RUNS  toil
+```
+And got this error:
+```
+Traceback (most recent call last):
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.38/bin/toil", line 11, in <module>
+    load_entry_point('toil-ionox0==0.0.1', 'console_scripts', 'toil')()
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.38/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/utils/toilMain.py", line 12, in main
+    modules = loadModules()
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.38/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/utils/toilMain.py", line 38, in loadModules
+    from toil.utils import (toilKill,
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.38/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/utils/toilLaunchCluster.py", line 20, in <module>
+    from toil.jobStores.azureJobStore import credential_file_path
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.38/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/jobStores/azureJobStore.py", line 42, in <module>
+    from azure.common import AzureMissingResourceHttpError, AzureException
+ImportError: No module named azure.common
+```
+This is a known Toil 3.15.0 issue. The fix is to install azure into your virtualenv:
+```
+pip install azure
+```
