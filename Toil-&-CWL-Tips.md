@@ -60,3 +60,9 @@ luna.cbio.private 2018-10-04 15:01:44,185 MainThread INFO toil.utils.toilStatus:
 luna.cbio.private 2018-10-04 15:01:47,081 MainThread INFO toil.utils.toilStatus: Traversing the job graph gathering jobs. This may take a couple of minutes.
 Of the 286 jobs considered, there are 179 jobs with children, 107 jobs ready to run, 0 zombie jobs, 0 jobs with services, 0 services, and 0 jobs with log files currently in file:/home/johnsoni/TEST_RUNS_3/TEST_run/tmp/jobstore-09ae0acc-c800-11e8-9d09-70106fb1697e.
 ```
+
+### Get stats after a workflow is done
+You can find the jobstore in the `tmp` directory of the workflow output folder. This only works once the workflow is finished.
+```
+(pipeline_0.0.39)  johnsoni@luna $ toil stats /ifs/work/bergerm1/Innovation/sandbox/ian/FF_pipeline_test-0.0.39/5500-FF_lane-2/tmp/jobstore-87c9be72-cfb9-11e8-a048-70106fb1697e
+```
