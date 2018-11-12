@@ -679,3 +679,60 @@ This is a known Toil 3.15.0 issue. The fix is to install azure into your virtual
 ```
 pip install azure
 ```
+
+### Node GCC error
+Node can't find the right version of GCC
+```
+INFO:cwltool:[job ProcessLoopUMIFastq.cwl] /ifs/work/tsuilab/projects/ACCESS/ES/5500-ES-DS-fast-0.0.41/out_tmpdir9XX49n$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
+    -server \
+    -Xms8g \
+    -Xmx8g \
+    -cp \
+    /home/patelju1/software/Marianas-1.6.0.jar \
+    org.mskcc.marianas.umi.duplex.fastqprocessing.ProcessLoopUMIFastq \
+    /ifs/work/tsuilab/projects/ACCESS/ES/5500-ES-DS-fast-0.0.41/out_tmpdir9XX49n/DS-fast-114-pl-T02_IGO_05500_ES_5_S5_R1_001.fastq.gz \
+    3 \
+    .
+node: /usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.18' not found (required by node)
+node: /usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.15' not found (required by node)
+node: /usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by node)
+Get http:///var/run/docker.sock/v1.19/images/json?filter=node%3Aslim: dial unix /var/run/docker.sock: permission denied. Are you trying to connect to a TLS-enabled daemon without TLS?
+[job ProcessLoopUMIFastq.cwl] Job error:
+Error collecting output for parameter 'clipping_dir':
+:1:1: Expression evaluation error:
+:1:1: cwltool requires Node.js engine to evaluate Javascript expressions, but couldn't find it.  Tried nodejs, node, docker run node:slim
+ERROR:cwltool:[job ProcessLoopUMIFastq.cwl] Job error:
+Error collecting output for parameter 'clipping_dir':
+:1:1: Expression evaluation error:
+:1:1: cwltool requires Node.js engine to evaluate Javascript expressions, but couldn't find it.  Tried nodejs, node, docker run node:slim
+[job ProcessLoopUMIFastq.cwl] completed permanentFail
+WARNING:cwltool:[job ProcessLoopUMIFastq.cwl] completed permanentFail
+Traceback (most recent call last):
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.41/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/worker.py", line 313, in workerScript
+    job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.41/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/job.py", line 1327, in _runner
+    returnValues = self._run(jobGraph, fileStore)
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.41/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/job.py", line 1272, in _run
+    return self.run(fileStore)
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.41/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/cwl/cwltoil.py", line 467, in run
+    raise cwltool.errors.WorkflowException(status)
+WorkflowException: permanentFail
+ERROR:toil.worker:Exiting the worker because of a failed job on host x27.cbio.private
+WARNING:toil.jobGraph:Due to failure we are reducing the remaining retry count of job 'file:///home/johnsoni/pipeline_0.0.41/ACCESS-Pipeline/cwl_tools/marianas/ProcessLoopUMIFastq.cwl' 7/9/jobVfeeNU with ID 7/9/jobVfeeNU to 0
+<=========
+ 
+Traceback (most recent call last):
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.41/bin/pipeline_runner", line 11, in <module>
+    load_entry_point('access-pipeline==0.0.41', 'console_scripts', 'pipeline_runner')()
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.41/lib/python2.7/site-packages/access_pipeline-0.0.41-py2.7.egg/python_tools/pipeline_kickoff/pipeline_runner.py", line 214, in main
+    run_toil(args, output_directory, jobstore_path, logdir, tmpdir)
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.41/lib/python2.7/site-packages/access_pipeline-0.0.41-py2.7.egg/python_tools/pipeline_kickoff/pipeline_runner.py", line 202, in run_toil
+    subprocess.check_call(cmd, shell=True)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/subprocess.py", line 540, in check_call
+    raise CalledProcessError(retcode, cmd)
+subprocess.CalledProcessError: Command 'toil-cwl-runner --logFile /ifs/work/tsuilab/projects/ACCESS/ES/5500-ES-DS-fast-0.0.41/log/cwltoil.log --jobStore file:///ifs/work/tsuilab/projects/ACCESS/ES/5500-ES-DS-fast-0.0.41/tmp//jobstore-c148534c-e397-11e8-9c39-70106fb1697e --batchSystem lsf --workDir /ifs/work/tsuilab/projects/ACCESS/ES/5500-ES-DS-fast-0.0.41/tmp/ --outdir /ifs/work/tsuilab/projects/ACCESS/ES/5500-ES-DS-fast-0.0.41 --writeLogs /ifs/work/tsuilab/projects/ACCESS/ES/5500-ES-DS-fast-0.0.41/log --logLevel INFO --stats   --cleanWorkDir onSuccess  --defaultDisk 10G  --preserve-environment PATH PYTHONPATH  --no-container   --defaultMem 10G  --disableCaching   --maxLogFileSize 20000000  /home/johnsoni/pipeline_0.0.41/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl DS-fast_inputs.yaml ' returned non-zero exit status 1
+```
+Did you forget to source the `workspace_init.sh`?
+```
+source ~/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+```
