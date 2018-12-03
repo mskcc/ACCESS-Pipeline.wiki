@@ -736,3 +736,30 @@ Did you forget to source the `workspace_init.sh`?
 ```
 source ~/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
 ```
+
+### GLIBC_2.14 error
+```
+INFO:cwltool:[job list2bed.cwl] /ifs/work/bergerm1/Innovation/projects/Ian/5500-EF/5500-EF-BL-tdm1-0.0.47/out_tmpdirh2rwas$ list2bed \
+    --input_file \
+    /ifs/work/bergerm1/Innovation/projects/Ian/5500-EF/5500-EF-BL-tdm1-0.0.47/tmpWe7seE/stg1a914892-ec76-4650-b3b8-b0d3b281d2e9/BL-tdm1-004.fci.list \
+    --output_file \
+    BL-tdm1-004.fci.bed.srt \
+    --sort
+Traceback (most recent call last):
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.47/bin/list2bed", line 11, in <module>
+    load_entry_point('access-pipeline==0.0.47', 'console_scripts', 'list2bed')()
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/pkg_resources/__init__.py", line 484, in load_entry_point
+    return get_distribution(dist).load_entry_point(group, name)
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/pkg_resources/__init__.py", line 2725, in load_entry_point
+    return ep.load()
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/pkg_resources/__init__.py", line 2343, in load
+    return self.resolve()
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/pkg_resources/__init__.py", line 2349, in resolve
+    module = __import__(self.module_name, fromlist=['__name__'], level=0)
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/access_pipeline-0.0.47-py2.7.egg/python_tools/workflow_tools/list2bed.py", line 7, in <module>
+    import pybedtools
+  File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/pybedtools-0.7.10-py2.7-linux-x86_64.egg/pybedtools/__init__.py", line 10, in <module>
+    from .cbedtools import (Interval, IntervalFile, overlap, Attributes,
+ImportError: /lib64/libc.so.6: version `GLIBC_2.14' not found (required by /home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/pybedtools-0.7.10-py2.7-linux-x86_64.egg/pybedtools/cbedtools.so)
+```
+Did you forget to source the `workspace_init.sh` script?
