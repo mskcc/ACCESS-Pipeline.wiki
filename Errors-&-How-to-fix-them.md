@@ -762,4 +762,8 @@ Traceback (most recent call last):
     from .cbedtools import (Interval, IntervalFile, overlap, Attributes,
 ImportError: /lib64/libc.so.6: version `GLIBC_2.14' not found (required by /home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/pybedtools-0.7.10-py2.7-linux-x86_64.egg/pybedtools/cbedtools.so)
 ```
-Did you forget to source the `workspace_init.sh` script?
+This means pybedtools was build with glibc 2.14, and is now trying to run with 2.12 (or some other version). You need to uninstall and reinstall pybedtools:
+```
+pip uninstall pybedtools
+pip install pybedtools==0.7.10
+```
