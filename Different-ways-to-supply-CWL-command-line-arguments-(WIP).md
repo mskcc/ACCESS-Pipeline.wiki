@@ -84,8 +84,7 @@ Result:
 
 Syntax:
 ```
-"valueFrom": "$(inputs.genotyping_bams_ids.map(function(b, i) { return '--bam ' + b + ':' + inputs.genotyping_bams[i].path }))",
-"shellQuote": false,
+valueFrom: $(inputs.genotyping_bams_ids.map(function(b, i) { return '--bam ' + b + ':' + inputs.genotyping_bams[i].path }))
 ```
 Result:
 ```
@@ -125,7 +124,9 @@ Result:
 
 Syntax: With .join(' ')
 ```
-"valueFrom": "${\n  return inputs.genotyping_bams_ids.map(function(b, i) {\n    return '--bam ' + b + ':' + inputs.genotyping_bams[i].path\n  }).join(' ')\n}\n",
+valueFrom: ${
+  return inputs.genotyping_bams_ids.map(function(b, i) { return '--bam ' + b + ':' + inputs.genotyping_bams[i].path }).join(' ')
+}
 ```
 Result:
 ```
