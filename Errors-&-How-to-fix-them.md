@@ -767,3 +767,19 @@ This means pybedtools was build with glibc 2.14, and is now trying to run with 2
 pip uninstall pybedtools
 pip install pybedtools==0.7.10
 ```
+
+### NoSuchFileException
+In my experience, this has actually been caused by a file with the same name already existing as a result from a previous run, in the same temporary or scratch directory that is currently being used
+```
+  File "/home/johnsoni/virtualenvs/pipeline_0.1.0/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/jobStores/fileJobStore.py", line 289, in readFile
+    self._checkJobStoreFileID(jobStoreFileID)
+  File "/home/johnsoni/virtualenvs/pipeline_0.1.0/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/jobStores/fileJobStore.py", line 446, in _checkJobStoreFileID
+    raise NoSuchFileException(jobStoreFileID)
+NoSuchFileException: File '7/k/tmpFaTcTi-x-MSK-L-119_T.MSK-L-119_N.combined-variants.vep.vcf' does not exist
+```
+Check that the temporary directories that you are using do not already have results from an old test run:
+
+1. $TMPDIR env var (either /scratch or /scratch/johnsoni)
+2. tmp_dir variable in inputs.yaml (/scratch/johnsoni)
+
+Just clear out all of the results that they are holding. 
