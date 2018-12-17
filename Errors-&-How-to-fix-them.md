@@ -783,3 +783,31 @@ Check that the temporary directories that you are using do not already have resu
 2. tmp_dir variable in inputs.yaml (/scratch/johnsoni)
 
 Just clear out all of the results that they are holding. 
+
+
+### Specified memory too low
+```
+w01.cbio.private 2018-12-12 07:11:32,054 Thread-401 DEBUG toil.batchSystems.abstractGridEngineBatchSystem: Running ['bsub', '-cwd', '.', '-o', '/dev/null', '-e', '/dev/null', '-J', 'toil_job_205', '-R', 'select[type==X86_64 && mem > 0] rusage[mem=0]', '-M', '0', '-n', '1', u'/home/johnsoni/virtualenvs/pipeline_0.1.0/bin/_toil_worker file:///home/johnsoni/Innovation-Pipeline/cwl_tools/expression_tools/group_bams.cwl file:/ifs/work/bergerm1/Innovation/sandbox/ian/Abra_2.17_bwa_P_TEST_FC_cholangiocarcinoma/5500_FC-ML_fgfr2-0.0.44-3-gb4ba768/tmp/jobstore-fc72c3ba-fd8e-11e8-8549-70106fb1697e V/w/job0L2ag2']
+0: MEMLIMT value should be a positive integer. Job not submitted.
+w01.cbio.private 2018-12-12 07:11:32,087 Thread-401 DEBUG toil.batchSystems.lsf: BSUB:
+Exception in thread Thread-401:
+Traceback (most recent call last):
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/threading.py", line 810, in __bootstrap_inner
+    self.run()
+  File "/home/johnsoni/virtualenvs/pipeline_0.1.0/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/batchSystems/abstractGridEngineBatchSystem.py", line 219, in run
+    activity |= self.createJobs(newJob)
+  File "/home/johnsoni/virtualenvs/pipeline_0.1.0/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/batchSystems/abstractGridEngineBatchSystem.py", line 121, in createJobs
+    batchJobID = self.submitJob(subLine)
+  File "/home/johnsoni/virtualenvs/pipeline_0.1.0/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/batchSystems/lsf.py", line 80, in submitJob
+    result = int(line.strip().split()[1].strip('<>'))
+IndexError: list index out of range
+```
+In my case, this was caused by a `ramMin` specification below 1024:
+```
+requirements:
+  InlineJavascriptRequirement: {}
+  ResourceRequirement:
+    # Note: 1024 is the lowest value possible here because Toil will use `floor(ramMin / 1024)`
+    ramMin: 2000
+```
+Toil divides by 1024 and then uses floor(), so anything less than 1024 will result in `-M 0` for bsub
