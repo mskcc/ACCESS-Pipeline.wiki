@@ -810,4 +810,6 @@ requirements:
     # Note: 1024 is the lowest value possible here because Toil will use `floor(ramMin / 1024)`
     ramMin: 2000
 ```
-Toil divides by 1024 and then uses floor(), so anything less than 1024 will result in `-M 0` for bsub
+Toil divides by 1024 and then uses floor(), so anything less than 1024 will result in `-M 0` for bsub. 
+
+The difficulty with this error is that the leader job will continue to run after this error occurs, and so it may seem like there wasn't an error at all as the workflow will never end. 
