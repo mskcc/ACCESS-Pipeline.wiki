@@ -813,3 +813,9 @@ requirements:
 Toil divides by 1024 and then uses floor(), so anything less than 1024 will result in `-M 0` for bsub. 
 
 The difficulty with this error is that the leader job will continue to run after this error occurs, and so it may seem like there wasn't an error at all as the workflow will never end. 
+
+### Control queue max mem limit
+```
+Error in rusage section: The merged job-level and application-level rusage value is outside the range set by RESRSV_LIMIT defined in lsb.queues. Job not submitted.
+```
+This can be caused by trying to use more memory for a job than is permitted for that queue.
