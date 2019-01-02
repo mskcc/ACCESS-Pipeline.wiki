@@ -819,3 +819,52 @@ The difficulty with this error is that the leader job will continue to run after
 Error in rusage section: The merged job-level and application-level rusage value is outside the range set by RESRSV_LIMIT defined in lsb.queues. Job not submitted.
 ```
 This can be caused by trying to use more memory for a job than is permitted for that queue.
+
+### Abra 0.92 SIGSEGV
+```
+u10.cbio.private 2019-01-02 12:54:37,228 MainThread WARNING toil.leader: e/9/jobKWefdL    Wed Jan 02 12:48:50 EST 2019 : Processing region: 1_812317_812534
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    record: 73000000
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    Elapsed_msecs_in_NativeAssembler	Region:	1_812317_812534	Length:	217	ReadCount:	61	Elapsed	978	Assembled	false	43
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    Wed Jan 02 12:48:51 EST 2019 : Processing region: 1_859276_859378
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    Elapsed_msecs_in_NativeAssembler	Region:	1_859276_859378	Length:	102	ReadCount:	27	Elapsed	161	Assembled	false	43
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    Wed Jan 02 12:48:51 EST 2019 : Processing region: 1_869069_869228
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    #
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    # A fatal error has been detected by the Java Runtime Environment:
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    #
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    #  SIGSEGV (0xb) at pc=0x00002b434448441c, pid=5664, tid=47568307357440
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    #
+u10.cbio.private 2019-01-02 12:54:37,229 MainThread WARNING toil.leader: e/9/jobKWefdL    # JRE version: Java(TM) SE Runtime Environment (7.0_75-b13) (build 1.7.0_75-b13)
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    # Java VM: Java HotSpot(TM) 64-Bit Server VM (24.75-b04 mixed mode linux-amd64 )
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    # Problematic frame:
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    # C  [libAbra.so+0x2541c]  is_node_in_list(node*, linked_node*)+0x25
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    #
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    # Core dump written. Default location: /ifs/work/bergerm1/ACCESS-Projects/5500-FN/TD-ACCESSOpt-0.0.47/out_tmpdirh3qZ99/core or core.5664
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    #
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    # An error report file with more information is saved as:
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    # /ifs/work/bergerm1/ACCESS-Projects/5500-FN/TD-ACCESSOpt-0.0.47/out_tmpdirh3qZ99/hs_err_pid5664.log
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    #
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    # If you would like to submit a bug report, please visit:
+u10.cbio.private 2019-01-02 12:54:37,230 MainThread WARNING toil.leader: e/9/jobKWefdL    #   http://bugreport.sun.com/bugreport/crash.jsp
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL    # The crash happened outside the Java Virtual Machine in native code.
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL    # See problematic frame for where to report the bug.
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL    #
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL    Abra JNI entry point v0.92, prefix: 1_869069_869228, read_length: 97, kmer_size: 43, min_node_freq: 2, min_base_qual: 60, min_edge_ratio 0.020000
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL    Assembling: -> /scratch//Abra_workdir__C-006615_1546445759381/1_869069_869228_contigs.fasta_k43
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL    [job abra.cwl] completed permanentFail
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL    WARNING:cwltool:[job abra.cwl] completed permanentFail
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL    WARNING:toil.fileStore:LOG-TO-MASTER: Job used more disk than requested. Consider modifying the user script to avoid the chance of failure due to incorrectly requested resources. Job g/i/jobyjd_hA/g/tmpHGJufB.tmp used 854.26% (759.4 GB [815355303936B] used, 88.9 GB [95445581824B] requested) at the end of its run.
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL    Traceback (most recent call last):
+u10.cbio.private 2019-01-02 12:54:37,231 MainThread WARNING toil.leader: e/9/jobKWefdL      File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/worker.py", line 313, in workerScript
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL        job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL      File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/job.py", line 1327, in _runner
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL        returnValues = self._run(jobGraph, fileStore)
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL      File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/job.py", line 1272, in _run
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL        return self.run(fileStore)
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL      File "/home/johnsoni/virtualenvs/pipeline_0.0.47/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/cwl/cwltoil.py", line 467, in run
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL        raise cwltool.errors.WorkflowException(status)
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL    WorkflowException: permanentFail
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL    ERROR:toil.worker:Exiting the worker because of a failed job on host u33.cbio.private
+u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/jobKWefdL    WARNING:toil.jobGraph:Due to failure we are reducing the remaining retry count of job 'file:///home/hasanm/pipeline_0.0.47/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' e/9/jobKWefdL with ID e/9/jobKWefdL to 1
+u10.cbio.private 2019-01-02 12:54:37,627 MainThread INFO toil.leader: Issued job 'file:///home/hasanm/pipeline_0.0.47/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' e/9/jobKWefdL with job batch system ID: 1 and cores: 8, disk: 88.9 G, and memory: 58.6 G
+```
+See https://github.com/mozack/abra/issues/20
