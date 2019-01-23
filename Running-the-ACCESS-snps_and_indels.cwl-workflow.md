@@ -3,7 +3,9 @@ Commands to run ACCESS snps and indels pipeline
 Note that the version here `0.1.0-rc3` will be subject to change
 
 1. Activate the virtual environment
-```source /home/johnsoni/virtualenvs/pipeline_0.1.0-rc3/bin/activate```
+```
+source /home/johnsoni/virtualenvs/pipeline_0.1.0-rc3/bin/activate
+```
 
 2. Generate the inputs file in matched or unmatched mode
 
