@@ -868,3 +868,21 @@ u10.cbio.private 2019-01-02 12:54:37,232 MainThread WARNING toil.leader: e/9/job
 u10.cbio.private 2019-01-02 12:54:37,627 MainThread INFO toil.leader: Issued job 'file:///home/hasanm/pipeline_0.0.47/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' e/9/jobKWefdL with job batch system ID: 1 and cores: 8, disk: 88.9 G, and memory: 58.6 G
 ```
 See https://github.com/mozack/abra/issues/20
+
+### pip SSL error
+```
+(cwltool)  johnsoni@lski2427  ~/Desktop/Code/cwltool   ij/tmpdir_lock  pip install pytest                        
+Collecting pytest
+  Using cached https://files.pythonhosted.org/packages/9e/bf/2974be45c498a0ebc2708bfada25d5d1874ab3315a4e76ce7d38e29724fa/pytest-4.1.1-py2.py3-none-any.whl
+Collecting six>=1.10.0 (from pytest)
+  Could not fetch URL https://pypi.python.org/simple/six/: There was a problem confirming the ssl certificate: [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:590) - skipping
+  Could not find a version that satisfies the requirement six>=1.10.0 (from pytest) (from versions: )
+No matching distribution found for six>=1.10.0 (from pytest)
+You are using pip version 9.0.1, however version 19.0.1 is available.
+You should consider upgrading via the 'pip install --upgrade pip' command.
+```
+Python sites deprecated TLS 1.0 and 1.1, need to upgrade pip (without using pip):
+https://stackoverflow.com/questions/49748063/pip-install-fails-for-every-package-could-not-find-a-version-that-satisfies/49748494#49748494
+```
+curl https://bootstrap.pypa.io/get-pip.py | python
+```
