@@ -2,12 +2,12 @@ Commands to run ACCESS snps and indels pipeline
 
 Note that the version here `0.1.0-rc3` will be subject to change
 
-1. Activate the virtual environment
+### 1. Activate the virtual environment
 ```
 source /home/johnsoni/virtualenvs/pipeline_0.1.0-rc3/bin/activate
 ```
 
-2. Generate the inputs file in matched or unmatched mode
+### 2. Generate the inputs file in matched or unmatched mode
 
 Unmatched mode:
 ```generate_access_variants_inputs \
@@ -37,7 +37,7 @@ generate_access_variants_inputs \
 -m
 ```
 
-3. Submit the run:
+### 3. Submit the run:
 ```
 pipeline_submit --output_location `pwd` --inputs_file inputs.yaml --workflow /home/johnsoni/pipeline_0.1.0-rc3/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl  --batch_system lsf --log_level DEBUG
 ```
