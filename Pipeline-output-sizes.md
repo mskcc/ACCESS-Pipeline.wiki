@@ -1,3 +1,4 @@
+Note: tmp directory is very large, and should be deleted after the run succeeds
 ```
  johnsoni@luna  ~/Projects/Ian/06302R_06302S/MB-grail-0.0.47  du -sh ./*
 16M	./covered_intervals_results
