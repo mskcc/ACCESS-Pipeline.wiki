@@ -36,3 +36,9 @@ johnsoni@luna  /ifs/work/bergerm1/ACCESS-Projects  du -sh ./*
 1.4T	./5500-FE
 
 ```
+```
+(pipeline_0.0.57)  johnsoni@luna  ~/Projects/Ian  du -sh ./*
+2.7T	./06302R_06302S
+2.4T	./5500-EF
+681G	./5500-EM
+```
