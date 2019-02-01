@@ -41,4 +41,37 @@ johnsoni@luna  /ifs/work/bergerm1/ACCESS-Projects  du -sh ./*
 2.7T	./06302R_06302S
 2.4T	./5500-EF
 681G	./5500-EM
+5.8T	./5500-EZ
+2.5K	./5500-FE
+```
+```
+(pipeline_0.0.47)  johnsoni@luna  ~/Projects/Ian/5500-EF/5500-EF-BL-tdm1-0.0.47  du -sh ./*
+6.2G	./BL-tdm1-004-bc-N01
+34K	./BL-tdm1-004-bc-N01_info.txt
+18G	./BL-tdm1-004-pl-T01
+34K	./BL-tdm1-004-pl-T01_info.txt
+17G	./BL-tdm1-004-pl-T02
+34K	./BL-tdm1-004-pl-T02_info.txt
+5.1G	./BL-tdm1-009-bc-N01
+34K	./BL-tdm1-009-bc-N01_info.txt
+26G	./BL-tdm1-009-pl-T01
+34K	./BL-tdm1-009-pl-T01_info.txt
+31G	./BL-tdm1-009-pl-T02
+34K	./BL-tdm1-009-pl-T02_info.txt
+8.3G	./BL-tdm1-025-bc-N01
+34K	./BL-tdm1-025-bc-N01_info.txt
+17G	./BL-tdm1-025-pl-T01
+34K	./BL-tdm1-025-pl-T01_info.txt
+20G	./BL-tdm1-025-pl-T02
+34K	./BL-tdm1-025-pl-T02_info.txt
+4.6M	./covered_intervals_results
+2.5K	./duplex_bams
+32G	./log
+637K	./mark_duplicates_results
+1.5G	./QC_Results
+2.5K	./simplex_bams
+2.5K	./standard_bams
+du: cannot access `./tmp': No such file or directory
+1.3M	./trimming_results
+2.5K	./unfiltered_bams
 ```
