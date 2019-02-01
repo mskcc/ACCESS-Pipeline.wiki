@@ -1,0 +1,25 @@
+```
+ johnsoni@luna  ~/Projects/Ian/06302R_06302S/MB-grail-0.0.47  du -sh ./*
+16M	./covered_intervals_results
+2.5K	./duplex_bams
+3.6G	./log
+247K	./mark_duplicates_results
+1.1G	./QC_Results
+22G	./s_C_67RDP9_L007_d
+34K	./s_C_67RDP9_L007_d_info.txt
+20G	./s_C_67RDP9_L009_d
+34K	./s_C_67RDP9_L009_d_info.txt
+24G	./s_C_67RDP9_L013_d
+34K	./s_C_67RDP9_L013_d_info.txt
+19G	./s_C_67RDP9_L014_d
+34K	./s_C_67RDP9_L014_d_info.txt
+2.5K	./simplex_bams
+24G	./s_SeraCare_0_5VAF_06302R
+34K	./s_SeraCare_0_5VAF_06302R_info.txt
+24G	./s_SeraCare_2_5VAF_06302R
+34K	./s_SeraCare_2_5VAF_06302R_info.txt
+2.5K	./standard_bams
+1.3T	./tmp
+451K	./trimming_results
+2.5K	./unfiltered_bams
+```
