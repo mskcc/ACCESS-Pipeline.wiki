@@ -24,3 +24,15 @@ Note: tmp directory is very large, and should be deleted after the run succeeds
 451K	./trimming_results
 2.5K	./unfiltered_bams
 ```
+```
+johnsoni@luna  /ifs/work/bergerm1/ACCESS-Projects  du -sh ./*
+3.7T	./5500-ES
+1.3M	./5500-ET
+766G	./5500-EW
+393G	./5500-EZ
+282G	./5500-FB
+6.7T	./5500-FC
+3.6T	./5500-FD
+1.4T	./5500-FE
+
+```
