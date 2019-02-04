@@ -21,3 +21,16 @@ w01.cbio.private 2019-02-01 18:11:49,731 Thread-401 DEBUG toil.batchSystems.lsf:
 w01.cbio.private 2019-02-01 18:12:10,249 Thread-401 DEBUG toil.batchSystems.lsf: Can't determine exit code for job or job still running: 33170826
 w01.cbio.private 2019-02-01 18:12:14,546 Thread-401 DEBUG toil.batchSystems.abstractGridEngineBatchSystem: Running ['bsub', '-cwd', '.', '-o', '/dev/null', '-e', '/dev/null', '-J', 'toil_job_33', '-R', 'select[type==X86_64 && mem > 29] rusage[mem=29]', '-M', '29', '-n', '4', u'/home/johnsoni/virtualenvs/pipeline_0.0.57/bin/_toil_worker file:///home/johnsoni/pipeline_0.0.57/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl file:/ifs/work/bergerm1/Innovation/sandbox/ian/pipeline_0.0.57-TEST/0.0.57-TEST-0.0.57/tmp/jobstore-a7b4915c-2631-11e9-b7c3-70106fb1697e p/7/jobsx6yUg']
 ```
+
+Without logDebug:
+```
+w01.cbio.private 2018-11-05 08:38:20,608 MainThread INFO toil.leader: Issued job 'file:///home/hasanm/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 4/Q/job3PDg1s with job batch system ID: 1227 and cores: 1, disk: 30.3 G, and memory: 7.8 G
+w01.cbio.private 2018-11-05 08:59:37,781 MainThread INFO toil.leader: Job ended successfully: 'file:///home/hasanm/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 4/Q/job3PDg1s
+w01.cbio.private 2018-11-05 10:11:47,765 MainThread INFO toil.leader: Issued job 'file:///home/hasanm/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 4/Q/job3PDg1s with job batch system ID: 1545 and cores: 1, disk: 30.3 G, and memory: 7.8 G
+w01.cbio.private 2018-11-05 11:42:06,956 MainThread WARNING toil.leader: Job failed with exit value 1: 'file:///home/hasanm/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 4/Q/job3PDg1s
+w01.cbio.private 2018-11-05 11:42:06,985 MainThread WARNING toil.leader: No log file is present, despite job failing: 'file:///home/hasanm/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 4/Q/job3PDg1s
+w01.cbio.private 2018-11-05 11:42:06,987 MainThread WARNING toil.jobGraph: Due to failure we are reducing the remaining retry count of job 'file:///home/hasanm/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 4/Q/job3PDg1s with ID 4/Q/job3PDg1s to 1
+w01.cbio.private 2018-11-05 11:42:06,989 MainThread WARNING toil.jobGraph: We have increased the default memory of the failed job 'file:///home/hasanm/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 4/Q/job3PDg1s to 10737418240 bytes
+w01.cbio.private 2018-11-05 11:42:07,063 MainThread INFO toil.leader: Issued job 'file:///home/hasanm/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 4/Q/job3PDg1s with job batch system ID: 1739 and cores: 1, disk: 30.3 G, and memory: 10.0 G
+w01.cbio.private 2018-11-05 12:18:36,809 MainThread INFO toil.leader: Job ended successfully: 'file:///home/hasanm/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 4/Q/job3PDg1s
+```
