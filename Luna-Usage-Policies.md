@@ -1,3 +1,4 @@
+### CPU usage policies
 ```
 We’d like to reiterate some ‘good citizen’ policies that exist for CMO compute systems.  
 Interactive servers, such as SELENE and PHOS, are shared by many users.  
@@ -20,3 +21,17 @@ Running for extended periods of time on the login/head node, they will be killed
 - "Change jobs standard error/out for LSF to /scratch/lsftmp/ to avoid some situations where temp files would fill and crash nodes"
 
 - What is the storage limit for `/home/userxxx`?
+
+
+### Soft and Hard memory limits
+```
+Can anyone explain the difference between `-R "rusage[mem=1024]"` and `-M 1024`?
+
+
+cyriac [8:12 PM]
+(Edit: specific to the Luna cluster) Mostly from http://mskcchpc.org/display/CLUS/Running+Jobs:
+Soft memory limits `-R rusage[mem=GB]` and Hard memory limits `-M GB` should be requested.
+- If none are requested, the default hard limit is `8 GB`.
+- If hard is requested but soft is not, `soft = hard`.
+- If soft is requested but hard is not, then `hard = (1.3*soft+1) GB` 
+```
