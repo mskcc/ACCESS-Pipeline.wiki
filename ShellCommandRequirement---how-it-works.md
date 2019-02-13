@@ -208,3 +208,4 @@ Results in:
     -f \
     0.0002 > /scratch/tmpbKz3yH/C-4PU567-L002-d.C-4PU567-N002-d.vardict.vcf
 ```
+Even though this looks like a valid command, it does not work. VCF is still left as a text file, which seems to suggest the pipe is not working.
