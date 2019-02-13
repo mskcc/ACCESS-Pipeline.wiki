@@ -108,8 +108,9 @@ Results in:
     -c \
     '/opt/common/CentOS_6-dev/vardict/v1.5.1/bin/VarDict' '-E' '3' '-G' '/scratch/tmppehrWJ/stg473355ab-2e14-40cc-a0fd-a432610dce72/Homo_sapiens_assembly19.fasta' '-N' 'C-4PU567-L002-d' '-c' '1' '-b' '/scratch/tmppehrWJ/stgab90e50e-671b-4f1f-8b8d-b79552b76ada/C-4PU567-L002-d_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam|/scratch/tmppehrWJ/stg7f8dbe7b-77f4-4af1-b365-1fda16aaf99f/C-4PU567-N002-d_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' '-g' '4' '-f' '0.0002' '-S' '2' '-r' '1' '/scratch/tmppehrWJ/stg2850ffb8-2594-4f12-8bc1-757aa5d5a96b/MSK-ACCESS-v1_0-probe-A.sorted.no_fp_snp.bed' '' '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/testsomatic.R' '' '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/var2vcf_paired.pl' '-N' 'C-4PU567-L002-d|C-4PU567-N002-d' '-f' '0.0002' > /scratch/tmpHjs4_R/C-4PU567-L002-d.C-4PU567-N002-d.vardict.vcf
 ```
+This does not work, as the pipes are omitted
 
-### Option 2: (without ShellCommandRequirement)
+### Option 3: (without ShellCommandRequirement)
 ```
 
 requirements:
