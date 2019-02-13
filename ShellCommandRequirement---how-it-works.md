@@ -52,6 +52,8 @@ Results in:
     -c \
     '/opt/common/CentOS_6-dev/vardict/v1.5.1/bin/VarDict' '-E' '3' '-G' '/scratch/tmpF3v8xd/stgc8d799f0-a27c-4ce4-aeb3-95b4ff419728/Homo_sapiens_assembly19.fasta' '-N' 'C-4PU567-L002-d' '-c' '1' '-b' '/scratch/tmpF3v8xd/stg0d3e7a8d-938e-40e5-b9ff-100cfd074e6b/C-4PU567-L002-d_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam|/scratch/tmpF3v8xd/stg84a69f12-8c8c-428e-a36f-32f118a59e71/C-4PU567-N002-d_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' '-g' '4' '-f' '0.0002' '-S' '2' '-r' '1' '/scratch/tmpF3v8xd/stgee5f90e9-bf28-4df7-984d-22c6eca943f1/MSK-ACCESS-v1_0-probe-A.sorted.no_fp_snp.bed' | '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/testsomatic.R' | '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/var2vcf_paired.pl' '-N' 'C-4PU567-L002-d|C-4PU567-N002-d' '-f' '0.0002' > /scratch/tmpYa9Kgv/C-4PU567-L002-d.C-4PU567-N002-d.vardict.vcf
 ```
+This works as expected
+
 ### Option 2: (without ShellCommandRequirement)
 ```
 
