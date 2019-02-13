@@ -129,3 +129,4 @@ Results in:
     -f \
     0.0002 > /scratch/tmpFgPWMM/C-4PU567-L002-d.C-4PU567-N002-d.vardict.vcf
 ```
+This causes an error, as clearly the pipe does not work
