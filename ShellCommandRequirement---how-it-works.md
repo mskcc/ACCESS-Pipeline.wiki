@@ -286,3 +286,5 @@ CommandLineTool.job()
                 cmd.extend(aslist(arg))
             j.command_line = ["/bin/sh", "-c", " ".join(cmd)]
 ```
+
+Without the `ShellCommandRequirement` the job will run with `subprocess.Popen(shell=False)` and thus no shell metacharacters can be used.
