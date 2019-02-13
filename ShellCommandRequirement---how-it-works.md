@@ -130,3 +130,81 @@ Results in:
     0.0002 > /scratch/tmpFgPWMM/C-4PU567-L002-d.C-4PU567-N002-d.vardict.vcf
 ```
 This causes an error, as clearly the pipe does not work
+
+### Option 3: (without ShellCommandRequirement, with quotes around pipes)
+```
+
+requirements:
+  SchemaDefRequirement:
+    types:
+      - $import: ../../resources/run_params/schemas/vardict.yaml
+  InlineJavascriptRequirement: {}
+  ResourceRequirement:
+    ramMin: 32000
+    coresMin: 4
+    outdirMax: 20000
+
+arguments:
+- /opt/common/CentOS_6-dev/vardict/v1.5.1/bin/VarDict
+- -E
+- $(inputs.column_for_region_end)
+- -G
+- $(inputs.reference_fasta)
+# Todo: Should be T|N or just T? Why?
+- -N
+- $(inputs.tumor_sample_name)
+- -c
+- $(inputs.column_for_chromosome)
+- -b
+- $(inputs.tumor_bam.path + '|' + inputs.normal_bam.path)
+- -g
+- $(inputs.column_for_gene_name)
+- -f
+- $(inputs.allele_freq_thres)
+- -S
+- $(inputs.column_for_region_start)
+- -r
+- $(inputs.min_num_variant_reads)
+- $(inputs.bed_file)
+- '|'
+- /opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/testsomatic.R
+- '|'
+- /opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/var2vcf_paired.pl
+- -N
+- $(inputs.tumor_sample_name + '|' + inputs.normal_sample_name)
+- -f
+- $(inputs.allele_freq_thres)
+
+stdout: $(inputs.output_file_name)
+```
+Results in:
+```
+[job vardict] /scratch/tmpbKz3yH$ /opt/common/CentOS_6-dev/vardict/v1.5.1/bin/VarDict \
+    -E \
+    3 \
+    -G \
+    /scratch/tmpcR4isu/stg9c4f932e-84fb-4108-99a2-627fd7aceec5/Homo_sapiens_assembly19.fasta \
+    -N \
+    C-4PU567-L002-d \
+    -c \
+    1 \
+    -b \
+    '/scratch/tmpcR4isu/stgeb5ea926-d425-468c-871a-1d593ae22d49/C-4PU567-L002-d_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam|/scratch/tmpcR4isu/stgb8386cf2-387e-41b4-b999-3d9c9d60c9c1/C-4PU567-N002-d_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
+    -g \
+    4 \
+    -f \
+    0.0002 \
+    -S \
+    2 \
+    -r \
+    1 \
+    /scratch/tmpcR4isu/stg1e7697e8-7bd3-4e8e-a5fc-d5dea2b240f7/MSK-ACCESS-v1_0-probe-A.sorted.no_fp_snp.bed \
+    | \
+    /opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/testsomatic.R \
+    | \
+    /opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/var2vcf_paired.pl \
+    -N \
+    'C-4PU567-L002-d|C-4PU567-N002-d' \
+    -f \
+    0.0002 > /scratch/tmpbKz3yH/C-4PU567-L002-d.C-4PU567-N002-d.vardict.vcf
+```
