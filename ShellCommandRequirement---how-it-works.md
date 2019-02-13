@@ -54,6 +54,61 @@ Results in:
 ```
 This works as expected
 
+### Option 2: With ShellCommandRequirement, without ShellQuote and ValueFrom
+```
+
+requirements:
+  SchemaDefRequirement:
+    types:
+      - $import: ../../resources/run_params/schemas/vardict.yaml
+  InlineJavascriptRequirement: {}
+  ShellCommandRequirement: {}
+  ResourceRequirement:
+    ramMin: 32000
+    coresMin: 4
+    outdirMax: 20000
+
+arguments:
+- /opt/common/CentOS_6-dev/vardict/v1.5.1/bin/VarDict
+- -E
+- $(inputs.column_for_region_end)
+- -G
+- $(inputs.reference_fasta)
+# Todo: Should be T|N or just T? Why?
+- -N
+- $(inputs.tumor_sample_name)
+- -c
+- $(inputs.column_for_chromosome)
+- -b
+- $(inputs.tumor_bam.path + '|' + inputs.normal_bam.path)
+- -g
+- $(inputs.column_for_gene_name)
+- -f
+- $(inputs.allele_freq_thres)
+- -S
+- $(inputs.column_for_region_start)
+- -r
+- $(inputs.min_num_variant_reads)
+- $(inputs.bed_file)
+- |
+- /opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/testsomatic.R
+- |
+- /opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/var2vcf_paired.pl
+- -N
+- $(inputs.tumor_sample_name + '|' + inputs.normal_sample_name)
+- -f
+- $(inputs.allele_freq_thres)
+
+stdout: $(inputs.output_file_name)
+```
+
+Results in:
+```
+[job vardict] /scratch/tmpHjs4_R$ /bin/sh \
+    -c \
+    '/opt/common/CentOS_6-dev/vardict/v1.5.1/bin/VarDict' '-E' '3' '-G' '/scratch/tmppehrWJ/stg473355ab-2e14-40cc-a0fd-a432610dce72/Homo_sapiens_assembly19.fasta' '-N' 'C-4PU567-L002-d' '-c' '1' '-b' '/scratch/tmppehrWJ/stgab90e50e-671b-4f1f-8b8d-b79552b76ada/C-4PU567-L002-d_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam|/scratch/tmppehrWJ/stg7f8dbe7b-77f4-4af1-b365-1fda16aaf99f/C-4PU567-N002-d_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' '-g' '4' '-f' '0.0002' '-S' '2' '-r' '1' '/scratch/tmppehrWJ/stg2850ffb8-2594-4f12-8bc1-757aa5d5a96b/MSK-ACCESS-v1_0-probe-A.sorted.no_fp_snp.bed' '' '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/testsomatic.R' '' '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/var2vcf_paired.pl' '-N' 'C-4PU567-L002-d|C-4PU567-N002-d' '-f' '0.0002' > /scratch/tmpHjs4_R/C-4PU567-L002-d.C-4PU567-N002-d.vardict.vcf
+```
+
 ### Option 2: (without ShellCommandRequirement)
 ```
 
