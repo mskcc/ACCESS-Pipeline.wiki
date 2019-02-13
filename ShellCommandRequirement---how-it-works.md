@@ -269,6 +269,6 @@ Results in:
 Even though this looks like a valid command, it does not work. VCF is still left as a text file, which seems to suggest the pipe is not working. I do not understand why this doesn't work
 
 
-Answer:
+### Answer:
 
 `ShellCommandRequirement` allows us to use `/bin/sh -c` in order to pass our command as a string to a shell intrepreter. `ShellQuote:false` leaves shell metacharacters unquoted, and thus they can still be interpreted and used by a shell.  
