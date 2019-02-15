@@ -18,5 +18,5 @@ pipeline_submit \
     --inputs_file inputs_ZS-msi.yaml \
     --workflow /home/johnsoni/pipeline_0.0.57-marianas_1.7.0/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl  \
     --batch_system lsf \
-    --logLevel DEBUG
+    --log_evel DEBUG
 ```
