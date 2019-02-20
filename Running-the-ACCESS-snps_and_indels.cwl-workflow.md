@@ -10,7 +10,7 @@ source /home/johnsoni/virtualenvs/pipeline_0.1.0-rc3/bin/activate
 
 ### 2. Generate the inputs file in matched or unmatched mode
 
-Unmatched mode:
+Unmatched variant calling, unmatched genotyping:
 ```
 generate_access_variants_inputs \
 -o inputs.yaml \
@@ -22,7 +22,23 @@ generate_access_variants_inputs \
 -cbs /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/curated-simplex-bams
 ```
 
-Matched mode
+Unmatched variant calling, matched genotyping: 
+
+Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), and `-nb` for paired normal bams folder:
+```
+generate_access_variants_inputs \
+-o inputs.yaml \
+-pn my_project_name \
+-dn /ifs/work/bergerm1/brannona/ACCESS/ACCESSv1-VAL-20180002/duplex_bams/M16-26666_S9_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
+-tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
+-nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-normal-bams \
+-sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
+-cbd /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/curated-duplex-bams \
+-cbs /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/curated-simplex-bams \
+-p /path/to/pairing_file.tsv
+```
+
+Matched variant calling, matched genotyping:
 
 Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), `-m` for matched mode, and `-nb` for paired normal bams folder:
 ```
