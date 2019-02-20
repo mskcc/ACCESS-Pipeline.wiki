@@ -11,7 +11,8 @@ source /home/johnsoni/virtualenvs/pipeline_0.1.0-rc3/bin/activate
 ### 2. Generate the inputs file in matched or unmatched mode
 
 Unmatched mode:
-```generate_access_variants_inputs \
+```
+generate_access_variants_inputs \
 -o inputs.yaml \
 -pn my_project_name \
 -dn /ifs/work/bergerm1/brannona/ACCESS/ACCESSv1-VAL-20180034/duplex_bams/F22_S2_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
