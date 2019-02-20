@@ -10,7 +10,7 @@ source /home/johnsoni/virtualenvs/pipeline_0.1.0-rc3/bin/activate
 
 ### 2. Generate the inputs file in matched or unmatched mode
 
-Unmatched variant calling, unmatched genotyping:
+##### Unmatched variant calling, unmatched genotyping:
 ```
 generate_access_variants_inputs \
 -o inputs.yaml \
@@ -22,7 +22,7 @@ generate_access_variants_inputs \
 -cbs /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/curated-simplex-bams
 ```
 
-Unmatched variant calling, matched genotyping: 
+##### Unmatched variant calling, matched genotyping: 
 
 Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), and `-nb` for paired normal bams folder:
 ```
@@ -38,7 +38,7 @@ generate_access_variants_inputs \
 -p /path/to/pairing_file.tsv
 ```
 
-Matched variant calling, matched genotyping:
+##### Matched variant calling, matched genotyping:
 
 Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), `-m` for matched mode, and `-nb` for paired normal bams folder:
 ```
