@@ -934,3 +934,102 @@ WARNING:toil.leader:Y/j/jobWWOvYj    ERROR:toil.worker:Exiting the worker becaus
 WARNING:toil.leader:Y/j/jobWWOvYj    WARNING:toil.jobGraph:Due to failure we are reducing the remaining retry count of job 'file:///home/johnsoni/pipeline_0.1.0-DEV/ACCESS-Pipeline/cwl_tools/mutect/mutect.cwl' /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java Y/j/jobWWOvYj with ID Y/j/jobWWOvYj to 2
 ```
 Unresolved
+
+### Networkx dependency install issue
+```
+Searching for networkx==2.1
+Reading https://pypi.org/simple/networkx/
+Downloading https://files.pythonhosted.org/packages/11/42/f951cc6838a4dff6ce57211c4d7f8444809ccbe2134179950301e5c4c83c/networkx-2.1.zip#sha256=64272ca418972b70a196cb15d9c85a5a6041f09a2f32e0d30c0255f25d458bb1
+Best match: networkx 2.1
+Processing networkx-2.1.zip
+Writing /scratch/easy_install-kpR3aF/networkx-2.1/setup.cfg
+Running networkx-2.1/setup.py -q bdist_egg --dist-dir /scratch/easy_install-kpR3aF/networkx-2.1/egg-dist-tmp-2T5RdI
+/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/dist.py:484: UserWarning: The version specified (<function version at 0x7f20062667d0>) is an invalid version, this may not work as expected with newer versions of setuptools, pip, and PyPI. Please see PEP 440 for more details.
+  "details." % self.metadata.version
+Traceback (most recent call last):
+  File "setup.py", line 115, in <module>
+    'clean': CleanCommand,
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/__init__.py", line 145, in setup
+    return distutils.core.setup(**attrs)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/distutils/core.py", line 151, in setup
+    dist.run_commands()
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/distutils/dist.py", line 953, in run_commands
+    self.run_command(cmd)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/distutils/dist.py", line 972, in run_command
+    cmd_obj.run()
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/install.py", line 67, in run
+    self.do_egg_install()
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/install.py", line 117, in do_egg_install
+    cmd.run()
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/easy_install.py", line 418, in run
+    self.easy_install(spec, not self.no_deps)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/easy_install.py", line 660, in easy_install
+    return self.install_item(None, spec, tmpdir, deps, True)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/easy_install.py", line 707, in install_item
+    self.process_distribution(spec, dist, deps)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/easy_install.py", line 752, in process_distribution
+    [requirement], self.local_index, self.easy_install
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/pkg_resources/__init__.py", line 782, in resolve
+    replace_conflicting=replace_conflicting
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/pkg_resources/__init__.py", line 1065, in best_match
+    return self.obtain(req, installer)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/pkg_resources/__init__.py", line 1077, in obtain
+    return installer(requirement)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/easy_install.py", line 679, in easy_install
+    return self.install_item(spec, dist.location, tmpdir, deps)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/easy_install.py", line 705, in install_item
+    dists = self.install_eggs(spec, download, tmpdir)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/easy_install.py", line 890, in install_eggs
+    return self.build_and_install(setup_script, setup_base)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/easy_install.py", line 1158, in build_and_install
+    self.run_setup(setup_script, setup_base, args)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/easy_install.py", line 1144, in run_setup
+    run_setup(setup_script, args)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/sandbox.py", line 253, in run_setup
+    raise
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/contextlib.py", line 35, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/sandbox.py", line 195, in setup_context
+    yield
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/contextlib.py", line 35, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/sandbox.py", line 166, in save_modules
+    saved_exc.resume()
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/sandbox.py", line 141, in resume
+    six.reraise(type, exc, self._tb)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/sandbox.py", line 154, in save_modules
+    yield saved
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/sandbox.py", line 195, in setup_context
+    yield
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/sandbox.py", line 250, in run_setup
+    _execfile(setup_script, ns)
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/sandbox.py", line 45, in _execfile
+    exec(code, globals, locals)
+  File "/scratch/easy_install-kpR3aF/networkx-2.1/setup.py", line 139, in <module>
+    
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/__init__.py", line 145, in setup
+    return distutils.core.setup(**attrs)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/distutils/core.py", line 151, in setup
+    dist.run_commands()
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/distutils/dist.py", line 953, in run_commands
+    self.run_command(cmd)
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/distutils/dist.py", line 971, in run_command
+    cmd_obj.ensure_finalized()
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/distutils/cmd.py", line 109, in ensure_finalized
+    self.finalize_options()
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/bdist_egg.py", line 100, in finalize_options
+    ei_cmd = self.ei_cmd = self.get_finalized_command("egg_info")
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/distutils/cmd.py", line 312, in get_finalized_command
+    cmd_obj.ensure_finalized()
+  File "/opt/common/CentOS_6-dev/python/python-2.7.10/lib/python2.7/distutils/cmd.py", line 109, in ensure_finalized
+    self.finalize_options()
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/egg_info.py", line 199, in finalize_options
+    self.egg_version = self.tagged_version()
+  File "/home/hasanm/variant-calling/virtenvs/MMH-helloworld/lib/python2.7/site-packages/setuptools/command/egg_info.py", line 133, in tagged_version
+    return safe_version(version + self.vtags)
+TypeError: unsupported operand type(s) for +: 'function' and 'str'
+```
+Solution is to install networkx explicitly with pip:
+```
+pip install networkx==2.1
+```
