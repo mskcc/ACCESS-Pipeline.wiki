@@ -886,3 +886,51 @@ https://stackoverflow.com/questions/49748063/pip-install-fails-for-every-package
 ```
 curl https://bootstrap.pypa.io/get-pip.py | python
 ```
+
+### tmp dir exists error
+```
+tmp ERROR
+
+
+INFO:toil.leader:Issued job 'file:///home/johnsoni/pipeline_0.1.0-DEV/ACCESS-Pipeline/cwl_tools/mutect/mutect.cwl' /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java K/p/jobWJ8SMY with job batch system ID: 302 and cores: 1, disk: 2.0 G, and memory: 31.2 G
+INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_0.1.0-DEV/ACCESS-Pipeline/cwl_tools/mutect/mutect.cwl' /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java Y/j/jobWWOvYj
+WARNING:toil.leader:The job seems to have left a log file, indicating failure: 'file:///home/johnsoni/pipeline_0.1.0-DEV/ACCESS-Pipeline/cwl_tools/mutect/mutect.cwl' /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java Y/j/jobWWOvYj
+WARNING:toil.leader:Y/j/jobWWOvYj    INFO:toil.worker:---TOIL WORKER OUTPUT LOG---
+WARNING:toil.leader:Y/j/jobWWOvYj    INFO:toil:Running Toil version 3.18.0-84239d802248a5f4a220e762b3b8ce5cc92af0be-dirty.
+WARNING:toil.leader:Y/j/jobWWOvYj    Got workflow error
+WARNING:toil.leader:Y/j/jobWWOvYj    Traceback (most recent call last):
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/cwltool-1.0.20180820141117-py2.7.egg/cwltool/executors.py", line 165, in run_jobs
+WARNING:toil.leader:Y/j/jobWWOvYj        job.run(runtime_context)
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/cwltool-1.0.20180820141117-py2.7.egg/cwltool/job.py", line 378, in run
+WARNING:toil.leader:Y/j/jobWWOvYj        os.makedirs(self.tmpdir)
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/os.py", line 157, in makedirs
+WARNING:toil.leader:Y/j/jobWWOvYj        mkdir(name, mode)
+WARNING:toil.leader:Y/j/jobWWOvYj    OSError: [Errno 17] File exists: '/ifs/work/bergerm1/Innovation/sandbox/ian/pipeline_0.1.0-DEV-TEST/tmp'
+WARNING:toil.leader:Y/j/jobWWOvYj    ERROR:cwltool:Got workflow error
+WARNING:toil.leader:Y/j/jobWWOvYj    Traceback (most recent call last):
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/cwltool-1.0.20180820141117-py2.7.egg/cwltool/executors.py", line 165, in run_jobs
+WARNING:toil.leader:Y/j/jobWWOvYj        job.run(runtime_context)
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/cwltool-1.0.20180820141117-py2.7.egg/cwltool/job.py", line 378, in run
+WARNING:toil.leader:Y/j/jobWWOvYj        os.makedirs(self.tmpdir)
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/os.py", line 157, in makedirs
+WARNING:toil.leader:Y/j/jobWWOvYj        mkdir(name, mode)
+WARNING:toil.leader:Y/j/jobWWOvYj    OSError: [Errno 17] File exists: '/ifs/work/bergerm1/Innovation/sandbox/ian/pipeline_0.1.0-DEV-TEST/tmp'
+WARNING:toil.leader:Y/j/jobWWOvYj    WARNING:toil.fileStore:LOG-TO-MASTER: Job used more disk than requested. Consider modifying the user script to avoid the chance of failure due to incorrectly requested resources. Job O/s/jobVSal6r/g/tmpwjnvfM-_serialiseJob-stream used 352.18% (7.0 GB [7563003904B] used, 2.0 GB [2147483648B] requested) at the end of its run.
+WARNING:toil.leader:Y/j/jobWWOvYj    Traceback (most recent call last):
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/toil_ionox0-0.0.4-py2.7.egg/toil/worker.py", line 314, in workerScript
+WARNING:toil.leader:Y/j/jobWWOvYj        job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/toil_ionox0-0.0.4-py2.7.egg/toil/job.py", line 1351, in _runner
+WARNING:toil.leader:Y/j/jobWWOvYj        returnValues = self._run(jobGraph, fileStore)
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/toil_ionox0-0.0.4-py2.7.egg/toil/job.py", line 1296, in _run
+WARNING:toil.leader:Y/j/jobWWOvYj        return self.run(fileStore)
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/toil_ionox0-0.0.4-py2.7.egg/toil/cwl/cwltoil.py", line 565, in run
+WARNING:toil.leader:Y/j/jobWWOvYj        self.cwltool, cwljob, runtime_context, cwllogger)
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/cwltool-1.0.20180820141117-py2.7.egg/cwltool/executors.py", line 90, in execute
+WARNING:toil.leader:Y/j/jobWWOvYj        self.run_jobs(process, job_order_object, logger, runtime_context)
+WARNING:toil.leader:Y/j/jobWWOvYj      File "/home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/lib/python2.7/site-packages/cwltool-1.0.20180820141117-py2.7.egg/cwltool/executors.py", line 173, in run_jobs
+WARNING:toil.leader:Y/j/jobWWOvYj        raise WorkflowException(Text(err))
+WARNING:toil.leader:Y/j/jobWWOvYj    WorkflowException: [Errno 17] File exists: '/ifs/work/bergerm1/Innovation/sandbox/ian/pipeline_0.1.0-DEV-TEST/tmp'
+WARNING:toil.leader:Y/j/jobWWOvYj    ERROR:toil.worker:Exiting the worker because of a failed job on host u21.cbio.private
+WARNING:toil.leader:Y/j/jobWWOvYj    WARNING:toil.jobGraph:Due to failure we are reducing the remaining retry count of job 'file:///home/johnsoni/pipeline_0.1.0-DEV/ACCESS-Pipeline/cwl_tools/mutect/mutect.cwl' /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java Y/j/jobWWOvYj with ID Y/j/jobWWOvYj to 2
+```
+Unresolved
