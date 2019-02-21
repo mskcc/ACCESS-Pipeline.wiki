@@ -57,5 +57,10 @@ generate_access_variants_inputs \
 
 ### 3. Submit the run:
 ```
-pipeline_submit --output_location `pwd` --inputs_file inputs.yaml --workflow /home/johnsoni/pipeline_0.1.0-rc3/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl  --batch_system lsf --log_level DEBUG
+pipeline_submit \
+--output_location `pwd` \
+--inputs_file inputs.yaml \
+--workflow /home/johnsoni/pipeline_0.1.0-rc3/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
+--batch_system lsf \
+--log_level DEBUG
 ```
