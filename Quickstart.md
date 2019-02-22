@@ -3,9 +3,9 @@ Note: replace `<pipeline_version>` with the specific Git tag of the version of t
 
 ### ACCESS_Pipline.cwl
 ```
-source /home/johnsoni/<pipeline_version>/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+source /home/johnsoni/pipeline_0.0.57/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
 
-source /home/johnsoni/virtualenvs/<pipeline_version>/bin/activate
+source /home/johnsoni/virtualenvs/pipeline_0.0.57/bin/activate
 
 create_title_file_from_manifest \
     -i /home/johnsoni/manifests/FJ_manifest.xlsx \
@@ -20,7 +20,7 @@ create_inputs_from_title_file \
 pipeline_submit \
     --output_location <where/you/want/the/outputs> \
     --inputs_file inputs_ZS-msi.yaml \
-    --workflow /home/johnsoni/<pipeline_version>/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl  \
+    --workflow /home/johnsoni/pipeline_0.0.57/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl  \
     --batch_system lsf \
     --log_level DEBUG
 ```
