@@ -32,15 +32,15 @@ source /home/johnsoni/pipeline_0.0.63/ACCESS-Pipeline/python_tools/pipeline_kick
 source /home/johnsoni/virtualenvs/pipeline_0.0.63/bin/activate
 
 create_standard_bam_to_collapsed_qc_inputs \
--t /ifs/work/bergerm1/ACCESS-Projects/5500-FP/metadata/EDD_ret_lane_1_title_file.txt \
--b /ifs/work/bergerm1/ACCESS-Projects/5500-FP/5500-FP_lane_1-0.0.47/standard_bams \
--o inputs.yaml \
--p FP_lane_1-stdbam-tocollapsedqc
+    -t /ifs/work/bergerm1/ACCESS-Projects/5500-FP/metadata/EDD_ret_lane_1_title_file.txt \
+    -b /ifs/work/bergerm1/ACCESS-Projects/5500-FP/5500-FP_lane_1-0.0.47/standard_bams \
+    -o inputs.yaml \
+    -p FP_lane_1-stdbam-tocollapsedqc
 
 pipeline_submit \
---output_location `pwd` \
---inputs_file ./inputs.yaml \
---workflow /home/johnsoni/pipeline_0.0.63/ACCESS-Pipeline/workflows/subworkflows/standard_bam_to_collapsed_qc.cwl \
---batch_system lsf \
---log_level DEBUG
+    --output_location `pwd` \
+    --inputs_file ./inputs.yaml \
+    --workflow /home/johnsoni/pipeline_0.0.63/ACCESS-Pipeline/workflows/subworkflows/standard_bam_to_collapsed_qc.cwl \
+    --batch_system lsf \
+    --log_level DEBUG
 ```
