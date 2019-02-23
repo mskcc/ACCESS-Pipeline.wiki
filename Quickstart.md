@@ -1,7 +1,7 @@
 Note: replace `<pipeline_version>` with the specific Git tag of the version of the pipeline you need
 
 
-### ACCESS_Pipline.cwl
+### ACCESS_Pipeline.cwl
 ```
 source /home/johnsoni/pipeline_0.0.57/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
 
