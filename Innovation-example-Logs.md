@@ -151,6 +151,30 @@ rKIMu_V$ list2bed \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm    [job list2bed.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm    INFO:cwltool:[job list2bed.cwl] completed success
 ```
+### ABRA
+```
+w01.cbio.private 2019-02-22 13:34:28,480 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g    [job abra.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/triple_abra_versions_TEST/nonpaired/TEST_run-marianas-1.8.0-abra-nonpaired-3-g34c7808/out_tmpdir7f8GEN$ /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java \
+w01.cbio.private 2019-02-22 13:34:28,480 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        -Xmx60g \
+w01.cbio.private 2019-02-22 13:34:28,480 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        -Djava.io.tmpdir=/scratch/ \
+w01.cbio.private 2019-02-22 13:34:28,481 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        -jar \
+w01.cbio.private 2019-02-22 13:34:28,481 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        /home/johnsoni/vendor_tools/abra-0.92-SNAPSHOT-jar-with-dependencies.jar \
+w01.cbio.private 2019-02-22 13:34:28,481 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --in \
+w01.cbio.private 2019-02-22 13:34:28,482 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        /ifs/work/bergerm1/Innovation/sandbox/ian/triple_abra_versions_TEST/nonpaired/TEST_run-marianas-1.8.0-abra-nonpaired-3-g34c7808/tmpPm6hey/stgac6796a8-8611-4106-ba64-61733132f743/test_sample_4_T_cl_aln_srt_MD_IR_FX_BR__aln_srt.bam \
+w01.cbio.private 2019-02-22 13:34:28,482 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --kmer \
+w01.cbio.private 2019-02-22 13:34:28,482 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        43,53,63,83,93 \
+w01.cbio.private 2019-02-22 13:34:28,483 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --mad \
+w01.cbio.private 2019-02-22 13:34:28,483 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        1000 \
+w01.cbio.private 2019-02-22 13:34:28,483 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --out \
+w01.cbio.private 2019-02-22 13:34:28,483 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        test_sample_4_T_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR.bam \
+w01.cbio.private 2019-02-22 13:34:28,484 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --ref \
+w01.cbio.private 2019-02-22 13:34:28,484 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        /home/johnsoni/test_reference/fasta/chr14_chr16.fasta \
+w01.cbio.private 2019-02-22 13:34:28,484 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --targets \
+w01.cbio.private 2019-02-22 13:34:28,485 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        /ifs/work/bergerm1/Innovation/sandbox/ian/triple_abra_versions_TEST/nonpaired/TEST_run-marianas-1.8.0-abra-nonpaired-3-g34c7808/tmpPm6hey/stg3a0682ca-7554-4b6c-81a4-17fed2f18c5b/test_patient_2.fci.bed.srt \
+w01.cbio.private 2019-02-22 13:34:28,486 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --threads \
+w01.cbio.private 2019-02-22 13:34:28,486 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        12 \
+w01.cbio.private 2019-02-22 13:34:28,487 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --working \
+w01.cbio.private 2019-02-22 13:34:28,487 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        /scratch//Abra_workdir__test_patient_2_1550860458286
+```
 ### BQSR
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/BaseQualityScoreRecalibration.cwl' Q/8/jobhmugKm    INFO:cwltool:[job BaseQualityScoreRecalibration.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian
