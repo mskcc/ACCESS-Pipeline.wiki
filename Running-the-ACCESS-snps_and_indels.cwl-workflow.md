@@ -28,7 +28,7 @@ Description of parameters:
 -nb    Duplex Normal Bams directory (in in matched mode)
 ```
 
-##### Unmatched variant calling, unmatched genotyping:
+##### Option 1: Unmatched variant calling, unmatched genotyping:
 ```
 generate_access_variants_inputs \
 -o inputs.yaml \
@@ -40,7 +40,7 @@ generate_access_variants_inputs \
 -cbs /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/curated-simplex-bams
 ```
 
-##### Unmatched variant calling, matched genotyping: 
+##### Option 2: Unmatched variant calling, matched genotyping: 
 
 Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), and `-nb` for paired normal bams folder:
 ```
@@ -56,7 +56,7 @@ generate_access_variants_inputs \
 -p /path/to/pairing_file.tsv
 ```
 
-##### Matched variant calling, matched genotyping:
+##### Option 3: Matched variant calling, matched genotyping:
 
 Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), `-m` for matched mode, and `-nb` for paired normal bams folder:
 ```
