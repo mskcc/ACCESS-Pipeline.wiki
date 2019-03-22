@@ -24,7 +24,7 @@ Description of parameters:
 
 -m     Matched mode
 -p     Pairing file (if in matched mode)
--nb    Duplex Normal Bams directory (in in matched mode)
+-nb    Duplex Normal Bams directory (if in matched mode)
 ```
 
 ##### Option 1: Unmatched variant calling, unmatched genotyping:
