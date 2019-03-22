@@ -11,6 +11,23 @@ source /home/johnsoni/virtualenvs/pipeline_0.1.0-rc3/bin/activate
 
 ### 2. Generate the inputs file in matched or unmatched mode
 
+Note that the Bams must have Sample IDs in their filenames, and if using matched mode, these Sample IDs must match the IDs in the `-p` pairing file.
+
+Description of parameters: 
+```
+-o     Name of inputs file to be generated
+-pn    Project Name
+-dn    Default Normal (if in unmatched mode)
+-tb    Duplex Tumor Bams directory
+-sb    Simplex Tumor Bams directory
+-cbd   Curated Duplex Bams (for genotyping)
+-cbs   Curated Simplex Bams (for genotyping)
+
+-m     Matched mode
+-p     Pairing file (if in matched mode)
+-nb    Duplex Normal Bams directory (in in matched mode)
+```
+
 ##### Unmatched variant calling, unmatched genotyping:
 ```
 generate_access_variants_inputs \
