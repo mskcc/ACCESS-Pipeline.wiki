@@ -1,7 +1,6 @@
 Commands to run ACCESS snps and indels pipeline
 
 Note: the version here `0.1.0-rc3` will be subject to change
-Note: 
 
 ### 1. Activate the virtual environment
 Note that if you are working off of your own clone of the project, you must create your own virtual environment and install the pipeline there (see steps 1-4 in the [readme](https://github.com/mskcc/access-pipeline#1-set-up-a-virtual-environment)).
