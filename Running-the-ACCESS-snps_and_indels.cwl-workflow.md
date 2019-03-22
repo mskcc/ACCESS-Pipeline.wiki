@@ -5,7 +5,7 @@ Note: the version here `0.1.0-rc3` will be subject to change
 ### 1. Activate the virtual environment
 Note that if you are working off of your own clone of the project, you must create your own virtual environment and install the pipeline there (see steps 1-4 in the [readme](https://github.com/mskcc/access-pipeline#1-set-up-a-virtual-environment)).
 ```
-source /home/johnsoni/virtualenvs/pipeline_0.1.0-rc3/bin/activate
+source /home/johnsoni/virtualenvs/pipeline_0.1.0-DEV/bin/activate
 ```
 
 ### 2. Generate the inputs file in matched or unmatched mode
@@ -77,7 +77,7 @@ generate_access_variants_inputs \
 pipeline_submit \
 --output_location `pwd` \
 --inputs_file inputs.yaml \
---workflow /home/johnsoni/pipeline_0.1.0-rc3/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
+--workflow /home/johnsoni/pipeline_0.1.0-DEV/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
 --batch_system lsf \
 --log_level DEBUG
 ```
