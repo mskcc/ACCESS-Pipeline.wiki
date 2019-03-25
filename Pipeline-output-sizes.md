@@ -1,3 +1,8 @@
+Note: Here is the command to check the available space for your user on Luna:
+```
+cat /common/cluster/status/quota.log | grep <username>
+```
+
 Here are some examples of the ACCESS-Pipeline outputs folder, and how large it is, both with and without the intermediate files deleted. 
 
 All of our projects as of Feb 4th:
