@@ -1,10 +1,32 @@
 Here are some examples of the ACCESS-Pipeline outputs folder, and how large it is, both with and without the intermediate files deleted. 
 
+All of our projects as of Feb 4th:
 ```
 50T	/ifs/work/bergerm1/ACCESS-Projects
 ```
 
-Note: tmp directory is very large, and should be deleted after the run succeeds
+All of the individual projects:
+```
+johnsoni@luna  /ifs/work/bergerm1/ACCESS-Projects  du -sh ./*
+3.7T	./5500-ES
+1.3M	./5500-ET
+766G	./5500-EW
+393G	./5500-EZ
+282G	./5500-FB
+6.7T	./5500-FC
+3.6T	./5500-FD
+1.4T	./5500-FE
+6.7T	./5500-FF
+11T	./5500-FG
+41G	./5500_FH
+11T	./5500-FH
+9.5T	./5500-FJ
+13T	./5500-FN
+9.2T	./5500-FP
+```
+
+An example run with 6 samples
+Note: `tmp` directory is very large, and should be deleted after the run succeeds
 ```
  johnsoni@luna  ~/Projects/Ian/06302R_06302S/MB-grail-0.0.47  du -sh ./*
 16M	./covered_intervals_results
@@ -30,32 +52,17 @@ Note: tmp directory is very large, and should be deleted after the run succeeds
 451K	./trimming_results
 2.5K	./unfiltered_bams
 ```
-```
-johnsoni@luna  /ifs/work/bergerm1/ACCESS-Projects  du -sh ./*
-3.7T	./5500-ES
-1.3M	./5500-ET
-766G	./5500-EW
-393G	./5500-EZ
-282G	./5500-FB
-6.7T	./5500-FC
-3.6T	./5500-FD
-1.4T	./5500-FE
-6.7T	./5500-FF
-11T	./5500-FG
-41G	./5500_FH
-11T	./5500-FH
-9.5T	./5500-FJ
-13T	./5500-FN
-9.2T	./5500-FP
-```
+
+Example projects from Ian's projects folder (before deleting `tmp`):
 ```
 (pipeline_0.0.57)  johnsoni@luna  ~/Projects/Ian  du -sh ./*
 2.7T	./06302R_06302S
 2.4T	./5500-EF
 681G	./5500-EM
 5.8T	./5500-EZ
-2.5K	./5500-FE
 ```
+
+Example individual project from Ian's 5500-EF run:
 ```
 (pipeline_0.0.47)  johnsoni@luna  ~/Projects/Ian/5500-EF/5500-EF-BL-tdm1-0.0.47  du -sh ./*
 6.2G	./BL-tdm1-004-bc-N01
