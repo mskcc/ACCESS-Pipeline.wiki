@@ -35,3 +35,12 @@ Soft memory limits `-R rusage[mem=GB]` and Hard memory limits `-M GB` should be 
 - If hard is requested but soft is not, `soft = hard`.
 - If soft is requested but hard is not, then `hard = (1.3*soft+1) GB` 
 ```
+
+### Disk usage quotas
+```
+Random question, if I create a folder on `/ifs/work`, but in a folder owned by a different user, does that storage usage get assigned to me, or the other user?
+
+edington [1:30 PM]
+On the isilon storage (anything  in /ifs)  quotas are determined by group ownership of the files regardless of location. On the GPFS files systems like /juno, /warm or lilac: /data,  quotas are determined by location (or fileset) regardless of group ownership.
+In the case of /ifs/work the files would be assigned to your user and group quotas.
+```
