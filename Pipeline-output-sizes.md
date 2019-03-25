@@ -5,12 +5,12 @@ cat /common/cluster/status/quota.log | grep <username>
 
 Here are some examples of the ACCESS-Pipeline outputs folder, and how large it is, both with and without the intermediate files deleted. 
 
-All of our projects as of Feb 4th:
+### All of our projects as of Feb 4th:
 ```
 50T	/ifs/work/bergerm1/ACCESS-Projects
 ```
 
-All of the individual projects:
+### All of the individual projects:
 ```
 johnsoni@luna  /ifs/work/bergerm1/ACCESS-Projects  du -sh ./*
 3.7T	./5500-ES
@@ -30,7 +30,7 @@ johnsoni@luna  /ifs/work/bergerm1/ACCESS-Projects  du -sh ./*
 9.2T	./5500-FP
 ```
 
-An example run with 6 samples
+### An example run with 6 samples
 Note: `tmp` directory is very large, and should be deleted after the run succeeds
 ```
  johnsoni@luna  ~/Projects/Ian/06302R_06302S/MB-grail-0.0.47  du -sh ./*
@@ -58,7 +58,7 @@ Note: `tmp` directory is very large, and should be deleted after the run succeed
 2.5K	./unfiltered_bams
 ```
 
-Example projects from Ian's projects folder (before deleting `tmp`):
+### Example projects from Ian's projects folder (before deleting `tmp`):
 ```
 (pipeline_0.0.57)  johnsoni@luna  ~/Projects/Ian  du -sh ./*
 2.7T	./06302R_06302S
@@ -67,7 +67,7 @@ Example projects from Ian's projects folder (before deleting `tmp`):
 5.8T	./5500-EZ
 ```
 
-Example individual project from Ian's 5500-EF run:
+### Example individual project from Ian's 5500-EF run:
 ```
 (pipeline_0.0.47)  johnsoni@luna  ~/Projects/Ian/5500-EF/5500-EF-BL-tdm1-0.0.47  du -sh ./*
 6.2G	./BL-tdm1-004-bc-N01
