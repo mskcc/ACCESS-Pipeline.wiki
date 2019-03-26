@@ -1033,3 +1033,30 @@ Solution is to install networkx explicitly with pip:
 ```
 pip install networkx==2.1
 ```
+
+### Missing output directory
+Currently, CWL / Toil have an interesting behavior where if you have two steps that output directories with the same name, they may either be deleted, or one will overwrite the other when the outputs are being copied to the final output location after the workflow finishes. 
+
+##### Example:
+Step 1
+```
+  waltz_standard_a_exon_level_consolidate_bam_metrics:
+    run: ../../cwl_tools/expression_tools/consolidate_files.cwl
+    in:
+      output_directory_name:
+        valueFrom: $('waltz_standard_a_exon_level')
+      files: waltz_standard_a_exon_level/waltz_output_files
+    out:
+      [directory]
+```
+Another step
+```
+  standard_aggregate_bam_metrics_pool_a_exon_level:
+    run: ../../cwl_tools/python/aggregate_bam_metrics.cwl
+    in:
+      waltz_input_files: waltz_standard_a_exon_level_files
+      output_dir_name:
+        valueFrom: $('waltz_standard_a_exon_level')
+    out: [output_dir]
+```
+In this case, with Ian's particular version of cwltool and Toil, the second step was supposed to have its output directory copied to the outputs folder. Instead, there was no error, but the directory did not exist. 
