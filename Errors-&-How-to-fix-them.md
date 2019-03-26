@@ -1034,7 +1034,7 @@ Solution is to install networkx explicitly with pip:
 pip install networkx==2.1
 ```
 
-### Missing output directory
+### Missing output directory (caused by two outputs with the same name)
 Currently, CWL / Toil have an interesting behavior where if you have two steps that output directories with the same name, they may either be deleted, or one will overwrite the other when the outputs are being copied to the final output location after the workflow finishes. 
 
 ##### Example:
