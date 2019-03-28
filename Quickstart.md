@@ -29,7 +29,7 @@ pipeline_submit \
 
 pipeline_postprocessing -d <outputs_folder> 
 
-To clean up the outputs (Warning, the run cannot be restarted if one of the jobs failed once you run this step, so make sure it was successful.)
+This cleans up the outputs (Warning, the run cannot be restarted if one of the jobs failed once you run this step, so make sure it was successful.)
 ```
 
 ### standard_bam_to_collapsed_qc.cwl
