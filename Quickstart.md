@@ -21,6 +21,8 @@ pipeline_submit \
     --batch_system lsf \
     --log_level DEBUG
 
+
+
 ...Then download the QC_Results/<project_name>.pdf Report, to ensure the run was successful.
 
 Then Run:
