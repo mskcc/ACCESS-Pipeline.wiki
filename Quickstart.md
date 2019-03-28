@@ -25,7 +25,7 @@ pipeline_submit \
 
 ...Then download the QC_Results/<project_name>.pdf Report, to ensure the run was successful.
 
-Then Run:
+...Then Run:
 
 pipeline_postprocessing -d <outputs_folder> 
 
