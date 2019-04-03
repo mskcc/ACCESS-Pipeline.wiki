@@ -66,7 +66,7 @@ Note: `tmp` directory is very large, and should be deleted after the run succeed
 681G	./5500-EM
 5.8T	./5500-EZ
 ```
-Update on 4/3/2019:
+Update on 4/3/2019 (after `tmp` dir removal):
 ```
 johnsoni@luna  ~/Projects/Ian  du -sh ./5500*
 182G	./5500-EF
