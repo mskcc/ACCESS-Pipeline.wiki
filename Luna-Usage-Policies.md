@@ -18,10 +18,10 @@ Running for extended periods of time on the login/head node, they will be killed
 
 - no more than 200T should be stored by any one person in /ifs/work
 
-- "Change jobs standard error/out for LSF to /scratch/lsftmp/ to avoid some situations where temp files would fill and crash nodes"
-
 - What is the storage limit for `/home/userxxx`?
 
+### /scratch vs /tmp
+`/scratch` should be used instead of `/tmp` for all jobs running on all nodes. The `/tmp` directory does not have a large size limit, and nodes will get stuck if this fills up. For any tools that need tmp space please use `/scratch`. For example, `-Djava.io.tmpdir=/scratch`, `--tmpdir=/scratch`, etc...
 
 ### Soft and Hard memory limits
 ```
