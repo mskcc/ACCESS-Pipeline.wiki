@@ -72,7 +72,7 @@ johnsoni@luna  ~/Projects/Ian  du -sh ./5500*
 182G	./5500-EF
 681G	./5500-EM
 388G	./5500-EZ
-13T	./5500-FF
+700G	./5500-FF
 136G	./5500-FJ
 388G	./5500-FN
 980G	./5500-FP
