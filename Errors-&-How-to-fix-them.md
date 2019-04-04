@@ -1060,3 +1060,122 @@ Another step
     out: [output_dir]
 ```
 In this case, with Ian's particular version of cwltool and Toil, the second step was supposed to have its output directory copied to the outputs folder. Instead, there was no error, but the directory did not exist. 
+
+### Can't specify Toil outputs directory to be subdirectory of tmp_dir in inputs.yaml
+(or `TMPDIR` environment variable for that matter)
+
+```
+2019-04-03 19:31:57,482 - toil.leader - WARNING - n/V/jobAbgfHC    DEBUG:toil.worker:Parsed job wrapper
+phoenix-h1 2019-04-03 19:31:57,483 MainThread WARNING toil.leader: n/V/jobAbgfHC    DEBUG:toil.worker:Got a command to run: _toil o/s/jobEPHLWS/g/tmpGLeMoh.tmp /home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg toil.cwl.cwltoil False
+2019-04-03 19:31:57,483 - toil.leader - WARNING - n/V/jobAbgfHC    DEBUG:toil.worker:Got a command to run: _toil o/s/jobEPHLWS/g/tmpGLeMoh.tmp /home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg toil.cwl.cwltoil False
+phoenix-h1 2019-04-03 19:31:57,483 MainThread WARNING toil.leader: n/V/jobAbgfHC    DEBUG:toil.job:Loading user module ModuleDescriptor(dirPath='/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg', name='toil.cwl.cwltoil', fromVirtualEnv=False).
+2019-04-03 19:31:57,483 - toil.leader - WARNING - n/V/jobAbgfHC    DEBUG:toil.job:Loading user module ModuleDescriptor(dirPath='/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg', name='toil.cwl.cwltoil', fromVirtualEnv=False).
+phoenix-h1 2019-04-03 19:31:57,484 MainThread WARNING toil.leader: n/V/jobAbgfHC    DEBUG:rdflib:RDFLib Version: 4.2.2
+2019-04-03 19:31:57,484 - toil.leader - WARNING - n/V/jobAbgfHC    DEBUG:rdflib:RDFLib Version: 4.2.2
+phoenix-h1 2019-04-03 19:31:57,484 MainThread WARNING toil.leader: n/V/jobAbgfHC    DEBUG:toil.fileStore:LOG-TO-MASTER: Job o/s/jobEPHLWS/g/tmpGLeMoh.tmp used 1.03% (216.3 MB [226788864B] used, 20.5 GB [22045261824B] requested) at the end of its run.
+2019-04-03 19:31:57,484 - toil.leader - WARNING - n/V/jobAbgfHC    DEBUG:toil.fileStore:LOG-TO-MASTER: Job o/s/jobEPHLWS/g/tmpGLeMoh.tmp used 1.03% (216.3 MB [226788864B] used, 20.5 GB [22045261824B] requested) at the end of its run.
+phoenix-h1 2019-04-03 19:31:57,485 MainThread WARNING toil.leader: n/V/jobAbgfHC    Traceback (most recent call last):
+2019-04-03 19:31:57,485 - toil.leader - WARNING - n/V/jobAbgfHC    Traceback (most recent call last):
+phoenix-h1 2019-04-03 19:31:57,486 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/worker.py", line 313, in workerScript
+2019-04-03 19:31:57,486 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/worker.py", line 313, in workerScript
+phoenix-h1 2019-04-03 19:31:57,486 MainThread WARNING toil.leader: n/V/jobAbgfHC        job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+2019-04-03 19:31:57,486 - toil.leader - WARNING - n/V/jobAbgfHC        job._runner(jobGraph=jobGraph, jobStore=jobStore, fileStore=fileStore)
+phoenix-h1 2019-04-03 19:31:57,487 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/job.py", line 1327, in _runner
+2019-04-03 19:31:57,487 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/job.py", line 1327, in _runner
+phoenix-h1 2019-04-03 19:31:57,488 MainThread WARNING toil.leader: n/V/jobAbgfHC        returnValues = self._run(jobGraph, fileStore)
+2019-04-03 19:31:57,488 - toil.leader - WARNING - n/V/jobAbgfHC        returnValues = self._run(jobGraph, fileStore)
+phoenix-h1 2019-04-03 19:31:57,488 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/job.py", line 1272, in _run
+2019-04-03 19:31:57,488 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/job.py", line 1272, in _run
+phoenix-h1 2019-04-03 19:31:57,489 MainThread WARNING toil.leader: n/V/jobAbgfHC        return self.run(fileStore)
+2019-04-03 19:31:57,489 - toil.leader - WARNING - n/V/jobAbgfHC        return self.run(fileStore)
+phoenix-h1 2019-04-03 19:31:57,489 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/cwl/cwltoil.py", line 459, in run
+2019-04-03 19:31:57,489 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/cwl/cwltoil.py", line 459, in run
+phoenix-h1 2019-04-03 19:31:57,489 MainThread WARNING toil.leader: n/V/jobAbgfHC        (output, status) = cwltool.main.single_job_executor(**opts)
+2019-04-03 19:31:57,489 - toil.leader - WARNING - n/V/jobAbgfHC        (output, status) = cwltool.main.single_job_executor(**opts)
+phoenix-h1 2019-04-03 19:31:57,490 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/main.py", line 57, in single_job_executor
+2019-04-03 19:31:57,490 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/main.py", line 57, in single_job_executor
+phoenix-h1 2019-04-03 19:31:57,490 MainThread WARNING toil.leader: n/V/jobAbgfHC        return executor(t, job_order_object, **kwargs)
+2019-04-03 19:31:57,490 - toil.leader - WARNING - n/V/jobAbgfHC        return executor(t, job_order_object, **kwargs)
+phoenix-h1 2019-04-03 19:31:57,490 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/executors.py", line 29, in __call__
+2019-04-03 19:31:57,490 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/executors.py", line 29, in __call__
+phoenix-h1 2019-04-03 19:31:57,491 MainThread WARNING toil.leader: n/V/jobAbgfHC        return self.execute(*args, **kwargs)
+2019-04-03 19:31:57,491 - toil.leader - WARNING - n/V/jobAbgfHC        return self.execute(*args, **kwargs)
+phoenix-h1 2019-04-03 19:31:57,491 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/executors.py", line 69, in execute
+2019-04-03 19:31:57,491 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/executors.py", line 69, in execute
+phoenix-h1 2019-04-03 19:31:57,492 MainThread WARNING toil.leader: n/V/jobAbgfHC        self.run_jobs(t, job_order_object, logger, **kwargs)
+2019-04-03 19:31:57,492 - toil.leader - WARNING - n/V/jobAbgfHC        self.run_jobs(t, job_order_object, logger, **kwargs)
+phoenix-h1 2019-04-03 19:31:57,492 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/executors.py", line 98, in run_jobs
+2019-04-03 19:31:57,492 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/executors.py", line 98, in run_jobs
+phoenix-h1 2019-04-03 19:31:57,492 MainThread WARNING toil.leader: n/V/jobAbgfHC        for r in jobiter:
+2019-04-03 19:31:57,492 - toil.leader - WARNING - n/V/jobAbgfHC        for r in jobiter:
+phoenix-h1 2019-04-03 19:31:57,493 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/command_line_tool.py", line 379, in job
+2019-04-03 19:31:57,493 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/command_line_tool.py", line 379, in job
+phoenix-h1 2019-04-03 19:31:57,493 MainThread WARNING toil.leader: n/V/jobAbgfHC        visit_class([builder.files, builder.bindings], ("File", "Directory"), _check_adjust)
+2019-04-03 19:31:57,493 - toil.leader - WARNING - n/V/jobAbgfHC        visit_class([builder.files, builder.bindings], ("File", "Directory"), _check_adjust)
+phoenix-h1 2019-04-03 19:31:57,494 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 51, in visit_class
+2019-04-03 19:31:57,494 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 51, in visit_class
+phoenix-h1 2019-04-03 19:31:57,494 MainThread WARNING toil.leader: n/V/jobAbgfHC        visit_class(d, cls, op)
+2019-04-03 19:31:57,494 - toil.leader - WARNING - n/V/jobAbgfHC        visit_class(d, cls, op)
+phoenix-h1 2019-04-03 19:31:57,494 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 51, in visit_class
+2019-04-03 19:31:57,494 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 51, in visit_class
+phoenix-h1 2019-04-03 19:31:57,495 MainThread WARNING toil.leader: n/V/jobAbgfHC        visit_class(d, cls, op)
+2019-04-03 19:31:57,495 - toil.leader - WARNING - n/V/jobAbgfHC        visit_class(d, cls, op)
+phoenix-h1 2019-04-03 19:31:57,495 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 48, in visit_class
+2019-04-03 19:31:57,495 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 48, in visit_class
+phoenix-h1 2019-04-03 19:31:57,496 MainThread WARNING toil.leader: n/V/jobAbgfHC        visit_class(rec[d], cls, op)
+2019-04-03 19:31:57,496 - toil.leader - WARNING - n/V/jobAbgfHC        visit_class(rec[d], cls, op)
+phoenix-h1 2019-04-03 19:31:57,497 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 51, in visit_class
+2019-04-03 19:31:57,497 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 51, in visit_class
+phoenix-h1 2019-04-03 19:31:57,497 MainThread WARNING toil.leader: n/V/jobAbgfHC        visit_class(d, cls, op)
+2019-04-03 19:31:57,497 - toil.leader - WARNING - n/V/jobAbgfHC        visit_class(d, cls, op)
+phoenix-h1 2019-04-03 19:31:57,498 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 48, in visit_class
+2019-04-03 19:31:57,498 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 48, in visit_class
+phoenix-h1 2019-04-03 19:31:57,498 MainThread WARNING toil.leader: n/V/jobAbgfHC        visit_class(rec[d], cls, op)
+2019-04-03 19:31:57,498 - toil.leader - WARNING - n/V/jobAbgfHC        visit_class(rec[d], cls, op)
+phoenix-h1 2019-04-03 19:31:57,499 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 51, in visit_class
+2019-04-03 19:31:57,499 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 51, in visit_class
+phoenix-h1 2019-04-03 19:31:57,500 MainThread WARNING toil.leader: n/V/jobAbgfHC        visit_class(d, cls, op)
+2019-04-03 19:31:57,500 - toil.leader - WARNING - n/V/jobAbgfHC        visit_class(d, cls, op)
+phoenix-h1 2019-04-03 19:31:57,501 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 46, in visit_class
+2019-04-03 19:31:57,501 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/pathmapper.py", line 46, in visit_class
+phoenix-h1 2019-04-03 19:31:57,502 MainThread WARNING toil.leader: n/V/jobAbgfHC        op(rec)
+2019-04-03 19:31:57,502 - toil.leader - WARNING - n/V/jobAbgfHC        op(rec)
+phoenix-h1 2019-04-03 19:31:57,502 MainThread WARNING toil.leader: n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/command_line_tool.py", line 186, in check_adjust
+2019-04-03 19:31:57,502 - toil.leader - WARNING - n/V/jobAbgfHC      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/cwltool-1.0.20180306140409-py2.7.egg/cwltool/command_line_tool.py", line 186, in check_adjust
+phoenix-h1 2019-04-03 19:31:57,502 MainThread WARNING toil.leader: n/V/jobAbgfHC        raise WorkflowException("Invalid filename: '%s' contains illegal characters" % (f["basename"]))
+2019-04-03 19:31:57,502 - toil.leader - WARNING - n/V/jobAbgfHC        raise WorkflowException("Invalid filename: '%s' contains illegal characters" % (f["basename"]))
+phoenix-h1 2019-04-03 19:31:57,503 MainThread WARNING toil.leader: n/V/jobAbgfHC    WorkflowException: Invalid filename: 'TEST.vcf~' contains illegal characters
+2019-04-03 19:31:57,503 - toil.leader - WARNING - n/V/jobAbgfHC    WorkflowException: Invalid filename: 'TEST.vcf~' contains illegal characters
+phoenix-h1 2019-04-03 19:31:57,504 MainThread WARNING toil.leader: n/V/jobAbgfHC    ERROR:toil.worker:Exiting the worker because of a failed job on host p07.dmp.private
+2019-04-03 19:31:57,504 - toil.leader - WARNING - n/V/jobAbgfHC    ERROR:toil.worker:Exiting the worker because of a failed job on host p07.dmp.private
+phoenix-h1 2019-04-03 19:31:57,504 MainThread WARNING toil.leader: n/V/jobAbgfHC    WARNING:toil.jobGraph:Due to failure we are reducing the remaining retry count of job 'file:///home/jayakumg/software/dev/cwl/cwl-impact/ACCESS-DMP-VC/cwl_tools/mutect/mutect.cwl' n/V/jobAbgfHC with ID n/V/jobAbgfHC to 2
+2019-04-03 19:31:57,504 - toil.leader - WARNING - n/V/jobAbgfHC    WARNING:toil.jobGraph:Due to failure we are reducing the remaining retry count of job 'file:///home/jayakumg/software/dev/cwl/cwl-impact/ACCESS-DMP-VC/cwl_tools/mutect/mutect.cwl' n/V/jobAbgfHC with ID n/V/jobAbgfHC to 2
+phoenix-h1 2019-04-03 19:31:57,514 MainThread DEBUG toil.leader: Added job: 'file:///home/jayakumg/software/dev/cwl/cwl-impact/ACCESS-DMP-VC/cwl_tools/mutect/mutect.cwl' n/V/jobAbgfHC to active jobs
+2019-04-03 19:31:57,514 - toil.leader - DEBUG - Added job: 'file:///home/jayakumg/software/dev/cwl/cwl-impact/ACCESS-DMP-VC/cwl_tools/mutect/mutect.cwl' n/V/jobAbgfHC to active jobs
+phoenix-h1 2019-04-03 19:31:57,580 MainThread DEBUG toil.leader: Built the jobs list, currently have 1 jobs to update and 0 jobs issued
+2019-04-03 19:31:57,580 - toil.leader - DEBUG - Built the jobs list, currently have 1 jobs to update and 0 jobs issued
+phoenix-h1 2019-04-03 19:31:57,582 MainThread DEBUG toil.leader: Updating status of job 'file:///home/jayakumg/software/dev/cwl/cwl-impact/ACCESS-DMP-VC/cwl_tools/mutect/mutect.cwl' n/V/jobAbgfHC with ID n/V/jobAbgfHC: with result status: 0
+2019-04-03 19:31:57,582 - toil.leader - DEBUG - Updating status of job 'file:///home/jayakumg/software/dev/cwl/cwl-impact/ACCESS-DMP-VC/cwl_tools/mutect/mutect.cwl' n/V/jobAbgfHC with ID n/V/jobAbgfHC: with result status: 0
+```
+
+
+### Mutect libAbra.so does not exist
+Same issue occurs for a file with `bamschedule` in its name.
+
+The cause of these errors is related to either `TMPDIR` environment variable, or `--outDir` Toil parameter.
+
+Specifically, you must make sure that both of these directories exist, and are not populated with files for other runs/users that might have the same name. If possible delete the temp directory and try again. As of 4/3/19 we need a better solution for creating per-user temp directories and clearing them before each run. 
+```
+2019-04-03 14:05:58,613 - toil.leader - WARNING - The job seems to have left a log file, indicating failure: 'file:///home/jayakumg/software/dev/cwl/cwl-impact/ACCESS-DMP-VC/cwl_tools/mutect/mutect.cwl' t/1/jobEQjjK2
+.
+.
+.
+.
+.
+6 2019-04-03 14:05:58,653 - toil.leader - WARNING - t/1/jobEQjjK2      File "/home/jayakumg/software/system/anaconda2/envs/ACCESS_VC/lib/python2.7/site-packages/toil_ionox0-0.0.1-py2.7.egg/toil/jobStores/fileJobStore.py", line 446, in _
+    106 checkJobStoreFileID
+    107 phoenix-h1 2019-04-03 14:05:58,654 MainThread WARNING toil.leader: t/1/jobEQjjK2        raise NoSuchFileException(jobStoreFileID)
+    108 2019-04-03 14:05:58,654 - toil.leader - WARNING - t/1/jobEQjjK2        raise NoSuchFileException(jobStoreFileID)
+    109 phoenix-h1 2019-04-03 14:05:58,655 MainThread WARNING toil.leader: t/1/jobEQjjK2    NoSuchFileException: File 'h/y/tmpVRgxr_-x-libAbra.so' does not exist
+    110 2019-04-03 14:05:58,655 - toil.leader - WARNING - t/1/jobEQjjK2    NoSuchFileException: File 'h/y/tmpVRgxr_-x-libAbra.so' does not exist
+```
