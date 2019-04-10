@@ -20,17 +20,17 @@ pipeline_submit \
     --workflow /home/johnsoni/pipeline_1.0.0/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl  \
     --batch_system lsf \
     --log_level DEBUG
-
+```
 
 
 ...Then download the QC_Results/<project_name>.pdf Report, to ensure the run was successful.
 
 ...Then Run:
-
-pipeline_postprocessing -d <outputs_folder> 
-
-This cleans up the outputs (Warning, the run cannot be restarted if one of the jobs failed once you run this step, so make sure it was successful.)
 ```
+pipeline_postprocessing -d <outputs_folder> 
+```
+This cleans up the outputs (Warning, the run cannot be restarted if one of the jobs failed once you run this step, so make sure it was successful.)
+
 
 ### standard_bam_to_collapsed_qc.cwl
 ```
