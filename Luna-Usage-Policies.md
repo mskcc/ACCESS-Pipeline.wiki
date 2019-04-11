@@ -44,3 +44,7 @@ edington [1:30 PM]
 On the isilon storage (anything  in /ifs)  quotas are determined by group ownership of the files regardless of location. On the GPFS files systems like /juno, /warm or lilac: /data,  quotas are determined by location (or fileset) regardless of group ownership.
 In the case of /ifs/work the files would be assigned to your user and group quotas.
 ```
+Try this command to check your quota:
+```
+cat /common/...ask ian for this part.../quota.log | grep <your username>
+```
