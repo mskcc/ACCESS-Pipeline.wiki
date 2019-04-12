@@ -1,3 +1,6 @@
+Please read through the documentation at:
+http://hpc.mskcc.org/compute-accounts/getting-started/ 
+
 ### CPU usage policies
 ```
 We’d like to reiterate some ‘good citizen’ policies that exist for CMO compute systems.  
