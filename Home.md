@@ -23,7 +23,9 @@ This is where our fastqs get delivered to us^
 
 - The Project ID consists of five numbers (`05500` for samples prepared by the Innovation wetlab folks, `6000` for samples prepared by IGO people)
 
-- Then two characters that are incremented alphabetically (for example, in order the flow cells are labeled `EZ`, `FA`, `FB`, …
+- Then two characters that are incremented alphabetically 
+
+for example, in order the flow cells are labeled `EZ`, `FA`, `FB`, …
 
 
 
