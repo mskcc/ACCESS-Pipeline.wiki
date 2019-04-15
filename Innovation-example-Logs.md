@@ -40,6 +40,20 @@ dbf04288/DH-ntrk-012-pl-T18_IGO_05500_ES_42_S42_R2_001.fastq.gz
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi    [job trimgalore.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi    INFO:cwltool:[job trimgalore.cwl] completed success
 ```
+### BWA MEM
+```
+x32.cbio.private 2019-04-08 23:32:56,800 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J    [job bwa-mem.cwl] /ifs/work/bergerm1/Innovation/projects/Ian/06302R_06302S/set_4/Project_06302_R/MB-Grail-group_2-2.0.0/out_tmpdirEdRJl9$ /opt/common/CentOS_6/bwa/bwa-0.7.5a/bwa \
+x32.cbio.private 2019-04-08 23:32:56,800 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J        mem \
+x32.cbio.private 2019-04-08 23:32:56,800 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J        -t \
+x32.cbio.private 2019-04-08 23:32:56,800 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J        4 \
+x32.cbio.private 2019-04-08 23:32:56,801 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J        -PM \
+x32.cbio.private 2019-04-08 23:32:56,801 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J        -R \
+x32.cbio.private 2019-04-08 23:32:56,801 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J        '@RG	ID:MSK-ML-0053-04-5000722C	LB:1	SM:MSK-ML-0053-04-5000722C	PL:Illumina	PU:-	CN:BergerLab_MSKCC' \
+x32.cbio.private 2019-04-08 23:32:56,801 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta \
+x32.cbio.private 2019-04-08 23:32:56,801 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J        /ifs/work/bergerm1/Innovation/projects/Ian/06302R_06302S/set_4/Project_06302_R/MB-Grail-group_2-2.0.0/tmpFUuolS/stgb885a90c-99f8-44bf-a12d-35cfcd864d49/MSK-ML-0053-04-5000722C_cl_aln_srt_MD_IR_FX_BR_R1_.fastq.gz \
+x32.cbio.private 2019-04-08 23:32:56,801 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_2.0.0/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' f/J/jobiUV60J        /ifs/work/bergerm1/Innovation/projects/Ian/06302R_06302S/set_4/Project_06302_R/MB-Grail-group_2-2.0.0/tmpFUuolS/stgd69b432d-3e83-40be-8fe5-cb1a2aeb092f/MSK-ML-0053-04-5000722C_cl_aln_srt_MD_IR_FX_BR_R2_.fastq.gz > /ifs/work/bergerm1/Innovation/projects/Ian/06302R_06302S/set_4/Project_06302_R/MB-Grail-group_2-2.0.0/out_tmpdirEdRJl9/MSK-ML-0053-04-5000722C_cl_aln_srt_MD_IR_FX_BR__aln.sam
+```
+
 ### ARRG #1
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' 6/3/jobDixfv2    INFO:cwltool:[job AddOrReplaceReadGroups.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_
