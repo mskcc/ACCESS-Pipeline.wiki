@@ -11,16 +11,19 @@ Our repository consists of the following directories:
 - `/test` test `inputs.yaml` files and data 
 
 # Innovation-specific information
-```
+
 bergerm1 Innovation Data folder:
 `/ifs/archive/BIC/share/bergerm1/` (edited) 
-
 This is where our fastqs get delivered to us^
+
 There are subfolders that are labeled with a Run ID (such as `PITT_0236_AHVYTTBBXX`), and then a Project ID (such as `Project_05500_EZ`)
+
 The run ID consists of the Sequencer’s name (for example, in this case the sequencer is called `PITT`), and then a random string of characters to identify the run (edited) 
+
 The Project ID consists of five numbers (`05500` for samples prepared by the Innovation wetlab folks, `6000` for samples prepared by IGO people)
+
 Then two characters that are incremented alphabetically (for example, in order the flow cells are labeled `EZ`, `FA`, `FB`, …
-```
+
 
 
 # General Information for new users
