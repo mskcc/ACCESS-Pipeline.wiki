@@ -19,6 +19,8 @@ This is where our fastqs get delivered to us^
 
 - There are subfolders that are labeled with a Run ID (such as `PITT_0236_AHVYTTBBXX`), and then a Project ID (such as `Project_05500_EZ`)
 
+The Run ID corresponds to a single flow cell, the Project ID corresponds to a group of samples on that flow cell. There may be multiple Project IDs per flow cell.
+
 - The run ID consists of the Sequencer’s name (for example, in this case the sequencer is called `PITT`), and then a random string of characters to identify the run
 
 - The Project ID consists of five numbers (`05500` for samples prepared by the Innovation wetlab folks, `6000` for samples prepared by IGO people)
