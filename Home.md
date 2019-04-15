@@ -13,7 +13,8 @@ Our repository consists of the following directories:
 # Innovation-specific information
 
 - bergerm1 Innovation Data folder:
-`/ifs/archive/BIC/share/bergerm1/` (edited) 
+`/ifs/archive/BIC/share/bergerm1/`
+
 This is where our fastqs get delivered to us^
 
 - There are subfolders that are labeled with a Run ID (such as `PITT_0236_AHVYTTBBXX`), and then a Project ID (such as `Project_05500_EZ`)
