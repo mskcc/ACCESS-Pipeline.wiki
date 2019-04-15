@@ -21,13 +21,17 @@ This is where our fastqs get delivered to us^
 
 The Run ID corresponds to a single flow cell, the Project ID corresponds to a group of samples on that flow cell. There may be multiple Project IDs per flow cell.
 
-- The run ID consists of the Sequencer’s name (for example, in this case the sequencer is called `PITT`), and then a random string of characters to identify the run
+- The run ID consists of the Sequencer’s name 
 
-- The Project ID consists of five numbers (`05500` for samples prepared by the Innovation wetlab folks, `6000` for samples prepared by IGO people)
+In the above example the sequencer is called `PITT`, and then there is a random string of characters to uniquely identify the run.
+
+- The Project ID consists of five numbers 
+
+`05500` is used for samples prepared by the Innovation wetlab folks, `6000` is used for samples prepared by IGO people
 
 - Then two characters that are incremented alphabetically 
 
-for example, in order the flow cells are labeled `EZ`, `FA`, `FB`, …
+For example, in order the flow cells are labeled `EZ`, `FA`, `FB`, …
 
 
 
