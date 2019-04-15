@@ -10,7 +10,7 @@ Our repository consists of the following directories:
 - `/workflows` .cwl files that chain together the .cwl files from `/cwl_tools` into full workflows
 - `/test` test `inputs.yaml` files and data 
 
-# Innovation-specific information
+# Data Delivery
 
 - bergerm1 Innovation Data folder:
 `/ifs/archive/BIC/share/bergerm1/`
