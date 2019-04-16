@@ -101,18 +101,13 @@ u30.cbio.private
 u10.cbio.private
 ```
 
-Nodes not able to connect to:
+### Nodes not able to connect to
+No access:
 ```
 bic.cbio.private
 johnsoni@bic.cbio.private's password:
 johnsoni@bic.cbio.private's password:
 johnsoni@bic.cbio.private's password:
-
-jw04.cbio.private
-Warning: the RSA host key for 'jw04.cbio.private' differs from the key for the IP address '10.0.200.238'
-Offending key for IP in /etc/ssh/ssh_known_hosts:22
-Matching host key in /home/johnsoni/.ssh/known_hosts:35
-Are you sure you want to continue connecting (yes/no)? no
 
 jy01.cbio.private
 johnsoni@jy01.cbio.private's password:
@@ -124,16 +119,11 @@ The authenticity of host 'saba2.cbio.private (10.0.200.42)' can't be established
 RSA key fingerprint is 89:ba:d9:24:f2:41:27:1d:b4:0e:bb:41:a0:ca:61:1d.
 Are you sure you want to continue connecting (yes/no)? no
 
-jw02.cbio.private
-Warning: the RSA host key for 'jw02.cbio.private' differs from the key for the IP address '10.0.200.240'
-Offending key for IP in /etc/ssh/ssh_known_hosts:24
-Matching host key in /home/johnsoni/.ssh/known_hosts:64
-Are you sure you want to continue connecting (yes/no)? no
-
 pitchfork.cbio.private
 The authenticity of host 'pitchfork.cbio.private (10.0.201.172)' can't be established.
 RSA key fingerprint is bf:2d:98:da:9e:de:6b:ca:d4:37:06:20:64:df:b7:eb.
 Are you sure you want to continue connecting (yes/no)? no
+
 u22.cbio.private
 johnsoni@u22.cbio.private's password:
 t01.cbio.private
@@ -141,6 +131,7 @@ t01.cbio.private
 The authenticity of host 't01.cbio.private (10.0.200.94)' can't be established.
 RSA key fingerprint is d3:92:73:95:b1:34:d6:62:3c:23:f7:68:4b:38:71:69.
 Are you sure you want to continue connecting (yes/no)? yes
+
 hpc7328x.cbio.private
 The authenticity of host 'hpc7328x.cbio.private (10.0.200.1)' can't be established.
 RSA key fingerprint is a9:40:09:1f:b3:e7:5e:76:2d:30:fe:88:d9:fa:d1:73.
@@ -189,10 +180,25 @@ helios.cbio.private
 The authenticity of host 'helios.cbio.private (10.0.200.69)' can't be established.
 RSA key fingerprint is b7:11:cd:1e:d4:5f:12:96:c9:f2:3b:8b:e6:d7:f9:e2.
 Are you sure you want to continue connecting (yes/no)? no
+```
 
+RSA key doesn't match:
+```
 jw03.cbio.private
 Warning: the RSA host key for 'jw03.cbio.private' differs from the key for the IP address '10.0.200.239'
 Offending key for IP in /etc/ssh/ssh_known_hosts:23
 Matching host key in /home/johnsoni/.ssh/known_hosts:33
 Are you sure you want to continue connecting (yes/no)? yes
+
+jw04.cbio.private
+Warning: the RSA host key for 'jw04.cbio.private' differs from the key for the IP address '10.0.200.238'
+Offending key for IP in /etc/ssh/ssh_known_hosts:22
+Matching host key in /home/johnsoni/.ssh/known_hosts:35
+Are you sure you want to continue connecting (yes/no)? no
+
+jw02.cbio.private
+Warning: the RSA host key for 'jw02.cbio.private' differs from the key for the IP address '10.0.200.240'
+Offending key for IP in /etc/ssh/ssh_known_hosts:24
+Matching host key in /home/johnsoni/.ssh/known_hosts:64
+Are you sure you want to continue connecting (yes/no)? no
 ```
