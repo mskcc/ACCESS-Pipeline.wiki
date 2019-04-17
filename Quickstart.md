@@ -46,6 +46,12 @@ pipeline_postprocessing -d <outputs_folder>
 ```
 This cleans up the outputs (Warning, the run cannot be restarted if one of the jobs failed once you run this step, so make sure it was successful.)
 
+### Step 8:
+Test the output files:
+```
+python -m python_tools.test.test_pipeline_outputs -o <path_to_outputs> -l debug
+```
+
 
 # Workflow: standard_bam_to_collapsed_qc.cwl
 ```
