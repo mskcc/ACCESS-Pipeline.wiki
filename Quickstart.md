@@ -1,38 +1,53 @@
-### ACCESS_Pipeline.cwl
+# Workflow: ACCESS_Pipeline.cwl
+
+### Step 1
 ```
-source /home/johnsoni/pipeline_1.1.0/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+source /home/johnsoni/pipeline_1.1.1/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+```
 
-source /home/johnsoni/virtualenvs/pipeline_1.1.0/bin/activate
+### Step 2
+```
+source /home/johnsoni/virtualenvs/pipeline_1.1.1/bin/activate
+```
 
+### Step 3
+```
 create_title_file_from_manifest \
     -i /home/johnsoni/manifests/FJ_manifest.xlsx \
     -o FJ_title_file.txt
+```
 
+### Step 4
+```
 create_inputs_from_title_file \
     -i ZS-msi_FJ_title_file.txt \
     -d /ifs/archive/BIC/share/bergerm1/JAX_0259_AH2LL3BBXY/Project_05500_FJ \
     -p 5500-FN_ZS-msi \
     -o inputs_ZS-msi.yaml
+```
 
+### Step 5
+```
 pipeline_submit \
     --output_location <where/you/want/the/outputs> \
     --inputs_file inputs_ZS-msi.yaml \
-    --workflow /home/johnsoni/pipeline_1.1.0/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl  \
+    --workflow /home/johnsoni/pipeline_1.1.1/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl  \
     --batch_system lsf \
     --log_level DEBUG
 ```
 
+### Step 6:
+(Once the run is finished)
+You must download the QC_Results/<project_name>.pdf Report, to ensure the run was successful.
 
-...Then download the QC_Results/<project_name>.pdf Report, to ensure the run was successful.
-
-...Then Run:
+### Step 7:
 ```
 pipeline_postprocessing -d <outputs_folder> 
 ```
 This cleans up the outputs (Warning, the run cannot be restarted if one of the jobs failed once you run this step, so make sure it was successful.)
 
 
-### standard_bam_to_collapsed_qc.cwl
+# Workflow: standard_bam_to_collapsed_qc.cwl
 ```
 source /home/johnsoni/pipeline_0.0.63/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
 
