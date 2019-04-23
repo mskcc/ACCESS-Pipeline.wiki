@@ -79,6 +79,23 @@ johnsoni@luna  ~/Projects/Ian  du -sh ./5500*
 2.5K	./5500-FQ
 137K	./5500-FR
 ```
+4-23-19
+```
+8.7T	./06302R_06302S
+182G	./5500-EF
+681G	./5500-EM
+388G	./5500-EZ
+700G	./5500-FF
+136G	./5500-FJ
+388G	./5500-FN
+980G	./5500-FP
+137K	./5500-FR
+5.0T	./5500-FS
+169G	./6000-EK
+788G	./6000-FD
+185G	./6000-FF
+86M	./Miniseq
+```
 
 ### Example individual project from Ian's 5500-EF run:
 ```
