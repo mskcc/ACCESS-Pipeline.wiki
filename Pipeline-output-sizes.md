@@ -10,7 +10,7 @@ Here are some examples of the ACCESS-Pipeline outputs folder, and how large it i
 50T	/ifs/work/bergerm1/ACCESS-Projects
 ```
 
-### All of the individual projects:
+### Each project individually:
 ```
 johnsoni@luna  /ifs/work/bergerm1/ACCESS-Projects  du -sh ./*
 3.7T	./5500-ES
