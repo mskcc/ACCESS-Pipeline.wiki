@@ -1,4 +1,4 @@
-Command used:
+#### Command used:
 ```
 (pipeline_1.1.1)  johnsoni@luna  /ifs/work/bergerm1/Innovation/sandbox/ian/Projects/Ian/5500-FS/5500_FS_HY-nsclc_group_2-1.1.1/tmp/jobstore-4a1cf8fe-62ef-11e9-9ee1-ec0d9a88a15a/tmp  cat ./j/v/stats4H52Wj.new
 ```
@@ -7,7 +7,7 @@ Note: the `wait` statistic that comes from this json file after using `toil stat
 
 `"time" - "clock"`
 
-Result (formatted):
+#### Result (formatted):
 ```
 {
    "workers":{
