@@ -8,7 +8,7 @@ Note that if you are working off of your own clone of the project, you must crea
 source /home/johnsoni/virtualenvs/pipeline_VariantCalling/bin/activate
 ```
 
-### 2. Generate the inputs file in matched or unmatched mode
+### 2. Generate the inputs file for one of three types of indel calling
 
 Note that the Bams must have Sample IDs in their filenames, and if using matched mode, these Sample IDs must match the IDs in the `-p` pairing file.
 
