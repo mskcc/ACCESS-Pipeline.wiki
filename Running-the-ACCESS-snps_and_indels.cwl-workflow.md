@@ -17,12 +17,12 @@ Description of parameters:
 -o     Name of inputs file to be generated
 -pn    Project Name
 
--dn    Default Normal - Will be used in unmatched_mode (-m), or if normal_id from pairing file is blank while in matched mode. Typically, this is a duplex, high-depth plasma, and is chosen from the list of curated bams (-cbd). 
+-dn    Default Normal - Will be used in unmatched_mode (`-m`), or if normal_id from pairing file is blank while in matched mode. Typically, this is a duplex, high-depth plasma, and is chosen from the list of curated bams (`-cbd`). 
 
--tb    Duplex Tumor Bams directory
--sb    Simplex Tumor Bams directory
--cbd   Curated Duplex Bams (for genotyping)
--cbs   Curated Simplex Bams (for genotyping)
+-tb    Duplex Tumor Bams directory - Only tumor bams to be used in variant calling should be present here. No normals should be present here.
+-sb    Simplex Tumor Bams directory - Each duplex tumor bam from the `-tb` directory must have an associated simplex bam in this directory. 
+-cbd   Curated Duplex Bams - Duplex bams to be genotyped for all mutations found in the `-tb` tumor bams directory. 
+-cbs   Curated Simplex Bams - Simplex bams which are associated 1:1 with `-cbd` curated bams. 
 
 -m     Matched mode
 -p     Pairing file - If in matched mode, this will be used for variant calling and genotyping. If in unmatched mode, this will only be used for genotyping. 
