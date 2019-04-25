@@ -97,7 +97,7 @@ johnsoni@luna  ~/Projects/Ian  du -sh ./5500*
 86M	./Miniseq
 ```
 
-### Example individual project from Ian's 5500-EF run:
+### Each individual sample from Ian's 5500-EF run:
 ```
 (pipeline_0.0.47)  johnsoni@luna  ~/Projects/Ian/5500-EF/5500-EF-BL-tdm1-0.0.47  du -sh ./*
 6.2G	./BL-tdm1-004-bc-N01
