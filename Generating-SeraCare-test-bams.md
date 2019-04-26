@@ -1,3 +1,4 @@
+Subset to relevant regions:
 ```
 samtools view \
   TD-seracare-5per_IGO_05500_EZ_29_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-simplex.bam \
@@ -30,4 +31,14 @@ samtools view \
   10:51583159-51583559 \     # NCOA4-RET end
   > \
   ~/SeraCare_0-5-SIMPLEX.bam
+```
+
+Sort:
+```
+for b in `ls`; do samtools sort $b > $b.sorted; done
+```
+
+Index:
+```
+for b in `ls`; do samtools index $b; done
 ```
