@@ -55,7 +55,7 @@ python -m python_tools.test.test_pipeline_outputs -o <path_to_outputs> -l debug
 
 # Workflow: standard_bam_to_collapsed_qc.cwl
 
-A similar series of steps can be used to run any workflow that has an associated python script to generate the inputs file (or you can manually create such a file if the workflow doesn't have such as script).
+A similar series of steps can be used to run any workflow that has an associated python script to generate the inputs file (or you can manually create such a file if the workflow doesn't have such a script).
 ```
 source /home/johnsoni/pipeline_0.0.63/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
 
