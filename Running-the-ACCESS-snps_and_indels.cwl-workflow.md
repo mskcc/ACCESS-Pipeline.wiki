@@ -41,8 +41,8 @@ generate_access_variants_inputs \
 -dn /ifs/work/bergerm1/brannona/ACCESS/ACCESSv1-VAL-20180034/duplex_bams/F22_S2_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
 -tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
 -sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
--cbd /ifs/work/bergerm1/Innovation/projects/Maysun/custom-capture/GIST/Analysis/5500-FR/all_samples/curated_duplex/ \
--cbs /ifs/work/bergerm1/Innovation/projects/Maysun/custom-capture/GIST/Analysis/5500-FR/all_samples/curated_simplex/
+-cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
+-cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex
 ```
 
 ##### Option 2: Unmatched variant calling, matched genotyping: 
@@ -56,8 +56,8 @@ generate_access_variants_inputs \
 -tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
 -nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-normal-bams \
 -sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
--cbd /ifs/work/bergerm1/Innovation/projects/Maysun/custom-capture/GIST/Analysis/5500-FR/all_samples/curated_duplex/ \
--cbs /ifs/work/bergerm1/Innovation/projects/Maysun/custom-capture/GIST/Analysis/5500-FR/all_samples/curated_simplex/ \
+-cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
+-cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex \
 -p /path/to/pairing_file.tsv
 ```
 
@@ -72,8 +72,8 @@ generate_access_variants_inputs \
 -tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
 -nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-normal-bams \
 -sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
--cbd /ifs/work/bergerm1/Innovation/projects/Maysun/custom-capture/GIST/Analysis/5500-FR/all_samples/curated_duplex/ \
--cbs /ifs/work/bergerm1/Innovation/projects/Maysun/custom-capture/GIST/Analysis/5500-FR/all_samples/curated_simplex/ \
+-cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
+-cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex \
 -p /path/to/pairing_file.tsv \
 -m
 ```
