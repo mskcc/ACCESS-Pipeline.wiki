@@ -244,7 +244,7 @@ TypeError: 'NoneType' object is not iterable
 ```
 
 ### Scatter different lengths lists error
-Are you sure that your scatter params are all lists of the same length?
+Are you sure that your scatter params are all lists of the same length? Check you inputs file to make sure they are.
 ```
 DEBUG:toil.fileStore:LOG-TO-MASTER: Job 9/s/job7mvBRS/g/tmpcFYQs3.tmp used 0.00% (4.5 KB [4608B] used, 10.0 GB [10737418240B] requested) at the end of its run.
 Traceback (most recent call last):
