@@ -1,9 +1,11 @@
 Outstanding issues:
 
 Need to source ~/.Renviron to get manta to work 
-need to reconcile pandas 16 vs 19…
+need to upgrade SV pandas usage to 0.19 (or downgrade collapsing / SNV pipeline to 0.16)
 
 Need to fix this.
+
+Need to upgrade collapsing pipeline to R 3.5.0 (or downgrade SV module to R 3.4.2)
 
 # To install Manta workflow tools:
 
@@ -65,8 +67,3 @@ PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/bin:$PATH
 ```
 
 6. Include these 3^ env vars in —preserve-environment for Toil
-
-
-
-
-Should I upgrade to R 3.5.0 or downgrade SV module?
