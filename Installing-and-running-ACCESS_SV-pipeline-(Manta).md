@@ -12,7 +12,8 @@ Need to fix this.
 PATH=/opt/common/CentOS_6-dev/R/R-3.5.0/bin/:$PATH
 ```
 
-### 2. Install `argparse, stringi, vcfR, memuse` with that^ verison / path to R
+### 2. Install `argparse, stringi, vcfR, memuse` 
+with that^ same verison / path to R
 
 May need to be installed with gcc 4.9.3
 ```
@@ -44,7 +45,9 @@ export R_LIBS=/home/johnsoni/R
 export R_LIBS_USER=/home/johnsoni/R
 ```
 
-### 3. Source it before running Manta (Manta or something uses it to find the user-installed packages)
+### 3. Source it before running Manta 
+
+(Manta, or something else, uses it to find the user-installed packages)
 
 This could be avoided by getting Cyriac to install them in the system R packages folder though
 and probably that’s fine for DMP
