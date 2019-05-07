@@ -63,4 +63,4 @@ LD_LIBRARY_PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:/common/lsf/9.1/linux2.
 PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/bin:$PATH
 ```
 
-### 6. Include these 3^ env vars in —preserve-environment for Toil
+### 6. Include these 4^ env vars in —preserve-environment for Toil
