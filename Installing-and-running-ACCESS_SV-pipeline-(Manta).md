@@ -1,11 +1,8 @@
 Outstanding issues:
 
-Need to source ~/.Renviron to get manta to work 
-need to upgrade SV pandas usage to 0.19 (or downgrade collapsing / SNV pipeline to 0.16)
-
-Need to fix this.
-
-Need to upgrade collapsing pipeline to R 3.5.0 (or downgrade SV module to R 3.4.2)
+- Need better solution for having to source ~/.Renviron before every run to get manta to work 
+- Need to upgrade SV pandas usage to 0.19 (or downgrade collapsing / SNV pipeline to 0.16)
+- Need to upgrade collapsing pipeline to R 3.5.0 (or downgrade SV module to R 3.4.2)
 
 # To install Manta workflow tools:
 
