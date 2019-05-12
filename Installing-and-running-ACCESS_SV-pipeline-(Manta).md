@@ -42,7 +42,7 @@ PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:$PATH
 ```
 LD_LIBRARY_PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:$LD_LIBRARY_PATH
 ```
-Or you can source the `workspace_init.sh` script
+(Or you can source the `workspace_init.sh` script, which does this for you)
 
 ### 3.
 ```
