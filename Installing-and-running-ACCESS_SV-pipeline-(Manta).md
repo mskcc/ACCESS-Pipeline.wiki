@@ -38,29 +38,13 @@ CFLAGS="-std=c99”
 PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:$PATH
 ```
 
-### 2. Make a `~/.Renviron` file
+### 2. 
 ```
-export R_LIBS=/home/johnsoni/R
-export R_LIBS_USER=/home/johnsoni/R
+LD_LIBRARY_PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:$LD_LIBRARY_PATH
 ```
+Or you can source the `workspace_init.sh` script
 
-### 3. Source it before running Manta 
-
-(Manta, or something else, uses it to find the user-installed packages)
-
-This could be avoided by getting Cyriac to install them in the system R packages folder though
-and probably that’s fine for DMP
-
-### 4. 
+### 3.
 ```
-LD_LIBRARY_PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:/common/lsf/9.1/linux2.6-glibc2.3-x86_64/lib:/opt/common/CentOS_6-dev/R/packages4R/lib:$LD_LIBRARY_PATH
+pipeline_submit --output_location `pwd` --inputs_file /home/johnsoni/Innovation-Pipeline/test/workflows/manta.yaml --workflow /home/johnsoni/Innovation-Pipeline/workflows/subworkflows/manta.cwl --batch_system lsf --log_level DEBUG
 ```
-^which of these is actually necessary for libquadmath.so?
-
-### 5. need gcc 4.9.3 in path (instead of 4.4.7?)
-
-```
-PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/bin:$PATH
-```
-
-### 6. Include these 4^ env vars in —preserve-environment for Toil
