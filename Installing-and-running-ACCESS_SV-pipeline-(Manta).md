@@ -33,18 +33,13 @@ CFLAGS="-std=c99”
 
 # To run Manta workflow:
 
-### 1. Include path for libquadmath.so
-```
-PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:$PATH
-```
-
-### 2. 
+### 1. 
 ```
 LD_LIBRARY_PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:$LD_LIBRARY_PATH
 ```
 (Or you can source the `workspace_init.sh` script, which does this for you)
 
-### 3. 
+### 2. 
 The SV pipeline uses R 3.5.0, not 3.4.2 like the collapsing pipeline
 ```
 PATH=/opt/common/CentOS_6-dev/R/R-3.5.0/bin/:$PATH
