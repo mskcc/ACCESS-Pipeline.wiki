@@ -44,7 +44,7 @@ LD_LIBRARY_PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:$LD_LIBRARY_PATH
 ```
 (Or you can source the `workspace_init.sh` script, which does this for you)
 
-### 3.
+### 3. Submit the run
 ```
 pipeline_submit --output_location `pwd` --inputs_file /home/johnsoni/Innovation-Pipeline/test/workflows/manta.yaml --workflow /home/johnsoni/Innovation-Pipeline/workflows/subworkflows/manta.cwl --batch_system lsf --log_level DEBUG
 ```
