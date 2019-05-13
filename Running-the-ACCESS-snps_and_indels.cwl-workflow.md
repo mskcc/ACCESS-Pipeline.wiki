@@ -39,7 +39,7 @@ Description of parameters:
 generate_access_variants_inputs \
 -o inputs.yaml \
 -pn my_project_name \
--dn /ifs/work/bergerm1/brannona/ACCESS/ACCESSv1-VAL-20180034/duplex_bams/F22_S2_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
+-dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
 -tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
 -sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
 -cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
@@ -53,7 +53,7 @@ Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), an
 generate_access_variants_inputs \
 -o inputs.yaml \
 -pn my_project_name \
--dn /ifs/work/bergerm1/brannona/ACCESS/ACCESSv1-VAL-20180002/duplex_bams/M16-26666_S9_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
+-dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
 -tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
 -nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-normal-bams \
 -sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
@@ -69,7 +69,7 @@ Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), `-
 generate_access_variants_inputs \
 -o inputs.yaml \
 -pn my_project_name \
--dn /ifs/work/bergerm1/brannona/ACCESS/ACCESSv1-VAL-20180002/duplex_bams/M16-26666_S9_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
+-dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
 -tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
 -nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-normal-bams \
 -sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
