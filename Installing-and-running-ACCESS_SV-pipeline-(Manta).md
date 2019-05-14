@@ -46,5 +46,10 @@ PATH=/opt/common/CentOS_6-dev/R/R-3.5.0/bin/:$PATH
 
 ### 3. Submit the run
 ```
-pipeline_submit --output_location `pwd` --inputs_file /home/johnsoni/Innovation-Pipeline/test/workflows/manta.yaml --workflow /home/johnsoni/Innovation-Pipeline/workflows/subworkflows/manta.cwl --batch_system lsf --log_level DEBUG
+pipeline_submit \
+  --output_location `pwd` \
+  --inputs_file /home/johnsoni/Innovation-Pipeline/test/workflows/manta_test_part_2.yaml \
+  --workflow /home/johnsoni/Innovation-Pipeline/workflows/subworkflows/manta.cwl \
+  --batch_system lsf \
+  --log_level DEBUG
 ```
