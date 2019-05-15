@@ -2,7 +2,37 @@
 ```
 /bin/sh \
     -c \
-    '/opt/common/CentOS_6-dev/vardict/v1.5.1/bin/VarDict' '-E' '3' '-G' '/ifs/work/bergerm1/Innovation/sandbox/ian/bcftools_concat_multiallelic_test/ML-fgfr2-038_multiallelic_test-0.1.0-rc5-109-g1cb28ae/tmpU4TMGW/stga4b35ad9-b98c-466e-b970-c1d4e649a6ae/Homo_sapiens_assembly19.fasta' '-N' 'ML-fgfr2-038-pl-T04' '-c' '1' '-b' '/ifs/work/bergerm1/Innovation/sandbox/ian/bcftools_concat_multiallelic_test/ML-fgfr2-038_multiallelic_test-0.1.0-rc5-109-g1cb28ae/tmpU4TMGW/stg037322df-5452-4455-8483-66d6c16cd01f/ML-fgfr2-038-pl-T04_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam|/ifs/work/bergerm1/Innovation/sandbox/ian/bcftools_concat_multiallelic_test/ML-fgfr2-038_multiallelic_test-0.1.0-rc5-109-g1cb28ae/tmpU4TMGW/stgb0b7e3c5-790c-481f-bb63-01dd11e66880/F20_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' '-g' '4' '-f' '0.0002' '-S' '2' '-r' '1' '/ifs/work/bergerm1/Innovation/sandbox/ian/bcftools_concat_multiallelic_test/ML-fgfr2-038_multiallelic_test-0.1.0-rc5-109-g1cb28ae/tmpU4TMGW/stgcbe539ab-878c-4f9e-ad61-e031847bf9e2/MSK-ACCESS-v1_0panelA_canonicaltargets_500buffer.bed' | '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/testsomatic.R' | '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/var2vcf_paired.pl' '-A' '-N' 'ML-fgfr2-038-pl-T04|F20' '-f' '0.0002' > /ifs/work/bergerm1/Innovation/sandbox/ian/bcftools_concat_multiallelic_test/ML-fgfr2-038_multiallelic_test-0.1.0-rc5-109-g1cb28ae/out_tmpdirKrQ7kU/ML-fgfr2-038-pl-T04.F20.vardict.vcf
+    '/opt/common/CentOS_6-dev/vardict/v1.5.1/bin/VarDict' \
+    '-E' \
+    '3' \
+    '-G' \
+    './Homo_sapiens_assembly19.fasta' \
+    '-N' \
+    'ML-fgfr2-038-pl-T04' \
+    '-c' \
+    '1' \
+    '-b' \
+    '/ML-fgfr2-038-pl-T04_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam|F20_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
+    '-g' \
+    '4' \
+    '-f' \
+    '0.0002' \
+    '-S' \
+    '2' \
+    '-r' \
+    '1' \
+    './MSK-ACCESS-v1_0panelA_canonicaltargets_500buffer.bed' \
+    | \
+    '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/testsomatic.R' \
+    | \
+    '/opt/common/CentOS_6-dev/vardict/v1.5.1/vardict_328e00a/var2vcf_paired.pl' \
+    '-A' \
+    '-N' \
+    'ML-fgfr2-038-pl-T04|F20' \
+    '-f' \
+    '0.0002' \
+    > \
+    ML-fgfr2-038-pl-T04.F20.vardict.vcf
 ```
 
 ### MuTect
