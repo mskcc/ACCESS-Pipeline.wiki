@@ -44,12 +44,14 @@ The SV pipeline uses R 3.5.0, not 3.4.2 like the collapsing pipeline
 PATH=/opt/common/CentOS_6-dev/R/R-3.5.0/bin/:$PATH
 ```
 
-### 3. Submit the run
+### 3. Source the Virtual Environment and Submit the run
 ```
+source /home/johnsoni/virtualenvs/pipeline_StructuralVariants/bin/activate
+
 pipeline_submit \
   --output_location `pwd` \
-  --inputs_file /home/johnsoni/Innovation-Pipeline/test/workflows/manta_all_bams_part_2.yaml \
-  --workflow /home/johnsoni/Innovation-Pipeline/workflows/subworkflows/manta.cwl \
+  --inputs_file /home/johnsoni/virtualenvs/ \
+  --workflow /home/johnsoni/pipeline_StructuralVariants/ACCESS-Pipeline/workflows/subworkflows/manta.cwl \
   --batch_system lsf \
   --log_level DEBUG
 ```
