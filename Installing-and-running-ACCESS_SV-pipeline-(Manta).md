@@ -50,7 +50,7 @@ source /home/johnsoni/virtualenvs/pipeline_StructuralVariants/bin/activate
 
 pipeline_submit \
   --output_location `pwd` \
-  --inputs_file /home/johnsoni/virtualenvs/ \
+  --inputs_file /home/johnsoni/pipeline_StructuralVariants/ACCESS-Pipeline/test/workflows/manta_all_bams_part_1.yaml \
   --workflow /home/johnsoni/pipeline_StructuralVariants/ACCESS-Pipeline/workflows/subworkflows/manta.cwl \
   --batch_system lsf \
   --log_level DEBUG
