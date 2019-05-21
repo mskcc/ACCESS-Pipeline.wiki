@@ -1179,3 +1179,9 @@ Specifically, you must make sure that both of these directories exist, and are n
     109 phoenix-h1 2019-04-03 14:05:58,655 MainThread WARNING toil.leader: t/1/jobEQjjK2    NoSuchFileException: File 'h/y/tmpVRgxr_-x-libAbra.so' does not exist
     110 2019-04-03 14:05:58,655 - toil.leader - WARNING - t/1/jobEQjjK2    NoSuchFileException: File 'h/y/tmpVRgxr_-x-libAbra.so' does not exist
 ```
+
+###  job was passed a promise that wasn't yet resolved when it ran
+```
+x23.cbio.private 2019-05-21 15:21:59,669 MainThread WARNING toil.leader: N/f/jobM9hviv    ERROR:toil.worker:Exiting the worker because of a failed job on host x23.cbio.private
+x23.cbio.private 2019-05-21 15:22:01,978 MainThread WARNING toil.leader: N/f/jobM9hviv    RuntimeError: (RuntimeError(RuntimeError("This job was passed a promise that wasn't yet resolved when it ran. The job 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/python/tables_module.cwl' tables_module that fulfills this promise hasn't yet finished. This means that there aren't enough constraints to ensure the current job always runs after 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/python/tables_module.cwl' tables_module. Consider adding a follow-on indirection between this job and its parent, or adding this job as a child/follow-on of 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/python/tables_module.cwl' tables_module.",), <class 'toil.job.Promise'>, ('file:/ifs/work/bergerm1/Innovation/sandbox/ian/pipeline_test_8/EZ_SeraCare_QC_Test-x.x.x/tmp/jobstore-ea098a2a-7bfa-11e9-a980-ec0d9a8263ae', 'L/S/tmp9Pp8bl.tmp')), <class 'toil.job.Promise'>, ('file:/ifs/work/bergerm1/Innovation/sandbox/ian/pipeline_test_8/EZ_SeraCare_QC_Test-x.x.x/tmp/jobstore-ea098a2a-7bfa-11e9-a980-ec0d9a8263ae', u'g/J/tmpgr4Tib.tmp'))
+```
