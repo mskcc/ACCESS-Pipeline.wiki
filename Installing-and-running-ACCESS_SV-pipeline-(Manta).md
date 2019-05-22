@@ -33,6 +33,8 @@ CFLAGS="-std=c99”
 
 https://github.com/mskcc/ACCESS_SV/tree/master/
 
+### 5. Install manta tool
+
 # To run Manta workflow:
 
 ### 1. Update LD_LIBRARY_PATH for R libraries to work
