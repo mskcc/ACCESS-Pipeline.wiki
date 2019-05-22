@@ -29,6 +29,9 @@ CFLAGS="-std=c99”
 
 ### 3. Include lib to fix /home/johnsoni/R/stringi/libs/stringi.so
 
+### 4. Install ACCESS_SV 
+
+https://github.com/mskcc/ACCESS_SV/tree/master/
 
 # To run Manta workflow:
 
