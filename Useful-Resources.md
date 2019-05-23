@@ -55,6 +55,8 @@
 
 ## Software / ACCESS-related:
 
+[R style guide](http://adv-r.had.co.nz/Style.html)
+
 [Detailed Toil Documentation](https://media.readthedocs.org/pdf/toil/latest/toil.pdf)
 
 [Workflow Viewer](https://view.commonwl.org/workflows) (can be generated for any workflow in GitHub)
