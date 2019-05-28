@@ -94,6 +94,7 @@ generate_access_variants_inputs \
 ```
 
 ### 3. Submit the run:
+Note: If you are running SV's + SNPs and Indels, use the `workflows/ACCESS_variants.cwl` workflow
 ```
 pipeline_submit \
 --output_location `pwd` \
