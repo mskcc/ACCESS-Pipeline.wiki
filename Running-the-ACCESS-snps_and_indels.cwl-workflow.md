@@ -1,12 +1,12 @@
 Commands to run ACCESS snps and indels pipeline
 
-Note: the version here `pipeline_VariantCalling` will be subject to change
+Note: the version here `pipeline_1.2.2` will be subject to change
 
 ### 1. Activate the virtual environment, set environment variables
 Note that if you are working off of your own clone of the project, you must create your own virtual environment and install the pipeline there (see steps 1-4 in the [readme](https://github.com/mskcc/access-pipeline#1-set-up-a-virtual-environment)).
 ```
-source /home/johnsoni/pipeline_VariantCalling/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
-source /home/johnsoni/virtualenvs/pipeline_VariantCalling/bin/activate
+source /home/johnsoni/pipeline_1.2.2/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+source /home/johnsoni/virtualenvs/pipeline_1.2.2/bin/activate
 ```
 
 ### 2. Generate the inputs file (three options)
@@ -100,7 +100,7 @@ Note: If you are running SV's + SNPs and Indels, use the `workflows/ACCESS_varia
 pipeline_submit \
 --output_location `pwd` \
 --inputs_file inputs.yaml \
---workflow /home/johnsoni/pipeline_VariantCalling/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
+--workflow /home/johnsoni/pipeline_1.2.2/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
 --batch_system lsf \
 --log_level DEBUG
 ```
