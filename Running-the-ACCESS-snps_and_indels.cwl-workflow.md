@@ -80,7 +80,7 @@ generate_access_variants_inputs \
 ```
 
 ##### Option 4: With SV calling using Manta
-Use any of the above options, with the `--standard_bams_directory` argument, to include bams for SV calling.
+Use any of the above options, with the `--standard_bams_directory` and `--default_stdnormal_path` arguments, to include bams for SV calling.
 ```
 generate_access_variants_inputs \
 -o inputs.yaml \
@@ -90,7 +90,8 @@ generate_access_variants_inputs \
 -sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
 -cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
 -cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex \
--stdb /ifs/work/bergerm1/ACCESS-Projects/standard_bams
+-stdb /ifs/work/bergerm1/ACCESS-Projects/standard_bams \
+-dstdn /ifs/work/bergerm1/brannona/ACCESS_M1.8/ACCESSv1-VAL-20180018/standard/Donor-F22_cl_aln_srt_MD_IR_FX_BR.bam
 ```
 
 ### 3. Submit the run:
