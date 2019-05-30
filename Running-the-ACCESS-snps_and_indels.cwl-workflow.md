@@ -55,7 +55,7 @@ generate_access_variants_inputs \
 -pn my_project_name \
 -dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
 -tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
--nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-normal-bams \
+-nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/unfiltered-normal-bams \
 -sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
 -cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
 -cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex \
@@ -71,7 +71,7 @@ generate_access_variants_inputs \
 -pn my_project_name \
 -dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
 -tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
--nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-normal-bams \
+-nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/unfiltered-normal-bams \
 -sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
 -cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
 -cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex \
