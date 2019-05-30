@@ -45,6 +45,13 @@ pipeline_submit \
 (Once the run is finished)
 You must download the QC_Results/<project_name>.pdf Report, to ensure the run was successful.
 
+### Step 6.5 (optional)
+Gather some run stats and send to Ian.
+```
+toil stats <jobstore_path>
+```
+The jobstore directory is located in the outputs folder and looks like `jobstore-XXXXXXX`
+
 ### Step 7:
 Delete tmp dirs left behind by Toil
 ```
