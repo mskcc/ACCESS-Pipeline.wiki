@@ -13,3 +13,6 @@ This is an investigator sample ID. The information defines the investigator who 
 `C-000520-L001-d`:
 
 This is a CMO Sample ID. We generate these from the investigator sample IDs to give our own names to track samples in a format that we can control.
+
+`C-P20J8J`:
+The CMO sample ID also contains the CMO Patient ID at the beginning.
