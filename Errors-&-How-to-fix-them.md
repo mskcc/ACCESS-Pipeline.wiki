@@ -1187,7 +1187,7 @@ x23.cbio.private 2019-05-21 15:22:01,978 MainThread WARNING toil.leader: N/f/job
 ```
 
 ### User defined signal 2
-LSF has some funny ways of saying that your job exceeded the walltime limit:
+User programs will have difficult to understand error messages if lsf interacts with you jobs. In this case a job exceeded the walltime limit:
 ```
 ja05 2019-06-05 19:21:55,551 Thread-721 DEBUG toil.batchSystems.lsf: Checking job exit code for job via bjobs: 13307314
 ja05 2019-06-05 19:21:55,585 Thread-721 DEBUG toil.batchSystems.lsf: bjobs failed to detect job - trying bacct: 13307314
@@ -1196,4 +1196,48 @@ ja05 2019-06-05 19:22:00,957 Thread-721 DEBUG toil.batchSystems.abstractGridEngi
 ja05 2019-06-05 19:22:00,958 Thread-721 DEBUG toil.batchSystems.lsf: Checking job exit code for job via bjobs: 13307314
 ja05 2019-06-05 19:22:01,000 Thread-721 DEBUG toil.batchSystems.lsf: bjobs failed to detect job - trying bacct: 13307314
 User defined signal 2
+```
+Check bhist for the job that failed to see the real reason:
+```
+$ bhist -la
+------------------------------------------------------------------------------
+
+Job <13297266>, Job Name <Juno_EZ_Test>, User <johnsoni>, Project <Juno_EZ_Test
+                     >, Application <defaultOS7>, Command <pipeline_runner --wo
+                     rkflow /home/johnsoni/pipeline_juno/ACCESS-Pipeline/workfl
+                     ows/ACCESS_pipeline.cwl --inputs_file inputs_SeraCare.yaml
+                      --output_location /home/johnsoni/juno_projects/5500-EZ --
+                     batch_system lsf --logLevel DEBUG >, Job Description <Juno
+                     _EZ_Test>, Esub <memlimit>
+Tue Jun  4 19:22:03: Submitted from host <juno>, to Queue <general>, CWD <$HOME
+                     /juno_projects/5500-EZ>, Specified CWD <$HOME/juno_project
+                     s/5500-EZ/.>, Output File (overwrite) <Juno_EZ_Test_stdout
+                     .log>, Error File (overwrite) <Juno_EZ_Test_stderr.log>, R
+                     equested Resources <rusage[mem=5]>;
+Tue Jun  4 19:22:03: Dispatched 1 Task(s) on Host(s) <ja05>, Allocated 1 Slot(s
+                     ) on Host(s) <ja05>, Effective RES_REQ <select[(((type ==
+                     CentOS7 ) && (type == any))) && (type == any &&healthy=1)]
+                      order[!-slots:-maxslots] rusage[mem=5.00] span[hosts=1] a
+                     ffinity[thread(1)*1] >;
+Tue Jun  4 19:22:03: Starting (Pid 3598);
+Tue Jun  4 19:22:03: Running with execution home </home/johnsoni>, Execution CW
+                     D </home/johnsoni/juno_projects/5500-EZ/.>, Execution Pid
+                     <3598>;
+Wed Jun  5 19:22:04: Exited with exit code 140. The CPU time used is 75428.0 se
+                     conds;
+Wed Jun  5 19:22:04: Completed <exit>; TERM_RUNLIMIT: job killed after reaching
+                      LSF run time limit;
+
+ RUNLIMIT
+ 1440.0 min of juno
+
+ MEMLIMIT
+      5 G
+
+MEMORY USAGE:
+MAX MEM: 1 Gbytes
+
+Summary of time in seconds spent in various states by  Wed Jun  5 19:22:04
+  PEND     PSUSP    RUN      USUSP    SSUSP    UNKWN    TOTAL
+  0        0        86401    0        0        0        86401
 ```
