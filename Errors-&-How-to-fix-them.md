@@ -1185,3 +1185,15 @@ Specifically, you must make sure that both of these directories exist, and are n
 x23.cbio.private 2019-05-21 15:21:59,669 MainThread WARNING toil.leader: N/f/jobM9hviv    ERROR:toil.worker:Exiting the worker because of a failed job on host x23.cbio.private
 x23.cbio.private 2019-05-21 15:22:01,978 MainThread WARNING toil.leader: N/f/jobM9hviv    RuntimeError: (RuntimeError(RuntimeError("This job was passed a promise that wasn't yet resolved when it ran. The job 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/python/tables_module.cwl' tables_module that fulfills this promise hasn't yet finished. This means that there aren't enough constraints to ensure the current job always runs after 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/python/tables_module.cwl' tables_module. Consider adding a follow-on indirection between this job and its parent, or adding this job as a child/follow-on of 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/python/tables_module.cwl' tables_module.",), <class 'toil.job.Promise'>, ('file:/ifs/work/bergerm1/Innovation/sandbox/ian/pipeline_test_8/EZ_SeraCare_QC_Test-x.x.x/tmp/jobstore-ea098a2a-7bfa-11e9-a980-ec0d9a8263ae', 'L/S/tmp9Pp8bl.tmp')), <class 'toil.job.Promise'>, ('file:/ifs/work/bergerm1/Innovation/sandbox/ian/pipeline_test_8/EZ_SeraCare_QC_Test-x.x.x/tmp/jobstore-ea098a2a-7bfa-11e9-a980-ec0d9a8263ae', u'g/J/tmpgr4Tib.tmp'))
 ```
+
+### User defined signal 2
+LSF has some funny ways of saying that your job exceeded the walltime limit:
+```
+ja05 2019-06-05 19:21:55,551 Thread-721 DEBUG toil.batchSystems.lsf: Checking job exit code for job via bjobs: 13307314
+ja05 2019-06-05 19:21:55,585 Thread-721 DEBUG toil.batchSystems.lsf: bjobs failed to detect job - trying bacct: 13307314
+ja05 2019-06-05 19:21:59,956 Thread-721 DEBUG toil.batchSystems.lsf: Can't determine exit code for job or job still running: 13307314
+ja05 2019-06-05 19:22:00,957 Thread-721 DEBUG toil.batchSystems.abstractGridEngineBatchSystem: No activity, sleeping for 1s
+ja05 2019-06-05 19:22:00,958 Thread-721 DEBUG toil.batchSystems.lsf: Checking job exit code for job via bjobs: 13307314
+ja05 2019-06-05 19:22:01,000 Thread-721 DEBUG toil.batchSystems.lsf: bjobs failed to detect job - trying bacct: 13307314
+User defined signal 2
+```
