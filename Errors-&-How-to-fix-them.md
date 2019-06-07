@@ -1242,7 +1242,7 @@ Summary of time in seconds spent in various states by  Wed Jun  5 19:22:04
   0        0        86401    0        0        0        86401
 ```
 
-##### R compiled for CentOS6 vs 7
+### R compiled for CentOS6 vs 7
 Juno head node and most workers use CentOS7, need to specify to use correct version of R
 ```
 /opt/common/CentOS_6-dev/R/R-3.2.2/lib64/R/bin/exec/R: error while loading shared libraries: libicuuc.so.42: cannot open shared object file: No such file or directory
