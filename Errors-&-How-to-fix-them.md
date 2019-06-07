@@ -1241,3 +1241,11 @@ Summary of time in seconds spent in various states by  Wed Jun  5 19:22:04
   PEND     PSUSP    RUN      USUSP    SSUSP    UNKWN    TOTAL
   0        0        86401    0        0        0        86401
 ```
+
+##### R compiled for CentOS6 vs 7
+Juno head node and most workers use CentOS7, need to specify to use correct version of R
+```
+/opt/common/CentOS_6-dev/R/R-3.2.2/lib64/R/bin/exec/R: error while loading shared libraries: libicuuc.so.42: cannot open shared object file: No such file or directory
+/opt/common/CentOS_6-dev/R/R-3.2.2/lib64/R/bin/exec/R: error while loading shared libraries: libRblas.so: cannot open shared object file: No such file or directory
+```
+^This version of R was compiled with CentOS6, and thus will not work on Juno
