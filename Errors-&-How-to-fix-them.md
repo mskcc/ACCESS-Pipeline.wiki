@@ -1,4 +1,4 @@
-Various errors I've encountered with CWL. Try a quick search through this page if you see an error. 
+Various errors I've encountered with CWL. Try a quick search through this page if you can find your error. 
 
 
 ### Java OutOfMemory error 
