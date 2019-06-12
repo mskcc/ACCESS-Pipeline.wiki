@@ -70,3 +70,14 @@ type:
 - 'null'
 - string
 ```
+
+##### Prefer simpler valueFrom syntax
+```
+    java_8:
+      valueFrom: $(inputs.run_tools.java_8)
+```
+instead of
+```
+    java_8:
+      valueFrom: ${return inputs.run_tools.java_8}
+```
