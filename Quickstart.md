@@ -1,3 +1,5 @@
+Note: replace `1.1.1` with the latest pipeline version
+
 # Workflow: ACCESS_Pipeline.cwl
 
 ### Step 1
