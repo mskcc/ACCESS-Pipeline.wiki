@@ -40,6 +40,7 @@ pipeline_submit \
     --inputs_file inputs_ZS-msi.yaml \
     --workflow /home/johnsoni/pipeline_1.1.6/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl  \
     --batch_system lsf \
+    --leader_queue general \
     --log_level DEBUG
 ```
 
