@@ -5,7 +5,7 @@ for node in u36.cbio.private x31.cbio.private u09.cbio.private u01.cbio.private 
 done
 ```
 
-# More concise;
+#### More concise:
 ```
 ✘ johnsoni@luna  ~  for node in `arp -a | cut -d' ' -f 1 | grep cbio.private`; do echo $node;
 ssh $node find /scratch -user johnsoni -delete 2>1 | grep -v denied; \
