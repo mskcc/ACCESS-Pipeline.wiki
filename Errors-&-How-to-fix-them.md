@@ -1251,7 +1251,7 @@ Juno head node and most workers use CentOS7, need to specify to use correct vers
 ^This version of R was compiled with CentOS6, and thus will not work on Juno
 
 
-##### recompile Pandas / numpy
+### recompile Pandas / numpy
 
 ```
 WARNING:toil.leader:l/z/jobojt4nY    Traceback (most recent call last):
