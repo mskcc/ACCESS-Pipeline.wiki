@@ -1249,3 +1249,39 @@ Juno head node and most workers use CentOS7, need to specify to use correct vers
 /opt/common/CentOS_6-dev/R/R-3.2.2/lib64/R/bin/exec/R: error while loading shared libraries: libRblas.so: cannot open shared object file: No such file or directory
 ```
 ^This version of R was compiled with CentOS6, and thus will not work on Juno
+
+
+##### recompile Pandas / numpy
+
+```
+WARNING:toil.leader:l/z/jobojt4nY    Traceback (most recent call last):
+WARNING:toil.leader:l/z/jobojt4nY      File "/home/johnsoni/virtualenvs/pipeline_test_7/bin/plot_noise", line 11, in <module>
+WARNING:toil.leader:l/z/jobojt4nY        load_entry_point('access-pipeline===0.0.44-3-gb4ba768', 'console_scripts', 'plot_noise')()
+WARNING:toil.leader:l/z/jobojt4nY      File "/home/johnsoni/virtualenvs/pipeline_test_7/lib/python2.7/site-packages/pkg_resources/__init__.py", line 489, in load_entry_point
+WARNING:toil.leader:l/z/jobojt4nY        return get_distribution(dist).load_entry_point(group, name)
+WARNING:toil.leader:l/z/jobojt4nY      File "/home/johnsoni/virtualenvs/pipeline_test_7/lib/python2.7/site-packages/pkg_resources/__init__.py", line 2843, in load_entry_point
+WARNING:toil.leader:l/z/jobojt4nY        return ep.load()
+WARNING:toil.leader:l/z/jobojt4nY      File "/home/johnsoni/virtualenvs/pipeline_test_7/lib/python2.7/site-packages/pkg_resources/__init__.py", line 2434, in load
+WARNING:toil.leader:l/z/jobojt4nY        return self.resolve()
+WARNING:toil.leader:l/z/jobojt4nY      File "/home/johnsoni/virtualenvs/pipeline_test_7/lib/python2.7/site-packages/pkg_resources/__init__.py", line 2440, in resolve
+WARNING:toil.leader:l/z/jobojt4nY        module = __import__(self.module_name, fromlist=['__name__'], level=0)
+WARNING:toil.leader:l/z/jobojt4nY      File "/home/johnsoni/virtualenvs/pipeline_test_7/lib/python2.7/site-packages/access_pipeline-0.0.44_3_gb4ba768-py2.7.egg/python_tools/workflow_tools/qc/plot_noise.py", line 12, in <module>
+WARNING:toil.leader:l/z/jobojt4nY        import pandas as pd
+WARNING:toil.leader:l/z/jobojt4nY      File "/home/johnsoni/virtualenvs/pipeline_test_7/lib/python2.7/site-packages/pandas-0.20.0-py2.7-linux-x86_64.egg/pandas/__init__.py", line 26, in <module>
+WARNING:toil.leader:l/z/jobojt4nY        from pandas._libs import (hashtable as _hashtable,
+WARNING:toil.leader:l/z/jobojt4nY      File "/home/johnsoni/virtualenvs/pipeline_test_7/lib/python2.7/site-packages/pandas-0.20.0-py2.7-linux-x86_64.egg/pandas/_libs/__init__.py", line 3, in <module>
+WARNING:toil.leader:l/z/jobojt4nY        from .tslib import iNaT, NaT, Timestamp, Timedelta, OutOfBoundsDatetime
+WARNING:toil.leader:l/z/jobojt4nY      File "pandas/_libs/src/numpy.pxd", line 865, in init pandas._libs.tslib (pandas/_libs/tslib.c:117321)
+WARNING:toil.leader:l/z/jobojt4nY    ValueError: numpy.ufunc has the wrong size, try recompiling. Expected 192, got 216
+```
+solution:
+```
+pip uninstall numpy pandas
+pip install pandas==0.20.0
+```
+(Let pandas decide what version of numpy it needs)
+Also, if that doesn't work make sure version of numpy in requirements.txt is compatible with version of pandas, and then run:
+```
+pip uninstall numpy pandas
+pip install .
+```
