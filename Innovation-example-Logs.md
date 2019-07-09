@@ -189,6 +189,40 @@ w01.cbio.private 2019-02-22 13:34:28,486 Thread-403 DEBUG toil.statsAndLogging: 
 w01.cbio.private 2019-02-22 13:34:28,487 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --working \
 w01.cbio.private 2019-02-22 13:34:28,487 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        /scratch//Abra_workdir__test_patient_2_1550860458286
 ```
+### ABRA2 (not using this anymore, see ABRA2)
+```
+[job abra.cwl] /juno/work/bergerm1/Innovation/Ian/06302_S/06302_S-1-1.1.9/tmp/tmp6V3o2y/a/0/out_tmpdiromiCbf$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        -Xmx60g \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        -Djava.io.tmpdir=/juno/work/bergerm1/Innovation/Ian/06302_S/06302_S-1-1.1.9/tmp/tmpHiUxl7/stgb982dea2-45c3-4c29-99d7-38426af9d555/empty_dir \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        -jar \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        /opt/common/CentOS_6/abra2/abra2-2.17/abra2-2.17.jar \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --ca \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        10,1 \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --cons \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --index \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --in \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        /juno/work/bergerm1/Innovation/Ian/06302_S/06302_S-1-1.1.9/tmp/tmpHiUxl7/stg6a4f0ea0-081a-4a09-9b84-d76eaab5fa93/C-002078-L007-d_cl_aln_srt_MD.bam \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --mad \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        1000 \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --mmr \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        0.1 \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --out \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        C-002078-L007-d_cl_aln_srt_MD_IR.bam \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --ref \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --sc \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        100,30,80,15 \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --sga \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        8,32,48,1 \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --targets \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        /juno/work/bergerm1/Innovation/Ian/06302_S/06302_S-1-1.1.9/tmp/tmpHiUxl7/stg09f42956-f2d5-4e4d-9dac-398e5d336d9e/C-002078.fci.bed.srt \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --threads \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        12 \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --tmpdir \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        /juno/work/bergerm1/Innovation/Ian/06302_S/06302_S-1-1.1.9/tmp/tmpHiUxl7/stgb982dea2-45c3-4c29-99d7-38426af9d555/empty_dir \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        --ws \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        800,700
+```
 ### BQSR
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/BaseQualityScoreRecalibration.cwl' Q/8/jobhmugKm    INFO:cwltool:[job BaseQualityScoreRecalibration.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian
