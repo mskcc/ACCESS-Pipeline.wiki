@@ -1,8 +1,9 @@
-From the Toil log files, you will be able to find the Toil job ID for the failed job. Here we show a job being submitted for the third time after two failed attempts. We can see the `cwl` file that defines the job, along with resource requirements, and the `bsub` command that is issued.
-
 Note: The "job" that we're dealing with in this case is actually an instance of the Toil `JobGraph` class. Here is the JobGraph [class hierarchy](https://github.com/mskcc/ACCESS-Toil-CWL-Notes/blob/master/Screen%20Shot%202019-08-13%20at%201.58.02%20PM.png). You can see that a JobGraph is similar to a Job, as it is one of it's descendants.
 
 Here is the [job class](https://github.com/mskcc/ACCESS-Toil-CWL-Notes/blob/master/Screen%20Shot%202019-08-13%20at%201.51.05%20PM.png) for completeness's sake. 
+
+# Let's try an example
+From the Toil log files, you will be able to find the Toil job ID for the failed job. Here we show a job being submitted for the third time after two failed attempts. We can see the `cwl` file that defines the job, along with resource requirements, and the `bsub` command that is issued.
 
 ### 1. 
 There is then logging to indicate the failure of the job with job ID `9ntS9h`.
