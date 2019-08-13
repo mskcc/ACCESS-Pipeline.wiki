@@ -833,3 +833,10 @@ We can see that the `workdir` in this case refers to this folder:
 /home/johnsoni/juno_ACCESS/5500-FZ/5500-FZ-1.1.14/tmp/tmpbdDRo9
 ```
 Which is different from the `tempdirs` that are found in the `jobstore`
+
+### 8.
+From this, we can see that the original fastqs associated with this job were
+```
+C-2VAE39-L001-d_R1.fastq.gz
+C-2VAE39-L001-d_R2.fastq.gz
+```
