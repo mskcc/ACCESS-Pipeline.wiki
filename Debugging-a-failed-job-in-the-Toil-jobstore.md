@@ -6,7 +6,7 @@ Here is the [job class](https://github.com/mskcc/ACCESS-Toil-CWL-Notes/blob/mast
 From the Toil log files, you will be able to find the Toil job ID for the failed job. Here we show a job being submitted for the third time after two failed attempts. We can see the `cwl` file that defines the job, along with resource requirements, and the `bsub` command that is issued.
 
 ### 1. 
-There is then logging to indicate the failure of the job with job ID `9ntS9h`.
+There is then logging to indicate the failure of the job with job ID **9ntS9h**.
 ```
 DEBUG:toil.batchSystems.abstractGridEngineBatchSystem:Issued the job command: /home/johnsoni/virtualenvs/pipeline_1.1.14/bin/_toil_worker file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/trimgalore/trimgalore.cwl file:/home/johnsoni/juno_ACCESS/5500-FZ/5500-FZ-1.1.14/tmp/jobstore-2888ebd4-bd4a-11e9-a01d-ec0d9a88a15a u/v/job9ntS9h with job id: 45
 INFO:toil.leader:Issued job 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' u/v/job9ntS9h with job batch system ID: 45 and cores: 2, disk: 20.5 G, and memory: 15.6 G
