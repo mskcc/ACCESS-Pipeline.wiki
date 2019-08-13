@@ -60,7 +60,24 @@ We can now use the python interpreter to unpickle and inspect the job object. He
 0
 
 >>> j.stack
-[[], [JobNode( **{'jobStoreID': 'Q/S/job0aV3AM', '_config': None, 'displayName': 'JobGraph', 'predecessorNumber': 2, 'unitName': None, '_preemptable': False, 'jobName': 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl', '_disk': 22045261824, '_cores': 4, 'command': None, '_memory': 31457280000} )]]
+[
+[], 
+[
+    JobNode( **{
+        'jobStoreID': 'Q/S/job0aV3AM',
+        '_config': None,
+        'displayName': 'JobGraph',
+        'predecessorNumber': 2,
+        'unitName': None,
+        '_preemptable': False,
+        'jobName': 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl',
+        '_disk': 22045261824,
+        '_cores': 4,
+        'command': None,
+        '_memory': 31457280000
+    })
+]
+]
 ```
 
 ### 5. 
