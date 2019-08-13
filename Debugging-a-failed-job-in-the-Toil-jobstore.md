@@ -826,3 +826,10 @@ Result (sorry for the duplicated entries, working on a better understanding how 
    }   )
 }
 ```
+
+### 7.
+We can see that the `workdir` in this case refers to this folder:
+```
+/home/johnsoni/juno_ACCESS/5500-FZ/5500-FZ-1.1.14/tmp/tmpbdDRo9
+```
+Which is different from the `tempdirs` that are found in the `jobstore`
