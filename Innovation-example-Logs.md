@@ -349,7 +349,6 @@ andbox/ian/EF_5-3_yes-md-retry/out_tmpdirzww4Xm$ /opt/common/CentOS_6/java/jdk1.
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        90 \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        .
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR    Marianas Loop UMI Second Pass
 ```
 ### 2nd BWA men
 ```
