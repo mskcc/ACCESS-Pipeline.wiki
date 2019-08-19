@@ -1,3 +1,9 @@
+Here are the commands used in the ACCESS-Pipeline.
+
+These steps are run in this order on all samples.
+
+Note that the sample ID's may be mixed up here, and different steps might have different sample IDs. These commands are for illustration purposes only.
+
 ### PLUF
 ```
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/ProcessLoopUMIFastq.cwl' p/P/jobl6qlfI    INFO:cwltool:[job ProcessLoopUMIFastq.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-r
@@ -278,24 +284,21 @@ f41-a8d1-0bb6e8a819c1/dbsnp_137.b37.vcf \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/PrintReads.cwl' 7/k/jobhR8QGT        --reference_sequence \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/PrintReads.cwl' 7/k/jobhR8QGT        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta
 ```
-### Waltz CountReads
+### Waltz PileupMetrics
+To generate the pileup that is used for collapsing
 ```
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR    INFO:cwltool:[job CountReads.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-retry/out_tmpdirzBP17c
-$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        -server \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        -Xms4g \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        -Xmx4g \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        -cp \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        /home/johnsoni/vendor_tools/Waltz-2.0.jar \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        org.mskcc.juber.waltz.countreads.CountReads \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-retry/tmp3y_VR9/stgb3430ecf-9beb-4098-8289-21d3359eb
-139/DH-ntrk-012-pl-T18_IGO_05500_ES_42_S42_001_aln_srt_MD_IR_FX_BR.bam \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        20 \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-retry/tmp3y_VR9/stg7a8f8a0d-e74c-472f-9c1d-d064167b1
-7a6/juber-hg19-gene-list.bed \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR        /ifs/work/bergerm1/Innovation/sandbox/ian/ES_5-1_yes_md-retry/tmp3y_VR9/stgdec674f2-5a07-483b-8217-80b80ff31
-e6d/pan-cancer-panel.sorted.bed
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/waltz/CountReads.cwl' a/w/jobbxohXR    Scanning DH-ntrk-012-pl-T18_IGO_05500_ES_42_S42_001_aln_srt_MD_IR_FX_BR.bam
+[job PileupMetrics.cwl] /juno/work/bergerm1/MSK-ACCESS/ACCESS-Projects/09831_B/PROSTATE-02-1.1.14/tmp/tmpLdb7iF/1/f/out_tmpdirLDejhS$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        -server \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        -Xms4g \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        -Xmx4g \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        -cp \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        /home/johnsoni/vendor_tools/Waltz-2.0.jar \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        org.mskcc.juber.waltz.Waltz \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        PileupMetrics \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        20 \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        /juno/work/bergerm1/MSK-ACCESS/ACCESS-Projects/09831_B/PROSTATE-02-1.1.14/tmp/tmp6X3lyG/stg88c6d932-0cf3-4fd3-ae27-530aca334aa5/C-UR571K-L002-d_cl_aln_srt_MD_IR_FX_BR.bam \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 2/X/jobhu7Ndg        /juno/work/bergerm1/MSK-ACCESS/ACCESS-Projects/09831_B/PROSTATE-02-1.1.14/tmp/tmp6X3lyG/stg5d1ad304-86aa-4981-9070-65729ec1c80c/MSK-ACCESS-v1_0-probe-A.sorted.bed
 ```
 ### Marianas FirstPass
 ```
@@ -311,9 +314,9 @@ e6d/pan-cancer-panel.sorted.bed
 0b34-4a3d-9256-0e942b5c5508/BL-tdm1-009-bc-N01_IGO_05500_EF_63_S63_001_cl_aln_srt_MD_IR_FX_BR.bam \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/tmpWjTjip/stgbc9d7206-ac27-4bca-8de3-929c75d86af7/BL-tdm1-009-bc-N01_IGO_05500_EF_63_S63_001_cl_aln_srt_MD_IR_FX_BR-pileup.txt \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        1 \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        30 \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        1 \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        3 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        20 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        0 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        2 \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        90 \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' F/b/job0r2TNg        .
@@ -340,9 +343,9 @@ andbox/ian/EF_5-3_yes-md-retry/out_tmpdirzww4Xm$ /opt/common/CentOS_6/java/jdk1.
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/tmpP5_XXe/stg6257edac-3dd8-4730-ab6a-bac894d32a75/BL-nsclc-006-bc-N01_IGO_05500_EF_53_S53_001_cl_aln_srt_MD_IR_FX_BR.bam \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        /ifs/work/bergerm1/Innovation/sandbox/ian/EF_5-3_yes-md-retry/tmpP5_XXe/stgfbfec1c2-912c-4cf7-914d-2f1ff2bf7cac/BL-nsclc-006-bc-N01_IGO_05500_EF_53_S53_001_cl_aln_srt_MD_IR_FX_BR-pileup.txt \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        1 \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        30 \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        1 \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        3 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        20 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        0 \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        2 \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        90 \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' W/p/jobuGv5WR        .
