@@ -799,6 +799,7 @@ DEBUG:toil.leader:Job ended successfully: 'CWLGather' 0/i/job4FJfm4
 ### Group bams for 2nd IR step post collapsing
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/expression_tools/group_bams.cwl' g/k/jobnudhra
+```
 
 ### Scatter for module_2.cwl post collapsing
 ```
