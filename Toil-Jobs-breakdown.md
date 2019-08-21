@@ -873,7 +873,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 ```
 
 ### 4x Abra.cwl post collapsing
-+ 8x FixMateInformation.cwl
++ 11x FixMateInformation.cwl
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' 7/L/job3ZrMQM
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' X/B/job_aFIgK
