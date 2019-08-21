@@ -1,5 +1,8 @@
-(pipeline_1.2.4--lsf_debug_logs)  accessbot@juno  ~/ACCESS-Projects/05500_GB  cat DS-puma_stderr.log | grep -i successfully
+Command used to grep logfile:
 
+```
+(pipeline_1.2.4--lsf_debug_logs)  accessbot@juno > ~/ACCESS-Projects/05500_GB > cat DS-puma_stderr.log | grep -i "successfully"
+```
 
 
 
