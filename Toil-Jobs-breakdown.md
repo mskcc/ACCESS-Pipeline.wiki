@@ -951,9 +951,11 @@ DEBUG:toil.leader:Job ended successfully: 'CWLGather' R/z/jobgVEB7d
 
 
 
-# QC - Waltz runs 15x per sample 
+# QC - Waltz runs
 
-(pool A + pool B + pool A Exons) * (Simplex, Duplex, Unfiltered, Standard) * 10 samples = 120 jobs 
+3 bedfiles * 4 types of bam * 12 samples = 144 waltz runs
+
+(pool A + pool B + pool A Exons) * (Simplex, Duplex, Unfiltered, Standard) * 12 samples = 144 waltz_workflow.cwl jobs 
 ```
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' P/6/jobYsj4XX
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' 4/2/jobAP8fgd
