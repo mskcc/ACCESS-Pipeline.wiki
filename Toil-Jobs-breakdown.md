@@ -1,4 +1,8 @@
-### Example breakdown of DEBUG level logging and jobs submitted at each stage of the pipeline, on a run of 11 samples.
+Example breakdown of DEBUG level logging and jobs submitted at each stage of the pipeline, on a run of 11 samples.
+
+
+***
+
 
 Command used to grep logfile:
 
@@ -6,6 +10,8 @@ Command used to grep logfile:
 (pipeline_1.2.4--lsf_debug_logs)  accessbot@juno > ~/ACCESS-Projects/05500_GB > cat DS-puma_stderr.log | grep -i "successfully"
 ```
 
+
+***
 
 
 # ACCESS_Pipeline.cwl
@@ -979,9 +985,9 @@ DEBUG:toil.leader:Job ended successfully: 'CWLGather' R/z/jobgVEB7d
 
 # QC - Waltz runs
 
-3 bedfiles * 4 types of bam * 12 samples = 144 waltz runs
+3 bedfiles * 4 types of bam * 11 samples = 132 waltz runs
 
-(pool A + pool B + pool A Exons) * (Simplex, Duplex, Unfiltered, Standard) * 12 samples = 144 waltz_workflow.cwl jobs 
+(pool A + pool B + pool A Exons) * (Simplex, Duplex, Unfiltered, Standard) * 12 samples = 132 waltz_workflow.cwl jobs 
 ```
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' P/6/jobYsj4XX
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' 4/2/jobAP8fgd
