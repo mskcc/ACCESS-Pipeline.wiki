@@ -1,4 +1,4 @@
-### Example breakdown of DEBUG level logging and jobs submitted at each stage of the pipeline, on a run of 12 samples.
+### Example breakdown of DEBUG level logging and jobs submitted at each stage of the pipeline, on a run of 11 samples.
 
 Command used to grep logfile:
 
@@ -23,7 +23,7 @@ DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' Z/I/jobBclONr
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' W/I/jobYuMf1W
 ```
 
-# 12 instances of ProcessLoopUMIFastq.cwl
+# 11 instances of ProcessLoopUMIFastq.cwl
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/ProcessLoopUMIFastq.cwl' Y/o/jobZ3NLSR
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/ProcessLoopUMIFastq.cwl' C/b/jobt0Gumx
@@ -49,7 +49,7 @@ DEBUG:toil.leader:Job ended successfully: 'CWLGather' l/8/jobX4H6rU
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' S/e/jobIEGmBy
 ```
 
-# 12 instances of module_1.cwl
+# 11 instances of module_1.cwl
 ```
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' 6/I/jobfTzze9
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' x/g/jobAaeEtb
@@ -64,7 +64,9 @@ DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' H/2/jobpSSPQJ
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' a/E/jobcxumCf
 ```
 
-### 12 instances of trimgalore.cwl within module_1.cwl
+### 11 instances of trimgalore.cwl within module_1.cwl
+
+Note: There are 22 instances of the `trimgalore.cwl` job because within a scatter, the job is submitted twice
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' Y/q/jobNWmojt
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' o/f/jobKhmOaF
@@ -79,9 +81,9 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' 0/h/jobxtIT5h
 ```
 
-(note: because of scatter over module_1.cwl, trimgalore + bwa_mem + arrg + md will be intermixed and are not dependent on each other)
+Note: Because of scatter over module_1.cwl, trimgalore + bwa_mem + arrg + md will be intermixed and are not dependent on each other
 
-### 12 instances of bwa-mem.cwl within module_1.cwl
+### 11 instances of bwa-mem.cwl within module_1.cwl
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' 5/1/jobH12tkb
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' v/J/jobsxAUm5
@@ -91,7 +93,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' l/K/joboq5D9U
 ```
 
-### 12 instances of AddOrReplaceReadGroups.cwl within module_1.cwl
+### 11 instances of AddOrReplaceReadGroups.cwl within module_1.cwl
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' Y/O/job5sNN8X
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' c/g/jobmJwCvE
@@ -101,7 +103,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/bwa-mem/bwa-mem.cwl' y/s/job0kFAUA
 ```
 
-### 12 instances of MarkDuplicates.cwl within module_1.cwl
+### 11 instances of MarkDuplicates.cwl within module_1.cwl
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/MarkDuplicates.cwl' a/t/jobWuAGKZ
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/AddOrReplaceReadGroups.cwl' Y/O/job5sNN8X
@@ -200,6 +202,8 @@ DEBUG:toil.leader:Job ended successfully: 'CWLScatter' j/m/jobKf2hId
 ```
 
 # 8 Instances of module_2.cwl
+
+4 different patients = 4 times to run module_2.cwl which groups by patient
 ```
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' W/d/jobsBTh4h
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' w/n/jobnMPIsb
@@ -211,15 +215,28 @@ DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' s/Y/jobySttcG
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' T/Q/jobOSrhTp
 ```
 
+### 4 instances of tmpdir creation step make_directory.cwl
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/make_directory.cwl' e/Q/job0gGh3i
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/make_directory.cwl' z/o/jobJGft_J
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/make_directory.cwl' R/h/job55vO0h
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/make_directory.cwl' B/A/jobgMkXqZ
+```
+
+### 4 instances of FindCoveredIntervals.cwl
+```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' a/X/job0iBB_0
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' 8/P/jobRC6QmQ
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' 8/V/job2dBmwX
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' e/p/jobh4im2L
+```
+
+### 4 instances of Abra 
+
++ 11 instances of FixMateInformation.cwl
++ 11 instances of BaseQualityScoreRecalibration.cwl
++ 11 instances of PrintReads.cwl
+```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' O/7/jobQrgxtY
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' R/q/jobBlIWMA
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' d/g/job7FbblG
@@ -463,7 +480,13 @@ DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' T/3/job6JGqEL
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' Y/O/jobchhkwp
 ```
 
-# Waltz runs to calcluate pileups before collapsing
+# Waltz runs once per sample with Pool A bedfile 
+
+To calculate pileups before collapsing
+
+CountReads.cwl = 11 jobs
+PileupMetrics.cwl = 11 jobs
+
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/CountReads.cwl' E/C/jobetmCNW
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/CountReads.cwl' H/m/jobtftP4Y
@@ -542,6 +565,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/waltz/PileupMetrics.cwl' 5/a/jobkO6YsH
 ```
 
+### Gather after waltz runs
 ```
 DEBUG:toil.leader:Job ended successfully: 'ResolveIndirect' X/6/job1elV0U
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' y/f/jobq5foXI
@@ -2120,21 +2144,33 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 ```
 
 # Fingerprinting
+
+Single step
+
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/fingerprinting.cwl' fingerprinting 2/b/jobwaFs_H
 ```
 
 # Make umi qc tables
+
+Single step
+
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/umi_qc/make_umi_qc_tables.cwl' make_umi_qc_tables.sh 1/E/jobMVl6Pz
 ```
 
 # Plots module
+
+Single step
+
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/plots_module.cwl' plots_module.r H/j/jobNU3h54
 ```
 
 # Combine QC PDFs
+
+Single step
+
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/combine_qc_pdfs.cwl' combine_qc_pdfs e/G/jobClpxjP
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/expression_tools/group_qc_files.cwl' r/F/jobAJDS8d
