@@ -129,3 +129,11 @@ usage: /home/johnsoni/pipeline_1.2.0/ACCESS-Pipeline/workflows/subworkflows/mant
        [job_order]
 /home/johnsoni/pipeline_1.2.0/ACCESS-Pipeline/workflows/subworkflows/manta.cwl: error: argument --normal_bam is required
 ```
+
+### Understanding toil log files
+There is a `worker_log.txt` file for each job, this file is written to while the job is running, and deleted after the job finishes. The contents are printed to the main log file and transferred to a log file in the `--logDir` folder once the job is completed successfully. 
+
+The new log file will be named something like:
+`file:---home-johnsoni-pipeline_1.1.14-ACCESS--Pipeline-cwl_tools-marianas-ProcessLoopUMIFastq.cwl_I-O-jobfGsQQw000.log`
+This is the toil job command with spaces replaced by dashes. 
+
