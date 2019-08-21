@@ -1,3 +1,5 @@
+Example breakdown of DEBUG level logging and jobs submitted at each stage of the pipeline, on a run of 12 samples.
+
 Command used to grep logfile:
 
 ```
