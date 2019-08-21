@@ -585,7 +585,7 @@ DEBUG:toil.leader:Job ended successfully: 'CWLGather' n/a/joby6jgwe
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' w/i/jobx8g89K
 ```
 
-### 11? workflows for collapsing
+### 11 workflows for collapsing
 ```
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' X/E/jobhenKyq
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' i/3/jobW6uYFY
@@ -600,6 +600,7 @@ DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' y/N/jobpYIIKd
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' C/z/job0DZlRE
 ```
 
+### 11 UMIBamToCollapsedFastqFirstPass.cwl
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' 6/t/jobbru4XH
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' 2/r/jobtDeX7S
@@ -612,6 +613,15 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' 1/N/jobSmRM3u
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' c/e/jobhtv3cx
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqFirstPass.cwl' g/m/jobVQeD5D
+```
+
+### 11 UMIBamToCollapsedFastqSecondPass.cwl
+
++ 11 `marianas-sort.cwl`
++ 22 `innovation-gzip-fastq.cwl` (2x per samples because we are back to fastqs)
++ 22 `innovation-rename-file.cwl` (2x per samples because we are back to fastqs)
+
+```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/UMIBamToCollapsedFastqSecondPass.cwl' C/g/jobCg5UTF
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/innovation-gzip-fastq/innovation-gzip-fastq.cwl' gzip -c e/f/jobZkHPDs
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/innovation-rename-file/innovation-rename-file.cwl' mv M/x/jobgmYDuj
@@ -838,7 +848,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' w/Z/jobjzRQtl
 ```
 
-# Module_2.cwl post collapsing
+# 4x Module_2.cwl post collapsing
 ```
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' 1/h/jobrWcUY8
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' T/1/jobo4S8VQ
@@ -846,7 +856,7 @@ DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' C/F/jobMsGMic
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' B/u/jobCXX_TM
 ```
 
-### Util step to make tmp dir
+### 4x Util step to make tmp dir
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/make_directory.cwl' 5/T/jobO5fMpJ
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/make_directory.cwl' T/z/jobFEbzFy
@@ -854,7 +864,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/python/make_directory.cwl' J/X/jobAvh2Lw
 ```
 
-### FindCoveredIntervals.cwl post collapsing
+### 4x FindCoveredIntervals.cwl post collapsing
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' m/g/job7y9Peb
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' 8/0/jobyVqcez
@@ -862,7 +872,8 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' 8/9/job3cJtHj
 ```
 
-### Abra.cwl post collapsing
+### 4x Abra.cwl post collapsing
++ 8x FixMateInformation.cwl
 ```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' 7/L/job3ZrMQM
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' X/B/job_aFIgK
@@ -945,7 +956,14 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 DEBUG:toil.leader:Job ended successfully: 'ResolveIndirect' U/4/job7sRBfv
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' B/u/jobCXX_TM
 DEBUG:toil.leader:Job ended successfully: 'CWLGather' i/j/joblNrYjw
+
+### Scatter for SeparateBams.cwl
+```
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' d/3/job5njeEf
+```
+
+### 11x SeparateBams.cwl
+```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/h/jobRATPW5
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/SeparateBams.cwl' M/i/jobEN43wh
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Y/1/jobOjAkCa
@@ -960,13 +978,13 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 DEBUG:toil.leader:Job ended successfully: 'CWLGather' H/h/job7o2sxv
 ```
 
-
-
-
-
 # Put fastqs / bams in Sample-level directories
 ```
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' m/N/joblx7u3I
+```
+
+11x - once per sample
+```
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/expression_tools/make_sample_output_dirs.cwl' 4/i/job4aoTsN
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/expression_tools/make_sample_output_dirs.cwl' W/f/jobuunCvi
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/expression_tools/make_sample_output_dirs.cwl' 0/l/jobZ4gbSp
@@ -982,12 +1000,13 @@ DEBUG:toil.leader:Job ended successfully: 'CWLGather' R/z/jobgVEB7d
 ```
 
 
-
 # QC - Waltz runs
 
 3 bedfiles * 4 types of bam * 11 samples = 132 waltz runs
 
-(pool A + pool B + pool A Exons) * (Simplex, Duplex, Unfiltered, Standard) * 12 samples = 132 waltz_workflow.cwl jobs 
+(pool A + pool B + pool A Exons) * (Simplex, Duplex, Unfiltered, Standard) * 12 samples 
+
+= 132 waltz_workflow.cwl jobs 
 ```
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' P/6/jobYsj4XX
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' 4/2/jobAP8fgd
