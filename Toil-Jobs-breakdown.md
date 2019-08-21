@@ -956,6 +956,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 DEBUG:toil.leader:Job ended successfully: 'ResolveIndirect' U/4/job7sRBfv
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' B/u/jobCXX_TM
 DEBUG:toil.leader:Job ended successfully: 'CWLGather' i/j/joblNrYjw
+```
 
 ### Scatter for SeparateBams.cwl
 ```
