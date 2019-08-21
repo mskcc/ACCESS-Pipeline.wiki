@@ -207,7 +207,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' j/m/jobKf2hId
 ```
 
-# 8 Instances of module_2.cwl
+# 4 Instances of module_2.cwl
 
 4 different patients = 4 times to run module_2.cwl which groups by patient
 ```
