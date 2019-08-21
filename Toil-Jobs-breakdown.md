@@ -789,6 +789,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/marianas-sort/marianas-sort.cwl' sort 4/h/jobhCE92Z
 DEBUG:toil.leader:Job ended successfully: 'ResolveIndirect' Z/C/jobsDYNg8
 DEBUG:toil.leader:Job ended successfully: 'CWLWorkflow' B/h/job5Z9WYr
+```
 
 ### Gather post collapsing workflow
 ```
@@ -802,6 +803,7 @@ INFO:toil.leader:Job ended successfully: 'file:///home/johnsoni/pipeline_1.1.14/
 ### Scatter for module_2.cwl post collapsing
 ```
 DEBUG:toil.leader:Job ended successfully: 'CWLScatter' w/Z/jobjzRQtl
+```
 
 # Module_2.cwl post collapsing
 ```
