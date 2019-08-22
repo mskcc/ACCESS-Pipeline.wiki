@@ -1,4 +1,4 @@
-Explanation for `bjobs -l` output.
+# Explanation for `bjobs -l` output.
 
 Basically just took the formatted output and put in some comments
 
@@ -20,6 +20,7 @@ User <johnsoni>
 Job's project (just another name as far as I can tell)
 ```
 Project <default>, 
+```
 
 Job's application?
 ```
@@ -95,6 +96,7 @@ Time limit before job will be killed (from `-W` param)
 ```
 RUNLIMIT
 1200.0 min
+```
 
 Stack (`-S`) and memory limit (`-M`)
 ```
@@ -152,9 +154,12 @@ affinity[thread(1)*1]
 
 
 
+***
 
 
-Another example, from `accessbot` user
+
+# Another example, from `accessbot` user
+
 ```
 Job <17740813>,
 Job Name <toil_job_12>,
