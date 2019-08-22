@@ -51,3 +51,12 @@ Try this command to check your quota:
 ```
 cat /common/...ask ian for this part.../quota.log | grep <your username>
 ```
+
+
+### Configuration for Juno
+
+If you want to get into the details, the configuration files for Juno are located here:
+```
+/common/juno/OS7/conf/lsbatch/juno/configdir
+```
+This is where Juno-specific things such as per-core vs per-memory reservations are specified, as well as the SLA policies and which users are a part of them.
