@@ -70,7 +70,6 @@ x21.cbio.private
 u07.cbio.private
 w01-head.cbio.private
 jx16.cbio.private
-u33.cbio.private
 u29.cbio.private
 e02.cbio.private
 u20.cbio.private
