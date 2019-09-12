@@ -27,9 +27,9 @@ etry/out_tmpdirTQXKRm$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
 vjdUc$ /opt/common/CentOS_6/perl/perl-5.20.2/bin/perl \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        /opt/common/CentOS_6/trim_galore/Trim_Galore_v0.2.5/trim_galore \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        -a \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        GATCGGAAGAGCACACGTCTGAACTCCAGTCACGCTCAGTTATATCTCGTATGCCGTCTTCTGCTTG \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        GATCGGAAGAGC \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        -a2 \
-'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAACTGAGCAGATCTCGGTGGTCGCCGTATCATT \
+'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        AGATCGGAAGAGC \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        --gzip \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        -length \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/trimgalore/trimgalore.cwl' w/n/jobSYo3vi        25 \
