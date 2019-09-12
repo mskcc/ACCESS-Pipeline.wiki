@@ -27,7 +27,7 @@ Description of parameters:
 * `-cbd` Curated Duplex Bams - Duplex bams to be genotyped for all mutations found in the `-tb` tumor bams directory. 
 * `-cbs` Curated Simplex Bams - Simplex bams which are associated 1:1 with `-cbd` curated bams. 
 
-* `-m` Matched mode
+* `-m` Matched mode - Use this if you would like matched variant calling. Leave out if you would like to call against the `-dn` default normal.
 * `-p` Pairing file - If in matched mode, this will be used for variant calling and genotyping. If in unmatched mode, this will only be used for genotyping. 
 * `-nb` Normal Bams directory (if in matched mode). Typically these are either unfiltered bams, or Impact Normal bams.
 
