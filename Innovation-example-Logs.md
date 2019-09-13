@@ -171,7 +171,7 @@ rKIMu_V$ list2bed \
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm    [job list2bed.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/gatk/FindCoveredIntervals.cwl' D/1/job7pLmNm    INFO:cwltool:[job list2bed.cwl] completed success
 ```
-### ABRA
+### ABRA (not using this anymore, see ABRA2)
 ```
 w01.cbio.private 2019-02-22 13:34:28,480 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g    [job abra.cwl] /ifs/work/bergerm1/Innovation/sandbox/ian/triple_abra_versions_TEST/nonpaired/TEST_run-marianas-1.8.0-abra-nonpaired-3-g34c7808/out_tmpdir7f8GEN$ /opt/common/CentOS_6/java/jdk1.7.0_75/bin/java \
 w01.cbio.private 2019-02-22 13:34:28,480 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        -Xmx60g \
@@ -195,7 +195,7 @@ w01.cbio.private 2019-02-22 13:34:28,486 Thread-403 DEBUG toil.statsAndLogging: 
 w01.cbio.private 2019-02-22 13:34:28,487 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        --working \
 w01.cbio.private 2019-02-22 13:34:28,487 Thread-403 DEBUG toil.statsAndLogging: 'file:///home/johnsoni/pipeline_0.0.57-marianas_1.8.0-Abra_nonpaired/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' D/k/jobriH52g        /scratch//Abra_workdir__test_patient_2_1550860458286
 ```
-### ABRA2 (not using this anymore, see ABRA2)
+### ABRA2
 ```
 [job abra.cwl] /juno/work/bergerm1/Innovation/Ian/06302_S/06302_S-1-1.1.9/tmp/tmp6V3o2y/a/0/out_tmpdiromiCbf$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
 DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.8/ACCESS-Pipeline/cwl_tools/abra/abra.cwl' J/O/job0ZZZSk        -Xmx60g \
