@@ -1,5 +1,10 @@
 Please read through the documentation at:
+
 http://hpc.mskcc.org/compute-accounts/getting-started/ 
+
+Also make use of the reporting dashboard, for any cluster-usage related queries:
+
+https://hpc-grafana.mskcc.org/d/JT25_YnZk/hpc-home-dashboard?orgId=1
 
 ### CPU usage policies
 ```
