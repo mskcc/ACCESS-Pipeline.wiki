@@ -101,5 +101,6 @@ pipeline_submit \
 --inputs_file inputs.yaml \
 --workflow /home/johnsoni/pipeline_1.2.2/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
 --batch_system lsf \
+--leader_queue general \
 --log_level DEBUG
 ```
