@@ -28,7 +28,7 @@ Description of parameters:
 
 * `-m` Matched mode - Use this if you would like matched variant calling. Leave out if you would like to call against the `-dn` default normal.
 * `-p` Pairing file - If in matched mode, this will be used for variant calling and genotyping. If in unmatched mode, this will only be used for genotyping. 
-* `-nb` Normal Bams directory (if in matched mode). Typically these are either unfiltered bams, or Impact Normal bams.
+* `-nb` Normal Bams directory (if using matched variant calling or matched genotyping). Typically these are either unfiltered bams, or Impact Normal bams.
 
 ***
 
