@@ -71,7 +71,7 @@
     --read_filter \
     BadCigar \
     --reference_sequence \
-    ./Homo_sapiens_assembly19.fasta \
+    /ifs/depot/resources/dmp/data/pubdata/hg-fasta/VERSIONS/hg19/Homo_sapiens_assembly19.fasta \
     --tumor_sample_name \
     ML-fgfr2-038-pl-T02 \
     --vcf \
