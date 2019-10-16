@@ -1,4 +1,4 @@
-Note: replace `1.1.6` with the latest pipeline version
+Note: replace `1.2.9` with the latest pipeline version
 
 # Workflow: ACCESS_Pipeline.cwl
 
