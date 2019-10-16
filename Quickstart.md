@@ -5,13 +5,13 @@ Note: replace `1.2.9` with the latest pipeline version
 ### Step 1
 Ensure your environment variables are set correctly to run the pipeline
 ```
-source /home/johnsoni/pipeline_1.1.15/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+source /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
 ```
 
 ### Step 2
 Modify your $PATH variable to give yourself access to the various scripts that are used to start or used during the pipeline run.
 ```
-source /home/johnsoni/virtualenvs/pipeline_1.1.15/bin/activate
+source /home/johnsoni/virtualenvs/pipeline_1.2.9/bin/activate
 ```
 
 ### Step 3
@@ -38,7 +38,7 @@ Submit the run
 pipeline_submit \
     --output_location <where/you/want/the/outputs> \
     --inputs_file inputs_ZS-msi.yaml \
-    --workflow /home/johnsoni/pipeline_1.1.15/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl  \
+    --workflow /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl  \
     --batch_system lsf \
     --leader_queue general \
     --log_level DEBUG
@@ -73,9 +73,9 @@ python -m python_tools.test.test_pipeline_outputs -o <path_to_outputs> -l debug
 
 A similar series of steps can be used to run any workflow that has an associated python script to generate the inputs file (or you can manually create such a file if the workflow doesn't have such a script).
 ```
-source /home/johnsoni/pipeline_1.1.15/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+source /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
 
-source /home/johnsoni/virtualenvs/pipeline_1.1.15/bin/activate
+source /home/johnsoni/virtualenvs/pipeline_1.2.9/bin/activate
 
 create_standard_bam_to_collapsed_qc_inputs \
     -t /ifs/work/bergerm1/ACCESS-Projects/5500-FP/metadata/EDD_ret_lane_1_title_file.txt \
@@ -86,7 +86,7 @@ create_standard_bam_to_collapsed_qc_inputs \
 pipeline_submit \
     --output_location `pwd` \
     --inputs_file ./inputs.yaml \
-    --workflow /home/johnsoni/pipeline_1.1.15/ACCESS-Pipeline/workflows/subworkflows/standard_bam_to_collapsed_qc.cwl \
+    --workflow /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/workflows/subworkflows/standard_bam_to_collapsed_qc.cwl \
     --batch_system lsf \
     --log_level DEBUG
 ```
