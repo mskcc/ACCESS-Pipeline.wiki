@@ -465,3 +465,18 @@ c1c45ef6/BL-tdm1-004-bc-N01_IGO_05500_EF_62_S62_001_cl_aln_srt_MD_IR_FX_BR__aln_
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa    [job SeparateBams.cwl] completed success
 'file:///home/johnsoni/Innovation-Pipeline/cwl_tools/marianas/SeparateBams.cwl' Q/o/jobryvHaa    INFO:cwltool:[job SeparateBams.cwl] completed success
 ```
+
+### Picard CollectMultipleMetrics
+```
+[job CollectMultipleMetrics.cwl] /juno/work/bergerm1/MSK-ACCESS/ACCESS-Projects/5500-FY/5500-FY_TD-dmplib-8-1.1.13/tmp/tmpY3tj4K/5/3/out_tmpdirYxnp4x$ /opt/common/CentOS_6/java/jdk1.8.0_31/bin/java \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        -Xmx4g \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        -jar \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        /home/johnsoni/vendor_tools/picard-2.8.1.jar \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        CollectMultipleMetrics \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        VALIDATION_STRINGENCY= \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        LENIENT \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        INPUT= \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        /juno/work/bergerm1/MSK-ACCESS/ACCESS-Projects/5500-FY/5500-FY_TD-dmplib-8-1.1.13/tmp/tmp_yQI0d/stg3bc5168c-c634-415c-8c3d-b4a4e04e1b7f/C-7T7MPU-N001-d_cl_aln_srt_MD_IR_FX_BR.bam \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        OUTPUT= \
+DEBUG:toil.statsAndLogging:'file:///home/johnsoni/pipeline_1.1.14/ACCESS-Pipeline/cwl_tools/picard/CollectMultipleMetrics.cwl' 3/k/jobq3i0pw        C-7T7MPU-N001-d_cl_aln_srt_MD_IR_FX_BR.bam
+```
