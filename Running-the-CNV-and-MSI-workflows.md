@@ -12,7 +12,7 @@ Now you should have access to the subsequent commands.
 generate_copynumber_inputs \
   -o inputs_cnv.yaml 
   -t title_file.txt 
-  -tb /juno/work/bergerm1/MSK-ACCESS/ACCESS-Projects/5500-FW/5500_FW_TD-dmpcfDNA-1.1.13/unfiltered_bams 
+  -tb /unfiltered_bams_folder 
   -od `pwd`
 ```
 
@@ -34,7 +34,7 @@ pipeline_submit \
 generate_msi_inputs \
   -o inputs_msi.yaml \
   -p MSI_test \
-  -sb /ifs/work/bergerm1/ACCESS-Projects/all_standard_bams \
+  -sb /standard_bams_folder \
   -od `pwd`
 ```
 
