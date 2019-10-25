@@ -29,7 +29,7 @@ pipeline_submit \
 
 # MSI
 
-### 1. 
+### 1. Generate the inputs
 ```
 generate_msi_inputs \
   -o inputs_msi.yaml \
@@ -38,7 +38,7 @@ generate_msi_inputs \
   -od `pwd`
 ```
 
-### 2. 
+### 2. Submit the run
 ```
 pipeline_submit \
   --output_location `pwd` \
