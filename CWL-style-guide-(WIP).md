@@ -33,7 +33,9 @@ md__assume_sorted: true
     out: [pileup, waltz_output_files]
 ```
 
-### 4. Use `File` types if you're dealing with a file, not `string` types
+### 4. `File` vs `string` types 
+
+Use `File` if you're dealing with a file, not a `string`. This will give better validation, and allow for cloud-based file storage such as `s3://` or `gs://`
 
 ### 5. Use consistent spacing. Organize inputs logically
 ```
