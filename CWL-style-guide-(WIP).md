@@ -1,14 +1,13 @@
 Building off of the [CWL Recommended Best Practices](http://www.commonwl.org/user_guide/rec-practices/)
 
 
-### 1. Include comments to describe what happens in steps:
+### 1. Use `label:` to describe what happens in steps:
 ```
+class: Workflow
+
+label: A workflow to do 1. 2. 3.
+
 steps:
-
-  ####################
-  # Adapted Module 1 #
-  ####################
-
   module_1_innovation:
 ```
 
