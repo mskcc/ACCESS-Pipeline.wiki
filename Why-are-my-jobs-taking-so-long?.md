@@ -1,3 +1,4 @@
+### 1. 
 First, check to see which nodes your jobs are running on:
 
  ```
@@ -9,6 +10,7 @@ Tue May  7 21:45:55: Started 8 Task(s) on Host(s) <8*x29>, Allocated 8 Slot(s)
 Tue May  7 21:33:46: Started 8 Task(s) on Host(s) <8*x26>, Allocated 8 Slot(s)
 ```
 
+### 2. 
 Then, check the load indices for those nodes:
 ```
 johnsoni@luna  ~  lsload -l
@@ -31,3 +33,7 @@ x33                     unavail
 If your jobs are running on nodes towards the end of the list (higher run-queue length (r15s r15m), `io`)), then that may be causing delays.
 
 In addition, lower values for mem (resident memory), may be contributing. 
+
+### 3. 
+Additionally, check the grafana dashboard for cluster and node stats:
+https://hpc-grafana.mskcc.org/d/JT25_YnZk/hpc-home-dashboard?orgId=1
