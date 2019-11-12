@@ -94,12 +94,23 @@ generate_access_variants_inputs \
 ```
 
 ### 3. Submit the run:
-Note: If you are running SV's + SNPs and Indels, use the `workflows/ACCESS_variants.cwl` workflow
+
 ```
 pipeline_submit \
 --output_location `pwd` \
 --inputs_file inputs.yaml \
 --workflow /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
+--batch_system lsf \
+--leader_queue general \
+--log_level DEBUG
+```
+
+Note: If you would like to run the SV workflow, the inputs file from step 2 option 4 can also be provided to that workflow as well:
+```
+pipeline_submit \
+--output_location `pwd` \
+--inputs_file inputs.yaml \
+--workflow /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/workflows/subworkflows/manta.cwl \
 --batch_system lsf \
 --leader_queue general \
 --log_level DEBUG
