@@ -2,6 +2,8 @@ Outstanding issues:
 
 - Need to upgrade SV pandas usage to 0.19 (or downgrade collapsing / SNV pipeline to 0.16)
 - Need to upgrade collapsing pipeline to R 3.5.0 (or downgrade SV module to R 3.4.2)
+- Need to have samtools present in PATH (correct version compiled for correct OS)
+- Need to have java 8 in PATH
 
 # To install Manta workflow tools:
 
