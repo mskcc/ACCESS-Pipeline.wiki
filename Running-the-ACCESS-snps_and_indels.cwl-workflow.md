@@ -8,9 +8,9 @@ Note that if you are working off of your own clone of the project, you must crea
 source /home/johnsoni/virtualenvs/pipeline_1.2.9/bin/activate
 ```
 
-Note: currently, the bash script that runs Vardict requires java8 be be first in PATH, so this may be necessary:
+Do this as well to get correct versions of tools:
 ```
-PATH=/opt/common/CentOS_6-dev/bin/current:$PATH
+source /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
 ```
 
 ### 2. Generate the inputs file (three options)
