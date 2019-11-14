@@ -8,6 +8,11 @@ Note that if you are working off of your own clone of the project, you must crea
 source /home/johnsoni/virtualenvs/pipeline_1.2.9/bin/activate
 ```
 
+Note: currently, the bash script that runs Vardict requires java8 be be first in PATH, so this may be necessary:
+```
+PATH=/opt/common/CentOS_6-dev/bin/current:$PATH
+```
+
 ### 2. Generate the inputs file (three options)
 
 Note that the Bams must have Sample IDs in their filenames, and if using matched mode, these Sample IDs must match the IDs in the `-p` pairing file.
