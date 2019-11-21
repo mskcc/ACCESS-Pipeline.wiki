@@ -1,5 +1,3 @@
-Commands to run ACCESS snps and indels pipeline
-
 Note: the version here `pipeline_1.2.9` will be subject to change
 
 ### 1. Activate the virtual environment, set environment variables
