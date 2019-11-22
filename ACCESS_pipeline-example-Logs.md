@@ -2,7 +2,7 @@ Here are the commands used in the ACCESS-Pipeline.
 
 These steps are run in this order on all samples.
 
-Note that the sample ID's may be mixed up here, and different steps might have different sample IDs. These commands are for illustration purposes only.
+Note that different steps might have different sample IDs. These commands are for illustration purposes only.
 
 ### PLUF
 ```
