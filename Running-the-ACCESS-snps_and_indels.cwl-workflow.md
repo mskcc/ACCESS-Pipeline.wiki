@@ -1,15 +1,17 @@
 Note: the version here `pipeline_1.2.9` will be subject to change
 
-### 1. Activate the virtual environment, set environment variables
+### 1. Set environment variables, activate the virtual environment
+
+First use this script to get correct versions of tools:
+```
+source /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+```
+
 Note that if you are working off of your own clone of the project, you must create your own virtual environment and install the pipeline there (see steps 1-4 in the [readme](https://github.com/mskcc/access-pipeline#1-set-up-a-virtual-environment)).
 ```
 source /home/johnsoni/virtualenvs/pipeline_1.2.9/bin/activate
 ```
 
-Do this as well to get correct versions of tools:
-```
-source /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
-```
 
 ### 2. Generate the inputs file (three options)
 
