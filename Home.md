@@ -12,12 +12,7 @@ Our repository consists of the following directories:
 
 # Data Delivery
 
-- bergerm1 Innovation Data folder:
-`/ifs/archive/BIC/share/bergerm1/`
-
-This is where our fastqs get delivered to us^
-
-- There are subfolders that are labeled with a Run ID (such as `PITT_0236_AHVYTTBBXX`), and then a Project ID (such as `Project_05500_EZ`)
+- There are subfolders of the data folder that are labeled with a Run ID (such as `PITT_0236_AHVYTTBBXX`), and then a Project ID (such as `Project_05500_EZ`)
 
 The Run ID corresponds to a single flow cell, the Project ID corresponds to a group of samples on that flow cell. There may be multiple Project IDs per flow cell.
 
