@@ -8,7 +8,12 @@ source /home/johnsoni/miniconda2/bin/activate
 source activate ACCESS
 ```
 
-### 2. Generate the inputs file
+### 2. Make sure relevant tools are available in $PATH
+```
+source /home/johnsoni/pipeline_1.3.19/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+```
+
+### 3. Generate the inputs file
 
 This command is the same as for the SNPs and indels workflow, but with the additional `--standard_bams_directory` and `--default_stdnormal_path` arguments, to include bams for SV calling. 
 
@@ -27,7 +32,7 @@ generate_access_variants_inputs_cmo \
   -dstdn /ifs/work/bergerm1/brannona/ACCESS_M1.8/ACCESSv1-VAL-20180018/standard/Donor-F22_cl_aln_srt_MD_IR_FX_BR.bam
 ```
 
-### 3. Submit the run
+### 4. Submit the run
 
 Using the `manta.cwl` workflow (instead of `snps_and_indels.cwl`)
 
