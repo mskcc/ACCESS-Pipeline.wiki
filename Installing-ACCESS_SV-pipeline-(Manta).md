@@ -37,28 +37,3 @@ https://github.com/mskcc/ACCESS_SV/tree/master/
 
 ### 5. Install manta tool
 
-# To run Manta workflow:
-
-### 1. Update LD_LIBRARY_PATH for R libraries to work
-```
-LD_LIBRARY_PATH=/opt/common/CentOS_6/gcc/gcc-4.9.3/lib64:$LD_LIBRARY_PATH
-```
-(Or you can source the `workspace_init.sh` script, which does this for you)
-
-### 2. Update R version in PATH
-The SV pipeline uses R 3.5.0, not 3.4.2 like the collapsing pipeline
-```
-PATH=/opt/common/CentOS_6-dev/R/R-3.5.0/bin/:$PATH
-```
-
-### 3. Source the Virtual Environment and Submit the run
-```
-source /home/johnsoni/virtualenvs/pipeline_StructuralVariants/bin/activate
-
-pipeline_submit \
-  --output_location `pwd` \
-  --inputs_file /home/johnsoni/pipeline_StructuralVariants/ACCESS-Pipeline/test/workflows/manta_all_bams_part_1.yaml \
-  --workflow /home/johnsoni/pipeline_StructuralVariants/ACCESS-Pipeline/workflows/subworkflows/manta.cwl \
-  --batch_system lsf \
-  --log_level DEBUG
-```
