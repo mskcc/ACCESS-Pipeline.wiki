@@ -10,6 +10,7 @@ Now you should have access to the subsequent commands.
 ### 1. Generate the inputs file
 ```
 generate_copynumber_inputs \
+  -p project_id \
   -o inputs_cnv.yaml 
   -t title_file.txt 
   -tb /unfiltered_tumor_bams_folder 
