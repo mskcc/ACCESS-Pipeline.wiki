@@ -37,7 +37,8 @@ generate_msi_inputs \
   -o inputs_msi.yaml \
   -p MSI_test \
   -sb /standard_bams_folder \
-  -od `pwd`
+  -od `pwd` \
+  -alone
 ```
 
 ### 2. Submit the run
