@@ -1,6 +1,8 @@
 Here are all of the current arguments related to input / output / temporary directories used by Toil and cwltool:
 
-`cwltool`:
+***
+
+### cwltool:
 
 `--outdir` - Final outputs directory
 
@@ -10,7 +12,9 @@ Here are all of the current arguments related to input / output / temporary dire
 
 
 
-`toil-cwl-runner`:
+***
+
+### toil-cwl-runner:
 
 `--workDir` - This is the folder that will be set as the working directory for all tools running in the workflow (defaults to TMPDIR if not set)
 (I assume this overrides the cwltool `--tmpdir-prefix` and `--tmp-outdir-prefix`, but I'm not sure)
