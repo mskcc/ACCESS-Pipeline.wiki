@@ -2,6 +2,10 @@ Please read through the documentation at:
 
 http://hpc.mskcc.org/compute-accounts/getting-started/ 
 
+and here:
+
+http://mskcchpc.org/display/CLUS/Running+Jobs
+
 Also make use of the reporting dashboard, for any cluster-usage related queries:
 
 https://hpc-grafana.mskcc.org/d/JT25_YnZk/hpc-home-dashboard?orgId=1
