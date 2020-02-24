@@ -126,7 +126,7 @@ Project_12345_AA
 ```
 
 
-### 3. Submit the pipelines
+### 4. Submit the Runs
 
 Each inputs file will be paired with its associated CWL workflow or subworkflow.
 
