@@ -23,7 +23,7 @@ Note: currently this script has a strict requirement for the Project ID format, 
 
 `Project_\d{5}_.{1,2}`
 
-Once this command is complete, you will have five subfolders in which to generate inputs for the 5 different workflows. Use these folders in step #2 below:
+Once this command is complete, you will have five subfolders in which to generate inputs for the 5 different workflows. Use these folders to generate inputs in steps #2 and #3 below:
 ```
 /Project_12345_AA
   /bam_qc
