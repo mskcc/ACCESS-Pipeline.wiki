@@ -14,7 +14,9 @@ conda activate ACCESS_1.3.26
 ### 1. Create a new ACCESS project directory structure
 
 ```
-create_access_project -p Project_01326_XX -o .
+create_access_project \
+  -p Project_01326_XX \
+  -o /output_location
 ```
 
 Note: currently this script has a strict requirement for the Project ID format, of the word "Project" followed by a 5-digit IGO ID, followed by a two character ID:
