@@ -67,9 +67,9 @@ generate_copynumber_inputs \
   -o inputs_cnv.yaml \
   -t cnv_title_file.txt \
   -tb /path/to/unfiltered_bams \
-  -od `pwd` \
   -p Project_ID \
   -td /scratch \
+  -od `pwd` \
   -alone
 ```
 
@@ -81,10 +81,15 @@ generate_msi_inputs \
   -o msi_inputs.yaml \
   -p Project_ID \
   -sb /path/to/standard_bams \
-  -od .
+  -od `pwd`
 ```
 
 ##### c. Small Variants pipeline
+
+Note: Please see the following page for detailed arguments choices and descriptions:
+
+https://github.com/mskcc/ACCESS-Pipeline/wiki/Running-the-ACCESS-snps_and_indels.cwl-workflow
+
 ```
 generate_access_variants_inputs_cmo \
   -o vc_inputs.yaml \
