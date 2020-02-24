@@ -15,7 +15,7 @@ conda activate ACCESS_1.3.26
 
 ```
 create_access_project \
-  -p Project_01326_XX \
+  -p Project_12345_AA \
   -o /output_location
 ```
 
