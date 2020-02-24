@@ -1,4 +1,15 @@
-After some refactoring, results for all ACCESS workflows can be generated using the following steps.
+Results for all 5 ACCESS workflows can be generated using the following steps.
+
+### 0. Activate pipeline conda environment
+```
+conda activate ACCESS_1.3.26
+```
+
+Note: If on Juno, but not using accessbot user, two steps are required instead of one:
+```
+source /home/accessbot/miniconda3/bin/activate
+conda activate ACCESS_1.3.26
+```
 
 ### 1. Create a new ACCESS project directory structure
 
