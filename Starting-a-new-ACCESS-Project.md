@@ -162,7 +162,7 @@ pipeline_submit \
 ##### b. Small Variants pipeline
 ```
 pipeline_submit \
-  --output_location `pwd` \
+  --output_location $PWD \
   --inputs_file vc_inputs.yaml \
   --workflow /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
   --batch_system lsf \
@@ -173,7 +173,7 @@ pipeline_submit \
 ##### c. SV pipeline
 ```
 pipeline_submit \
-  --output_location `pwd` \
+  --output_location $PWD \
   --inputs_file vc_sv_inputs.yaml \
   --workflow  /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline/workflows/subworkflows/manta.cwl \
   --batch_system lsf \
@@ -184,7 +184,7 @@ pipeline_submit \
 ##### d. MSI pipeline
 ```
 pipeline_submit \
-  --output_location `pwd` \
+  --output_location $PWD \
   --inputs_file msi_inputs.yaml \
   --workflow /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline/workflows/subworkflows/msi.cwl \
   --batch_system lsf \
@@ -195,7 +195,7 @@ pipeline_submit \
 ##### e. CNV pipeline
 ```
 pipeline_submit \
-  --output_location `pwd` \
+  --output_location $PWD \
   --inputs_file inputs_cnv.yaml \
   --workflow /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline/workflows/subworkflows/call_cnv.cwl \
   --batch_system lsf \
