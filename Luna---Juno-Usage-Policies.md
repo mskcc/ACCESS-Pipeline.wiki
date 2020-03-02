@@ -61,6 +61,15 @@ Try this command to check your quota:
 cat /common/...ask ian for this part.../quota.log | grep <your username>
 ```
 
+```
+The quota that you see in the email is soft quota and is not hard quota, so the jobs won't be killed immediately/whenever the email was sent.
+
+However, the jobs will be killed eventually under the below 2 conditions (whichever comes first ):
+
+if the usage reaches hard quota, which is 1.05 times the soft quota.
+if 7 days pass after reaching soft quota and the usage does not go below soft quota.
+```
+
 
 ### Configuration for Juno
 
