@@ -6,6 +6,11 @@ conda activate ACCESS_1.3.26
 ```
 
 Note: You will need a working conda installation to use this environment
+On juno it is possible to use the `accessbot` conda env:
+```
+source /home/accessbot/miniconda3/bin/activate
+conda activate ACCESS_1.3.26
+```
 
 ### 1. Create a new ACCESS project directory structure
 
