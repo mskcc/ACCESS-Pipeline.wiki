@@ -99,7 +99,7 @@ generate_access_variants_inputs_cmo \
 pipeline_submit \
 --output_location `pwd` \
 --inputs_file inputs.yaml \
---workflow /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
+--workflow ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
 --batch_system lsf \
 --leader_queue general \
 --log_level DEBUG
