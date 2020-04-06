@@ -1,17 +1,26 @@
-Note: the version here `pipeline_1.2.9` will be subject to change
+Note: The most recent stable release of the pipeline on Juno (1.3.26) is located at:
+```
+/work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline
+```
+All references that begin with `ACCESS-Pipeline` should be replaced with that
 
 ### 1. Activate the virtual environment, set environment variables
 
-Note that if you are working off of your own clone of the project, you must create your own virtual environment and install the pipeline there (see steps 1-4 in the [readme](https://github.com/mskcc/access-pipeline#1-set-up-a-virtual-environment)).
+Note: You will need a working conda installation to use this environment
 
-Activate virtual environment:
 ```
-source /home/johnsoni/virtualenvs/pipeline_1.2.9/bin/activate
+conda activate ACCESS_1.3.26
+```
+ 
+On juno it is possible to use the accessbot conda env:
+```
+source /home/accessbot/miniconda3/bin/activate
+conda activate ACCESS_1.3.26
 ```
 
-Then use this script to get correct versions of tools:
+Then use this script to get correct versions of tools in your PATH:
 ```
-source /home/johnsoni/pipeline_1.2.9/ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
+source ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
 ```
 
 ### 2. Generate the inputs file (three options)
