@@ -1,4 +1,4 @@
-Note: The most recent stable release of the pipeline on Juno (1.3.26) is located at:
+Note: The most recent stable release of the pipeline on Juno **(1.3.26)** is located at:
 ```
 /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline
 ```
