@@ -149,7 +149,7 @@ Each inputs file will be paired with its associated CWL workflow or subworkflow.
 pipeline_submit \
   --output_location $PWD \
   --inputs_file collapsing_inputs.yaml \
-  --workflow /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl \
+  --workflow /path_to_pipeline_folder/ACCESS-Pipeline/workflows/ACCESS_pipeline.cwl \
   --batch_system lsf \
   --leader_queue general \
   --log_level INFO
@@ -160,7 +160,7 @@ pipeline_submit \
 pipeline_submit \
   --output_location $PWD \
   --inputs_file vc_inputs.yaml \
-  --workflow /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
+  --workflow /path_to_pipeline_folder/ACCESS-Pipeline/workflows/subworkflows/snps_and_indels.cwl \
   --batch_system lsf \
   --leader_queue general \
   --log_level INFO
@@ -171,7 +171,7 @@ pipeline_submit \
 pipeline_submit \
   --output_location $PWD \
   --inputs_file vc_sv_inputs.yaml \
-  --workflow  /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline/workflows/subworkflows/manta.cwl \
+  --workflow /path_to_pipeline_folder/ACCESS-Pipeline/workflows/subworkflows/manta.cwl \
   --batch_system lsf \
   --leader_queue general \
   --log_level INFO
@@ -182,7 +182,7 @@ pipeline_submit \
 pipeline_submit \
   --output_location $PWD \
   --inputs_file msi_inputs.yaml \
-  --workflow /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline/workflows/subworkflows/msi.cwl \
+  --workflow /path_to_pipeline_folder/ACCESS-Pipeline/workflows/subworkflows/msi.cwl \
   --batch_system lsf \
   --leader_queue general \
   --log_level INFO
@@ -193,7 +193,7 @@ pipeline_submit \
 pipeline_submit \
   --output_location $PWD \
   --inputs_file inputs_cnv.yaml \
-  --workflow /work/access/production/workflows/access_workflows/v1/ACCESS-Pipeline/workflows/subworkflows/call_cnv.cwl \
+  --workflow /path_to_pipeline_folder/ACCESS-Pipeline/workflows/subworkflows/call_cnv.cwl \
   --batch_system lsf \
   --leader_queue general \
   --log_level INFO
