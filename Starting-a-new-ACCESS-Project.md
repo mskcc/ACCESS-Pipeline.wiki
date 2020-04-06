@@ -5,11 +5,7 @@ Results for all 5 ACCESS workflows can be generated using the following steps.
 conda activate ACCESS_1.3.26
 ```
 
-Note: If on Juno, but not using accessbot user, two steps are required instead of one:
-```
-source /home/accessbot/miniconda3/bin/activate
-conda activate ACCESS_1.3.26
-```
+Note: You will need a working conda installation to use this environment
 
 ### 1. Create a new ACCESS project directory structure
 
