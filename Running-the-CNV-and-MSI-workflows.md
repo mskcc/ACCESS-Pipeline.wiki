@@ -1,7 +1,7 @@
 First, activate the new ACCESS conda environment:
 ```
-source /home/johnsoni/miniconda2/bin/activate
-source activate ACCESS
+source /home/accessbot/miniconda3/bin/activate
+conda activate ACCESS_1.3.38
 ```
 Now you should have access to the subsequent commands.
 
