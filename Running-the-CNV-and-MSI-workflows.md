@@ -1,4 +1,4 @@
-First, activate the new ACCESS conda environment:
+First, activate the latest ACCESS conda environment:
 ```
 source /home/accessbot/miniconda3/bin/activate
 conda activate ACCESS_1.3.38
