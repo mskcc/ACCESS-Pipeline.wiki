@@ -23,7 +23,7 @@ generate_copynumber_inputs \
 pipeline_submit \
   --output_location `pwd` \
   --inputs_file inputs_cnv.yaml \
-  --workflow /home/johnsoni/pipeline_1.3.21/ACCESS-Pipeline/workflows/subworkflows/call_cnv.cwl \
+  --workflow /work/access/production/workflows/access_workflows/v1/pipeline_1.3.38/ACCESS-Pipeline/subworkflows/call_cnv.cwl \
   --batch_system lsf \
   --leader_queue general \
   --log_level DEBUG
@@ -46,7 +46,7 @@ generate_msi_inputs \
 pipeline_submit \
   --output_location `pwd` \
   --inputs_file inputs_msi.yaml \
-  --workflow /home/johnsoni/pipeline_1.3.21/ACCESS-Pipeline/workflows/subworkflows/msi.cwl \
+  --workflow /work/access/production/workflows/access_workflows/v1/pipeline_1.3.38/ACCESS-Pipeline/workflows/subworkflows/msi.cwl \
   --batch_system lsf \
   --leader_queue general \
   --log_level DEBUG
