@@ -12,10 +12,6 @@ source /home/accessbot/miniconda3/bin/activate
 conda activate ACCESS_1.3.28
 ```
 
-```
-conda activate ACCESS_1.3.28
-```
-
 Then use this script to get correct versions of tools in your PATH:
 ```
 source ACCESS-Pipeline/python_tools/pipeline_kickoff/workspace_init.sh
