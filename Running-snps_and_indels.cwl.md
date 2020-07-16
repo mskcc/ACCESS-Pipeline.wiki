@@ -47,11 +47,11 @@ Description of parameters:
 generate_access_variants_inputs_cmo \
 -o inputs.yaml \
 -pn my_project_name \
--dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
--tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
--sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
--cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
--cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex
+-dn /work/access/production/resources/msk-access/current/novaseq_unmatched_normal_plasma_duplex_bams_dmp/current/DONOR22-TP_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
+-tb ./duplex-bams \
+-sb ./simplex-bams \
+-cbd /work/access/production/resources/msk-access/current/novaseq_curated_duplex_bams_dmp/current/ \
+-cbs /work/access/production/resources/msk-access/current/novaseq_curated_simplex_bams_dmp/current/
 ```
 
 ##### Option 2: Unmatched variant calling, matched genotyping: 
@@ -61,12 +61,12 @@ Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), an
 generate_access_variants_inputs_cmo \
 -o inputs.yaml \
 -pn my_project_name \
--dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
--tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
--nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/unfiltered-normal-bams \
--sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
--cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
--cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex \
+-dn /work/access/production/resources/msk-access/current/novaseq_unmatched_normal_plasma_duplex_bams_dmp/current/DONOR22-TP_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
+-tb ./duplex-bams \
+-nb ./unfiltered-normal-bams \
+-sb ./simplex-bams \
+-cbd /work/access/production/resources/msk-access/current/novaseq_curated_duplex_bams_dmp/current/ \
+-cbs /work/access/production/resources/msk-access/current/novaseq_curated_simplex_bams_dmp/current/ \
 -p /path/to/pairing_file.tsv
 ```
 
@@ -77,12 +77,12 @@ Include a pairing file `-p` (see example at `/home/johnsoni/test_pairs.tsv`), `-
 generate_access_variants_inputs_cmo \
 -o inputs.yaml \
 -pn my_project_name \
--dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
--tb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/duplex-bams \
--nb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/unfiltered-normal-bams \
--sb /ifs/work/bergerm1/Innovation/sandbox/Maysun/VariantCallingTeam/ValidationRedo/Bams/simplex-bams \
--cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
--cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex \
+-dn /work/access/production/resources/msk-access/current/novaseq_unmatched_normal_plasma_duplex_bams_dmp/current/DONOR22-TP_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
+-tb ./duplex-bams \
+-nb ./unfiltered-normal-bams \
+-sb ./simplex-bams \
+-cbd /work/access/production/resources/msk-access/current/novaseq_curated_duplex_bams_dmp/current/ \
+-cbs /work/access/production/resources/msk-access/current/novaseq_curated_simplex_bams_dmp/current/ \
 -p /path/to/pairing_file.tsv \
 -m
 ```
