@@ -23,13 +23,13 @@ generate_access_variants_inputs_cmo \
   -o inputs.yaml \
   -pn my_project_name \
   -t 5500-EZ-seracare-title_file.txt \
-  -dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
+  -dn /work/access/production/resources/msk-access/current/novaseq_unmatched_normal_plasma_duplex_bams_dmp/current/DONOR22-TP_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
   -tb ./duplex_bams \
   -sb ./simplex_bams \
   -cbd /work/access/production/resources/msk-access/current/novaseq_curated_duplex_bams_dmp/current/ \
   -cbs /work/access/production/resources/msk-access/current/novaseq_curated_simplex_bams_dmp/current/ \
   -stdb ./standard_bams \
-  -dstdn /ifs/work/bergerm1/brannona/ACCESS_M1.8/ACCESSv1-VAL-20180018/standard/Donor-F22_cl_aln_srt_MD_IR_FX_BR.bam
+  -dstdn /juno/work/access/production/resources/msk-access/v1.0/novaseq_curated_standard_bams_dmp/versions/v2.0/DONOR22-TP_cl_aln_srt_MD_IR_FX_BR.bam
 ```
 
 ### 4. Submit the run
