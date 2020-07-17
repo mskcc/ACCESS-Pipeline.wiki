@@ -12,9 +12,9 @@ Now you should have access to the subsequent commands.
 generate_copynumber_inputs \
   -alone \
   -p project_id \
-  -o inputs_cnv.yaml 
-  -t title_file.txt 
-  -tb /unfiltered_tumor_bams_folder 
+  -o inputs_cnv.yaml \
+  -t title_file.txt \
+  -tb /unfiltered_tumor_bams_folder \
   -od `pwd`
 ```
 
