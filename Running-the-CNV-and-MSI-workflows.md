@@ -38,6 +38,7 @@ generate_msi_inputs \
   -p MSI_test \
   -sb /standard_bams_folder \
   -od `pwd` \
+  -td /scratch \
   -alone
 ```
 
