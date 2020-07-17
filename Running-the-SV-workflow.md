@@ -24,11 +24,11 @@ generate_access_variants_inputs_cmo \
   -pn my_project_name \
   -t 5500-EZ-seracare-title_file.txt \
   -dn /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex/F22_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
-  -tb ~/ACCESS-Projects/5500-EZ/5500-EZ-seracare-0.0.35/duplex_bams \
-  -sb ~/ACCESS-Projects/5500-EZ/5500-EZ-seracare-0.0.35/simplex_bams \
-  -cbd /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_duplex \
-  -cbs /ifs/work/bergerm1/ACCESS-Projects/hiseq_curated_simplex \
-  -stdb ~/ACCESS-Projects/5500-EZ/5500-EZ-seracare-0.0.35/standard_bams \
+  -tb ./duplex_bams \
+  -sb ./simplex_bams \
+  -cbd /work/access/production/resources/msk-access/current/novaseq_curated_duplex_bams_dmp/current/ \
+  -cbs /work/access/production/resources/msk-access/current/novaseq_curated_simplex_bams_dmp/current/ \
+  -stdb ./standard_bams \
   -dstdn /ifs/work/bergerm1/brannona/ACCESS_M1.8/ACCESSv1-VAL-20180018/standard/Donor-F22_cl_aln_srt_MD_IR_FX_BR.bam
 ```
 
