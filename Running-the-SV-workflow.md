@@ -40,7 +40,7 @@ Using the `manta.cwl` workflow (instead of `snps_and_indels.cwl`)
 pipeline_submit \
 --output_location `pwd` \
 --inputs_file inputs.yaml \
---workflow /home/johnsoni/pipeline_1.3.19/ACCESS-Pipeline/workflows/subworkflows/manta.cwl \
+--workflow /work/access/production/workflows/access_workflows/v1/pipeline_1.3.38/ACCESS-Pipeline/workflows/subworkflows/manta.cwl \
 --batch_system lsf \
 --leader_queue general \
 --log_level DEBUG
