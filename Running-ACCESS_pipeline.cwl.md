@@ -12,6 +12,7 @@ Modify your $PATH variable to give yourself access to the various scripts that a
 source /home/accessbot/miniconda3/bin/activate
 conda activate ACCESS_1.3.40
 ```
+**Note:** you may need to press enter 2 or 3 times after running `conda activate ACCESS_1.3.40` due to a conda bug that makes it hang.
 
 ### Step 3
 Create a title file from a sample manifest (examples in `/home/johnsoni/manifests`, or in the `test` folder)
@@ -42,6 +43,8 @@ pipeline_submit \
     --leader_queue general \
     --log_level DEBUG
 ```
+
+**Note:** Make sure you are on juno when submitting the job so that the correct environment variables are present.
 
 ### Step 6:
 (Once the run is finished)
