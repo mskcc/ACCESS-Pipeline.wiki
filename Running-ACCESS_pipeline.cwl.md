@@ -1,4 +1,4 @@
-Note: replace `1.2.9` with the latest pipeline version
+Note: replace `1.3.40` with the latest pipeline version
 
 ### Step 1
 Ensure your environment variables are set correctly to run the pipeline
