@@ -1,9 +1,6 @@
 Results for all 5 ACCESS workflows can be generated using the following steps.
 
 ### 0. Activate pipeline conda environment
-```
-conda activate ACCESS_1.3.26
-```
 
 Note: You will need a working conda installation to use this environment
 On juno it is possible to use the `accessbot` conda env:
