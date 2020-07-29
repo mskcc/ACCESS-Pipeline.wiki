@@ -8,7 +8,7 @@ They correspond with the unique flow cell on which a group of samples were run.
 
 `MSK-MB-0050-01-5000497D`: Investigator Sample ID
 
-The information defines the investigator who submitted the sample to the CMO.
+The information is defined by the investigator who submitted the sample to the CMO. They use these on their end to track the samples. 
 
 `C-000520-L001-d`: CMO Sample ID
 
