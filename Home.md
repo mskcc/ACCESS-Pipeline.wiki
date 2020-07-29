@@ -61,10 +61,6 @@ Toil is the "workflow engine" that uses `bsub` under the hood to submit workflow
 
 It is basically doing the same thing that you could do with a python or bash script, but in addition it gives you the ability to specify your workflow in CWL. It uses `cwltool` under the hood to create the in-memory job graph.
 
-(Note that Ian has been using a forked version of Toil 3.20.0 with two fixes for getting it to work on our HPC cluster:
-1. remove type==X86_64 from lsf.py
-2. remove references to `self.boss...` from static method in lsf.py
-
 ### ACCESS:
 
 Analysis of Circulating cfDNA to Examine Somatic Status
