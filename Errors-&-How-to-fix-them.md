@@ -3,7 +3,9 @@ Various errors I've encountered with CWL / lsf. Try a quick search through this 
 ### Disk quota exceeded
 If you see "Disk quota exceeded" in your error message then you have run out of disk space. 
 
-`/home/<username>` directories only have a 100G limit on Juno, and `/juno/work` space is limited on a per-user and per-group basis. Please contact HPC to raise your disk quota, or delete any unnecessary files in filesystem you are using.
+`/home/<username>` directories only have a 100G limit on Juno, and `/juno/work` space is limited on a per-user and per-group basis. Please contact HPC to raise your disk quota, or delete any unnecessary files in filesystem you are using. You can also use this dashboard from HPC to see how much your user / group is using in each subdirectory of `/juno/work`:
+
+https://hpc-grafana.mskcc.org/d/000000027/storage-quota?orgId=1&refresh=5m&var-cluster=juno&var-path=work&var-group=access
 
 ### Python2 vs Python3 errors
 ```
