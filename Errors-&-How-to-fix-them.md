@@ -1,5 +1,18 @@
 Various errors I've encountered with CWL / lsf. Try a quick search through this page if you can find your error. 
 
+### Disk quota exceeded
+If you see "Disk quota exceeded" in your error message then you have run out of disk space. 
+
+`/home/<username>` directories only have a 100G limit on Juno, and `/juno/work` space is limited on a per-user and per-group basis. Please contact HPC to raise your disk quota, or delete any unnecessary files in filesystem you are using.
+
+### Python2 vs Python3 errors
+```
+AttributeError: 'int' object has no attribute 'copy'
+```
+```
+TypeError: a bytes-like object is required, not 'str'
+```
+^Or any errors relating to "bytes", these are usually related to using the wrong version of python, or improper use of the `.decode()` / `.encode()` functions
 
 ### Java OutOfMemory error 
 Did you provide large enough limits for `ResourceRequirement` and java args? (`--server` will limit usage to 30GB by default):
