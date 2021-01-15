@@ -48,8 +48,8 @@ generate_access_variants_inputs_cmo \
 -o inputs.yaml \
 -pn my_project_name \
 -dn /work/access/production/resources/msk-access/current/novaseq_unmatched_normal_plasma_duplex_bams_dmp/current/DONOR22-TP_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
--tb ./duplex-bams \
--sb ./simplex-bams \
+-tb ./duplex-tumor-bams \
+-sb ./simplex-tumor-bams \
 -cbd /work/access/production/resources/msk-access/current/novaseq_curated_duplex_bams_dmp/current/ \
 -cbs /work/access/production/resources/msk-access/current/novaseq_curated_simplex_bams_dmp/current/
 ```
@@ -62,9 +62,9 @@ generate_access_variants_inputs_cmo \
 -o inputs.yaml \
 -pn my_project_name \
 -dn /work/access/production/resources/msk-access/current/novaseq_unmatched_normal_plasma_duplex_bams_dmp/current/DONOR22-TP_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
--tb ./duplex-bams \
+-tb ./duplex-tumor-bams \
+-sb ./simplex-tumor-bams \
 -nb ./unfiltered-normal-bams \
--sb ./simplex-bams \
 -cbd /work/access/production/resources/msk-access/current/novaseq_curated_duplex_bams_dmp/current/ \
 -cbs /work/access/production/resources/msk-access/current/novaseq_curated_simplex_bams_dmp/current/ \
 -p /path/to/pairing_file.tsv
@@ -78,9 +78,9 @@ generate_access_variants_inputs_cmo \
 -o inputs.yaml \
 -pn my_project_name \
 -dn /work/access/production/resources/msk-access/current/novaseq_unmatched_normal_plasma_duplex_bams_dmp/current/DONOR22-TP_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam \
--tb ./duplex-bams \
+-tb ./duplex-tumor-bams \
+-sb ./simplex-tumor-bams \
 -nb ./unfiltered-normal-bams \
--sb ./simplex-bams \
 -cbd /work/access/production/resources/msk-access/current/novaseq_curated_duplex_bams_dmp/current/ \
 -cbs /work/access/production/resources/msk-access/current/novaseq_curated_simplex_bams_dmp/current/ \
 -p /path/to/pairing_file.tsv \
