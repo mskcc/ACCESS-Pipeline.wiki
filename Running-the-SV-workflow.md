@@ -34,7 +34,7 @@ generate_access_variants_inputs_cmo \
 
 ### 4. Submit the run
 
-Using the `manta.cwl` workflow (instead of `snps_and_indels.cwl`)
+Using the `manta.cwl` workflow
 
 ```
 pipeline_submit \
