@@ -10,26 +10,6 @@ Our repository consists of the following directories:
 - `/workflows` .cwl files that chain together the .cwl files from `/cwl_tools` into full workflows
 - `/test` test `inputs.yaml` files and data 
 
-# Data Delivery
-
-- There are subfolders of the data folder that are labeled with a Run ID (such as `PITT_0236_AHVYTTBBXX`), and then a Project ID (such as `Project_05500_EZ`)
-
-The Run ID corresponds to a single flow cell, the Project ID corresponds to a group of samples on that flow cell. There may be multiple Project IDs per flow cell.
-
-- The run ID consists of the Sequencer’s name 
-
-In the above example the sequencer is called `PITT`, and then there is a random string of characters to uniquely identify the run.
-
-- The Project ID consists of five numbers 
-
-`05500` is used for samples prepared by the Innovation wetlab folks, `6000` is used for samples prepared by IGO people
-
-- Then two characters that are incremented alphabetically 
-
-For example, in order the flow cells are labeled `EZ`, `FA`, `FB`, …
-
-
-
 # General Information for new users
 
 Here is a brief introduction to the frameworks that we use here at MSK to write our bioinformatics pipelines. Use the linked resources and tutorials to get more familiar with the details of our software and tools.
