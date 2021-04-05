@@ -6,7 +6,7 @@ arguments: $(inputs.genotyping_bams_ids.map(function(b, i) { return '--bam ' + b
 ```
 Result:
 ```
-[job fillout] /scratch/tmppMZj4M$ /ifs/work/bergerm1/Innovation/software/maysun/GetBaseCountsMultiSample/GetBaseCountsMultiSample \
+[job fillout] /scratch/tmppMZj4M$ ./GetBaseCountsMultiSample \
     '--bam MSK-L-115_T_S1_001:/scratch/tmpOBx1XD/stg89abe445-6055-4a0e-bfc3-94886e8663ad/MSK-L-115_T_S1_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
     '--bam MSK-L-115_N_S7_001:/scratch/tmpOBx1XD/stg79d4f7b3-cb52-42c3-8f9c-2514914034bd/MSK-L-115_N_S7_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
     '--bam MSK-L-119_T_S2_001:/scratch/tmpOBx1XD/stg41326a29-36bd-47e8-b45d-fc4f6464f202/MSK-L-119_T_S2_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
@@ -61,7 +61,7 @@ arguments: $(inputs.genotyping_bams_ids.map(function(b, i) { return '--bam ' + b
 ```
 Result:
 ```
-[job fillout] /scratch/tmpwOJopN$ /ifs/work/bergerm1/Innovation/software/maysun/GetBaseCountsMultiSample/GetBaseCountsMultiSample \
+[job fillout] /scratch/tmpwOJopN$ ./GetBaseCountsMultiSample \
     '--bam MSK-L-115_T_S1_001:/scratch/tmpc0sHGp/stg7d364faa-b7bd-4fbc-b03f-42951db70762/MSK-L-115_T_S1_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-115_N_S7_001:/scratch/tmpc0sHGp/stg5e089128-2054-435e-b3de-564543bd84d1/MSK-L-115_N_S7_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-119_T_S2_001:/scratch/tmpc0sHGp/stg86663af3-7093-4b8f-8985-8b0b56760be1/MSK-L-119_T_S2_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-119_N_S8_001:/scratch/tmpc0sHGp/stg4cd8c4b2-1569-482e-a653-34d3bb179144/MSK-L-119_N_S8_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-129_T_S3_001:/scratch/tmpc0sHGp/stgeb5d2969-c0a0-4e87-99fb-c656dbc9744e/MSK-L-129_T_S3_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-129_N_S9_001:/scratch/tmpc0sHGp/stg8a6c08c6-137b-449a-b8f0-f730cf4c529a/MSK-L-129_N_S9_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M15_S4_001-SIMPLEX:/scratch/tmpc0sHGp/stg648f24d1-eb61-4fa6-94aa-210b0e686d9d/M15_S4_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam F7_S5_001-SIMPLEX:/scratch/tmpc0sHGp/stgcafa8a3b-70c3-407b-b81f-6a01fc105587/F7_S5_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M13_S6_001-SIMPLEX:/scratch/tmpc0sHGp/stg547f3254-e629-43c1-8205-59bb4c06d541/M13_S6_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M12_S4_001-SIMPLEX:/scratch/tmpc0sHGp/stg7662045c-6fb2-47d8-8511-88a889b70298/M12_S4_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M15_S4_001-CURATED:/scratch/tmpc0sHGp/stg648f24d1-eb61-4fa6-94aa-210b0e686d9d/M15_S4_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam F7_S5_001-CURATED:/scratch/tmpc0sHGp/stgcafa8a3b-70c3-407b-b81f-6a01fc105587/F7_S5_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M13_S6_001-CURATED:/scratch/tmpc0sHGp/stg547f3254-e629-43c1-8205-59bb4c06d541/M13_S6_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M12_S4_001-CURATED:/scratch/tmpc0sHGp/stg7662045c-6fb2-47d8-8511-88a889b70298/M12_S4_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
     --filter_duplicate \
     0 \
@@ -88,7 +88,7 @@ valueFrom: $(inputs.genotyping_bams_ids.map(function(b, i) { return '--bam ' + b
 ```
 Result:
 ```
-[job fillout] /scratch/tmpSklGsb$ /ifs/work/bergerm1/Innovation/software/maysun/GetBaseCountsMultiSample/GetBaseCountsMultiSample \
+[job fillout] /scratch/tmpSklGsb$ ./GetBaseCountsMultiSample \
     '--bam MSK-L-115_T_S1_001:/scratch/tmphVOtdf/stg9a29a46d-8c34-486a-94ad-0d72b9d17d78/MSK-L-115_T_S1_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
     '--bam MSK-L-115_N_S7_001:/scratch/tmphVOtdf/stg278cbc34-7de2-49f2-8b2b-8e56d4884639/MSK-L-115_N_S7_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
     '--bam MSK-L-119_T_S2_001:/scratch/tmphVOtdf/stg36b868e3-91ca-494c-986e-a2222ac1c9c2/MSK-L-119_T_S2_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
@@ -130,7 +130,7 @@ valueFrom: ${
 ```
 Result:
 ```
-[job fillout] /scratch/tmpwOJopN$ /ifs/work/bergerm1/Innovation/software/maysun/GetBaseCountsMultiSample/GetBaseCountsMultiSample \
+[job fillout] /scratch/tmpwOJopN$ ./GetBaseCountsMultiSample \
     '--bam MSK-L-115_T_S1_001:/scratch/tmpc0sHGp/stg7d364faa-b7bd-4fbc-b03f-42951db70762/MSK-L-115_T_S1_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-115_N_S7_001:/scratch/tmpc0sHGp/stg5e089128-2054-435e-b3de-564543bd84d1/MSK-L-115_N_S7_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-119_T_S2_001:/scratch/tmpc0sHGp/stg86663af3-7093-4b8f-8985-8b0b56760be1/MSK-L-119_T_S2_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-119_N_S8_001:/scratch/tmpc0sHGp/stg4cd8c4b2-1569-482e-a653-34d3bb179144/MSK-L-119_N_S8_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-129_T_S3_001:/scratch/tmpc0sHGp/stgeb5d2969-c0a0-4e87-99fb-c656dbc9744e/MSK-L-129_T_S3_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam MSK-L-129_N_S9_001:/scratch/tmpc0sHGp/stg8a6c08c6-137b-449a-b8f0-f730cf4c529a/MSK-L-129_N_S9_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M15_S4_001-SIMPLEX:/scratch/tmpc0sHGp/stg648f24d1-eb61-4fa6-94aa-210b0e686d9d/M15_S4_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam F7_S5_001-SIMPLEX:/scratch/tmpc0sHGp/stgcafa8a3b-70c3-407b-b81f-6a01fc105587/F7_S5_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M13_S6_001-SIMPLEX:/scratch/tmpc0sHGp/stg547f3254-e629-43c1-8205-59bb4c06d541/M13_S6_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M12_S4_001-SIMPLEX:/scratch/tmpc0sHGp/stg7662045c-6fb2-47d8-8511-88a889b70298/M12_S4_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M15_S4_001-CURATED:/scratch/tmpc0sHGp/stg648f24d1-eb61-4fa6-94aa-210b0e686d9d/M15_S4_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam F7_S5_001-CURATED:/scratch/tmpc0sHGp/stgcafa8a3b-70c3-407b-b81f-6a01fc105587/F7_S5_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M13_S6_001-CURATED:/scratch/tmpc0sHGp/stg547f3254-e629-43c1-8205-59bb4c06d541/M13_S6_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam --bam M12_S4_001-CURATED:/scratch/tmpc0sHGp/stg7662045c-6fb2-47d8-8511-88a889b70298/M12_S4_001_cl_aln_srt_MD_IR_FX_BR__aln_srt_IR_FX-duplex.bam' \
     --filter_duplicate \
     0 \
